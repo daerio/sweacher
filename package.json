@@ -11,7 +11,7 @@
     "prestart": "npm run build",
     "start": "node server.mjs",
     "users": "node scripts/users.mjs",
-    "check": "node --check db.mjs && node --check server.mjs && node --check scripts/build.mjs && node --check scripts/users.mjs && node --check public/js/app.js && node --check public/js/detail.js && node --check public/js/layout.js && node --check public/js/login.js && node --check public/js/map.js && node --check public/js/review.js && node --check public/js/search.js && node --check public/js/srs.js && node --check public/js/state.js"
+    "check": "node --check db.mjs && node --check server.mjs && node --check scripts/build.mjs && node --check scripts/users.mjs && node --check scripts/generate_exercises.mjs && node --check scripts/exercises/helpers.mjs && node --check scripts/exercises/group1.mjs && node --check scripts/exercises/group2.mjs && node --check scripts/exercises/group3.mjs && node --check public/js/app.js && node --check public/js/detail.js && node --check public/js/exam.js && node --check public/js/exercises.js && node --check public/js/layout.js && node --check public/js/login.js && node --check public/js/map.js && node --check public/js/review.js && node --check public/js/search.js && node --check public/js/srs.js && node --check public/js/state.js"
   },
   "private": false
 }

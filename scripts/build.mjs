@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { generateAllExercises } from './generate_exercises.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
@@ -152,6 +153,13 @@ for (const cat of sortedCategories) {
   sortedTopics.push(...catTopics);
 }
 
+const exResult = generateAllExercises(sortedCategories, sortedTopics);
+if (exResult.errors.length > 0) {
+  console.error(`EXERCISE VALIDATION FAILED (${exResult.errors.length} errors):`);
+  for (const e of exResult.errors) console.error(`  - ${e}`);
+  process.exit(1);
+}
+
 const bundle = {
   title: graph.title,
   subtitle: graph.subtitle,
@@ -161,8 +169,10 @@ const bundle = {
     categories: sortedCategories.length,
     topics: sortedTopics.length,
     examples: sortedTopics.reduce((sum, t) => sum + t.examples.length, 0),
-    exercises: sortedTopics.reduce((sum, t) => sum + t.practice.length, 0),
+    exercises: exResult.stats.totalTopicQuestions,
+    moduleExamQuestions: exResult.stats.totalModuleExamQuestions,
     connections: sortedTopics.reduce((sum, t) => sum + t.connections.length, 0),
+    categoryPools: exResult.stats.categories,
   },
   categories: sortedCategories.map(({ topicFile, ...rest }) => rest),
   edges: graph.edges,
@@ -173,9 +183,10 @@ fs.mkdirSync(path.dirname(outFile), { recursive: true });
 fs.writeFileSync(outFile, JSON.stringify(bundle, null, 2), 'utf8');
 
 console.log('BUILD OK');
-console.log(`  Categories:  ${bundle.stats.categories}`);
-console.log(`  Topics:      ${bundle.stats.topics}`);
-console.log(`  Examples:    ${bundle.stats.examples}`);
-console.log(`  Exercises:   ${bundle.stats.exercises}`);
-console.log(`  Connections: ${bundle.stats.connections}`);
-console.log(`  Output:      ${outFile}`);
+console.log(`  Categories:            ${bundle.stats.categories}`);
+console.log(`  Topics:                ${bundle.stats.topics}`);
+console.log(`  Examples:              ${bundle.stats.examples}`);
+console.log(`  Topic MCQ Bank:        ${bundle.stats.exercises} (50 per topic)`);
+console.log(`  Module Exam Questions: ${bundle.stats.moduleExamQuestions} (30 per module)`);
+console.log(`  Connections:           ${bundle.stats.connections}`);
+console.log(`  Output:                ${outFile}`);

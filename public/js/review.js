@@ -1,4 +1,5 @@
 import { getDueTopics, scheduleNextReview } from './srs.js';
+import { loadCategoryBank, pickTopicQuestions } from './exercises.js';
 
 function esc(str) {
   return String(str ?? '')
@@ -36,7 +37,7 @@ export class ReviewModal {
     this.modal.hidden = true;
   }
 
-  render() {
+  async render() {
     if (this.queue.length === 0) {
       this.bodyEl.innerHTML = `
         <p style="margin-top:0">You have no overdue or tricky topics right now. Enjoy the calm!</p>
@@ -62,7 +63,14 @@ export class ReviewModal {
 
     const topic = this.queue[this.current];
     const cat = this.curriculum.categories.find((c) => c.id === topic.categoryId);
-    const ex = topic.practice[0];
+    let ex = null;
+    try {
+      const bank = await loadCategoryBank(topic.categoryId);
+      const picked = pickTopicQuestions(bank.topics?.[topic.id] || [], this.state.getTopic(topic.id), 1);
+      ex = picked[0] || null;
+    } catch {
+      ex = topic.practice.find((p) => p.type === 'mcq') || null;
+    }
 
     this.bodyEl.innerHTML = `
       <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px">

@@ -25,7 +25,7 @@ function esc(str) {
 }
 
 export class GrammarMap {
-  constructor({ viewport, canvas, edgesSvg, nodesEl, outlineEl, zoomReadout, emptyToast, curriculum, state, onSelectTopic }) {
+  constructor({ viewport, canvas, edgesSvg, nodesEl, outlineEl, zoomReadout, emptyToast, curriculum, state, onSelectTopic, onStartModuleTest }) {
     this.viewport = viewport;
     this.canvas = canvas;
     this.edgesSvg = edgesSvg;
@@ -36,6 +36,7 @@ export class GrammarMap {
     this.curriculum = curriculum;
     this.state = state;
     this.onSelectTopic = onSelectTopic;
+    this.onStartModuleTest = onStartModuleTest;
 
     this.scale = 1;
     this.tx = 20;
@@ -272,6 +273,10 @@ export class GrammarMap {
       const offset = circ * (1 - pct / 100);
       const hasMatch = this.filter === 'all' || catTopics.some((t) => this.matchesFilter(t));
       const isConnected = highlightCat && connectedCats.has(cat.id);
+      const testInfo = this.state.data.moduleTests?.[cat.id];
+      const testLabel = testInfo
+        ? `Test ${testInfo.bestScore}/${testInfo.total}${testInfo.passed ? ' ✓' : ''}`
+        : 'Module test';
 
       nodeHtml.push(`
         <div
@@ -302,7 +307,7 @@ export class GrammarMap {
           </div>
           <p class="cat-desc">${esc(cat.shortSummary)}</p>
           <div class="cat-footer">
-            <span>${catTopics.length} topics</span>
+            <button type="button" class="cat-test-btn${testInfo?.passed ? ' is-passed' : ''}" data-test-cat="${cat.id}" title="Take 10-question module test">${esc(testLabel)}</button>
             <span class="cat-expand-label">${box.isExpanded ? 'Collapse ▴' : 'Expand ▾'}</span>
           </div>
         </div>
@@ -364,6 +369,13 @@ export class GrammarMap {
       });
     });
 
+    this.nodesEl.querySelectorAll('.cat-test-btn').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (this.onStartModuleTest) this.onStartModuleTest(btn.dataset.testCat);
+      });
+    });
+
     this.nodesEl.querySelectorAll('.topic-node').forEach((el) => {
       el.addEventListener('click', () => {
         this.onSelectTopic(el.dataset.topicId);
@@ -410,6 +422,11 @@ export class GrammarMap {
       const allInCat = topicsByCat.get(cat.id) || [];
       const mastered = allInCat.filter((t) => this.state.getTopic(t.id).status === 'mastered').length;
 
+      const testInfo = this.state.data.moduleTests?.[cat.id];
+      const testLabel = testInfo
+        ? `Test ${testInfo.bestScore}/${testInfo.total}${testInfo.passed ? ' ✓' : ''}`
+        : 'Module test';
+
       parts.push(`
         <section class="outline-cat" style="--cat-color:${cat.color}">
           <div class="outline-cat-header">
@@ -418,7 +435,10 @@ export class GrammarMap {
               <h3>${esc(cat.title)}</h3>
               <small>${esc(cat.swedishTitle)}</small>
             </div>
-            <span class="outline-cat-meta">${mastered}/${allInCat.length} mastered</span>
+            <div class="outline-cat-actions">
+              <span class="outline-cat-meta">${mastered}/${allInCat.length} mastered</span>
+              <button type="button" class="cat-test-btn${testInfo?.passed ? ' is-passed' : ''}" data-test-cat="${cat.id}">${esc(testLabel)}</button>
+            </div>
           </div>
           <div class="outline-list">
             ${catTopics.map((t) => {
@@ -447,6 +467,11 @@ export class GrammarMap {
     this.outlineEl.innerHTML = parts.join('');
     this.outlineEl.querySelectorAll('.outline-item').forEach((btn) => {
       btn.addEventListener('click', () => this.onSelectTopic(btn.dataset.topicId));
+    });
+    this.outlineEl.querySelectorAll('.cat-test-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (this.onStartModuleTest) this.onStartModuleTest(btn.dataset.testCat);
+      });
     });
   }
 }

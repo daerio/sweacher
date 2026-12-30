@@ -4,7 +4,9 @@ const defaultTopicProgress = () => ({
   status: 'not_started', // 'not_started' | 'in_progress' | 'mastered'
   bookmarked: false,
   checkedCriteria: [],
-  practiceHistory: {}, // { [idx]: { correct: boolean, attempts: number } }
+  solvedIds: [],
+  missedIds: [],
+  practiceHistory: {}, // backward-compat
   srs: {
     intervalDays: 0,
     ease: 2.5,
@@ -28,6 +30,7 @@ const defaultState = () => ({
     completedTopicIds: [],
   },
   progress: {}, // { [topicId]: topicProgress }
+  moduleTests: {}, // { [categoryId]: { bestScore, lastScore, total, passed, attempts, lastTakenAt } }
 });
 
 function normalizeState(parsed) {
@@ -41,6 +44,7 @@ function normalizeState(parsed) {
       ...(parsed.dailyGoal || {}),
     },
     progress: parsed.progress && typeof parsed.progress === 'object' ? parsed.progress : {},
+    moduleTests: parsed.moduleTests && typeof parsed.moduleTests === 'object' ? parsed.moduleTests : {},
     expandedCategories: Array.isArray(parsed.expandedCategories) ? parsed.expandedCategories : [],
   };
   if (merged.dailyGoal.date !== todayIso()) {
@@ -140,6 +144,8 @@ export class AppState {
       ...defaultTopicProgress(),
       ...entry,
       srs: { ...defaultTopicProgress().srs, ...(entry.srs || {}) },
+      solvedIds: Array.isArray(entry.solvedIds) ? entry.solvedIds : [],
+      missedIds: Array.isArray(entry.missedIds) ? entry.missedIds : [],
       practiceHistory: { ...(entry.practiceHistory || {}) },
       checkedCriteria: Array.isArray(entry.checkedCriteria) ? entry.checkedCriteria : [],
     };
@@ -194,13 +200,20 @@ export class AppState {
     this.emit('progress');
   }
 
-  recordPractice(topicId, idx, correct) {
+  recordPractice(topicId, questionId, correct) {
     const entry = this.getTopic(topicId);
-    const prev = entry.practiceHistory[idx] || { correct: false, attempts: 0 };
-    entry.practiceHistory[idx] = {
-      correct,
-      attempts: prev.attempts + 1,
-    };
+    const qid = String(questionId);
+    const solved = new Set(entry.solvedIds);
+    const missed = new Set(entry.missedIds);
+    if (correct) {
+      solved.add(qid);
+      missed.delete(qid);
+    } else {
+      missed.add(qid);
+    }
+    entry.solvedIds = [...solved];
+    entry.missedIds = [...missed];
+
     if (entry.status === 'not_started') {
       entry.status = 'in_progress';
     }
@@ -215,6 +228,23 @@ export class AppState {
     entry.updatedAt = new Date().toISOString();
     this.touchDailyGoal(topicId);
     this.data.progress[topicId] = entry;
+    this.emit('progress');
+  }
+
+  recordModuleTest(categoryId, score, total = 10) {
+    if (!this.data.moduleTests || typeof this.data.moduleTests !== 'object') {
+      this.data.moduleTests = {};
+    }
+    const prev = this.data.moduleTests[categoryId] || { bestScore: 0, attempts: 0, passed: false };
+    const passed = score >= Math.ceil(total * 0.8);
+    this.data.moduleTests[categoryId] = {
+      bestScore: Math.max(prev.bestScore || 0, score),
+      lastScore: score,
+      total,
+      passed: Boolean(prev.passed || passed),
+      attempts: (prev.attempts || 0) + 1,
+      lastTakenAt: new Date().toISOString(),
+    };
     this.emit('progress');
   }
 
@@ -273,6 +303,7 @@ export class AppState {
 
   resetProgress() {
     this.data.progress = {};
+    this.data.moduleTests = {};
     this.data.dailyGoal.completedTopicIds = [];
     this.emit('reset');
   }

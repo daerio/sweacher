@@ -16,7 +16,8 @@ Built from structured JSON files under `data/` and validated by `scripts/build.m
 - **12 categories** across 4 tiers (*Foundations*, *Describing & Acting*, *Expanding & Nuance*, *Architecture & Mastery*)
 - **59 grammar topics**
 - **359 Swedish + English examples** (with optional browser `sv-SE` speech synthesis)
-- **215 interactive practice exercises** (multiple choice + fill-in-the-blank with `å`/`ä`/`ö` helper pills)
+- **2,950 topic practice MCQs** (50 distinct 4-option multiple-choice questions per topic; 5 randomly selected per session with smart missed/unseen priority + *"New 5 questions"* button)
+- **12 Module Tests** (10 randomly selected 4-option MCQs drawn from a **130–580 question pool per module**, combining 30 dedicated cross-topic exam questions with balanced topic draws; pass threshold `≥ 8/10`, no stress timer, synced to your account)
 - **150 cross-topic connections**
 
 Categories: *Pronouns*, *Nouns & Articles*, *Determiners & Quantifiers*, *Adjectives*, *Verbs*, *Numerals*, *Adverbs*, *Prepositions*, *Particles & Separable Verbs*, *Conjunctions & Subjunctions*, *Word Order*, and *Advanced & Special Topics*.

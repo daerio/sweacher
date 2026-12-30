@@ -1,4 +1,5 @@
 import { formatNextReview } from './srs.js';
+import { loadCategoryBank, pickTopicQuestions } from './exercises.js';
 
 function esc(str) {
   return String(str ?? '')
@@ -46,6 +47,9 @@ export class DetailDrawer {
     this.currentTopicId = null;
     this.openSections = new Set(); // Progressive disclosure: all collapsed by default
     this.speechSupported = 'speechSynthesis' in window;
+    this.practiceSet = [];
+    this.practiceSetTopicId = null;
+    this.practiceLoading = false;
 
     this.backdrop.addEventListener('click', () => this.close());
   }
@@ -55,6 +59,8 @@ export class DetailDrawer {
     this.currentTopicId = topicId;
     if (isNew) {
       this.openSections.clear(); // Always start collapsed on a new topic for low overwhelm
+      this.practiceSet = [];
+      this.practiceSetTopicId = null;
     }
     this.drawer.hidden = false;
     this.backdrop.hidden = false;
@@ -70,6 +76,93 @@ export class DetailDrawer {
 
   refreshIfOpen() {
     if (this.currentTopicId) this.render();
+  }
+
+  async loadPracticeSet(topic, forceNew = false) {
+    if (!forceNew && this.practiceSetTopicId === topic.id && this.practiceSet.length > 0) return;
+    this.practiceLoading = true;
+    this.renderPracticeArea(topic);
+    try {
+      const bank = await loadCategoryBank(topic.categoryId);
+      const all50 = bank.topics?.[topic.id] || [];
+      const prog = this.state.getTopic(topic.id);
+      this.practiceSet = pickTopicQuestions(all50, prog, 5);
+      this.practiceSetTopicId = topic.id;
+    } catch {
+      this.practiceSet = [];
+    } finally {
+      this.practiceLoading = false;
+      if (this.currentTopicId === topic.id) {
+        this.renderPracticeArea(topic);
+      }
+    }
+  }
+
+  renderPracticeArea(topic) {
+    const container = this.contentEl.querySelector(`#practice-area-${topic.id}`);
+    if (!container) return;
+    const prog = this.state.getTopic(topic.id);
+    const solvedCount = prog.solvedIds?.length || 0;
+
+    if (this.practiceLoading) {
+      container.innerHTML = '<p class="muted-small" style="margin:10px 0">Loading 5 random questions from the 50-question bank…</p>';
+      return;
+    }
+
+    if (!this.practiceSet.length) {
+      container.innerHTML = '<p class="muted-small" style="margin:10px 0">Click "New 5 questions" to draw a random set.</p>';
+      return;
+    }
+
+    container.innerHTML = `
+      <div class="practice-bar">
+        <span class="muted-small">Showing 5 random questions · <strong id="practice-solved-count">${solvedCount}</strong> / 50 solved</span>
+        <button type="button" class="btn btn-soft btn-sm" id="new-practice-set-btn">New 5 questions</button>
+      </div>
+      ${this.practiceSet
+        .map(
+          (ex, i) => `
+          <div class="exercise-card" data-ex-idx="${i}">
+            <p class="exercise-prompt">${i + 1}. ${esc(ex.prompt)}</p>
+            <div class="mcq-options">
+              ${ex.options
+                .map((opt, oi) => `<button type="button" class="mcq-opt" data-ex-idx="${i}" data-opt-idx="${oi}">${esc(opt)}</button>`)
+                .join('')}
+            </div>
+            <div class="exercise-feedback" id="fb-${topic.id}-${i}" hidden></div>
+          </div>
+        `
+        )
+        .join('')}
+    `;
+
+    const newBtn = container.querySelector('#new-practice-set-btn');
+    if (newBtn) {
+      newBtn.addEventListener('click', () => this.loadPracticeSet(topic, true));
+    }
+
+    container.querySelectorAll('.mcq-opt').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const exIdx = Number(btn.dataset.exIdx);
+        const optIdx = Number(btn.dataset.optIdx);
+        const ex = this.practiceSet[exIdx];
+        const card = btn.closest('.exercise-card');
+        const fb = container.querySelector(`#fb-${topic.id}-${exIdx}`);
+        const isCorrect = optIdx === ex.answerIndex;
+
+        card.querySelectorAll('.mcq-opt').forEach((o, i) => {
+          o.classList.remove('is-correct', 'is-wrong');
+          if (i === ex.answerIndex) o.classList.add('is-correct');
+          else if (i === optIdx && !isCorrect) o.classList.add('is-wrong');
+        });
+        fb.hidden = false;
+        fb.className = `exercise-feedback ${isCorrect ? 'ok' : 'err'}`;
+        fb.textContent = `${isCorrect ? 'Correct! ' : 'Not quite — '}${ex.explanation}`;
+        this.state.recordPractice(topic.id, ex.id, isCorrect);
+        const countEl = container.querySelector('#practice-solved-count');
+        if (countEl) countEl.textContent = String(this.state.getTopic(topic.id).solvedIds.length);
+      });
+    });
   }
 
   render() {
@@ -183,37 +276,8 @@ export class DetailDrawer {
       })
       .join('');
 
-    const practiceHtml = topic.practice
-      .map((ex, i) => {
-        const hist = prog.practiceHistory[i];
-        const statusTag = hist ? (hist.correct ? ' · ✓ Solved' : ' · Try again') : '';
-        if (ex.type === 'mcq') {
-          return `
-            <div class="exercise-card" data-ex-idx="${i}">
-              <p class="exercise-prompt">${i + 1}. ${esc(ex.prompt)}<span class="muted-small">${statusTag}</span></p>
-              <div class="mcq-options">
-                ${ex.options.map((opt, oi) => `<button type="button" class="mcq-opt" data-ex-idx="${i}" data-opt-idx="${oi}">${esc(opt)}</button>`).join('')}
-              </div>
-              <div class="exercise-feedback" id="fb-${topic.id}-${i}" hidden></div>
-            </div>
-          `;
-        }
-        return `
-          <div class="exercise-card" data-ex-idx="${i}">
-            <p class="exercise-prompt">${i + 1}. ${esc(ex.prompt)}<span class="muted-small">${statusTag}</span></p>
-            <div class="fill-row">
-              <input type="text" class="fill-input" id="fill-${topic.id}-${i}" placeholder="${esc(ex.hint || 'Type your answer…')}" autocomplete="off" />
-              <button type="button" class="btn btn-soft" data-check-fill="${i}">Check</button>
-            </div>
-            <div class="char-pills">
-              <span>Insert:</span>
-              ${['å', 'ä', 'ö'].map((ch) => `<button type="button" class="char-pill" data-insert-for="${i}" data-char="${ch}">${ch}</button>`).join('')}
-            </div>
-            <div class="exercise-feedback" id="fb-${topic.id}-${i}" hidden></div>
-          </div>
-        `;
-      })
-      .join('');
+    const solvedCount = prog.solvedIds?.length || 0;
+    const practiceHtml = `<div id="practice-area-${topic.id}"></div>`;
 
     const masteryHtml = `
       ${topic.masteryCriteria
@@ -273,7 +337,7 @@ export class DetailDrawer {
         ${sec('examples', 'Examples', `${topic.examples.length} examples`, examplesHtml)}
         ${sec('mistakes', 'Common mistakes & tricky points', `${topic.trickyPoints.length} notes`, mistakesHtml)}
         ${sec('connections', 'Connections', `${topic.connections.length} links`, connectionsHtml)}
-        ${sec('practice', 'Practice exercises', `${topic.practice.length} exercises`, practiceHtml)}
+        ${sec('practice', 'Practice exercises', `${solvedCount}/50 solved`, practiceHtml)}
         ${sec('mastery', 'Mastery criteria', `${prog.checkedCriteria.length}/${topic.masteryCriteria.length} checked`, masteryHtml)}
       </div>
 
@@ -299,7 +363,10 @@ export class DetailDrawer {
     // Toggle all sections
     this.contentEl.querySelector('#toggle-all-sections').addEventListener('click', () => {
       if (allOpen) this.openSections.clear();
-      else allSectionKeys.forEach((k) => this.openSections.add(k));
+      else {
+        allSectionKeys.forEach((k) => this.openSections.add(k));
+        this.loadPracticeSet(topic, false);
+      }
       this.render();
     });
 
@@ -315,8 +382,15 @@ export class DetailDrawer {
         sectionEl.classList.toggle('is-open', !isOpen);
         trigger.setAttribute('aria-expanded', String(!isOpen));
         body.hidden = isOpen;
+        if (key === 'practice' && !isOpen) {
+          this.loadPracticeSet(topic, false);
+        }
       });
     });
+
+    if (this.openSections.has('practice')) {
+      this.renderPracticeArea(topic);
+    }
 
     // Listen buttons
     this.contentEl.querySelectorAll('.speak-btn').forEach((btn) => {
@@ -330,68 +404,6 @@ export class DetailDrawer {
     this.contentEl.querySelectorAll('.conn-link').forEach((btn) => {
       btn.addEventListener('click', () => {
         this.onNavigateTopic(btn.dataset.jumpId);
-      });
-    });
-
-    // MCQ practice
-    this.contentEl.querySelectorAll('.mcq-opt').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const exIdx = Number(btn.dataset.exIdx);
-        const optIdx = Number(btn.dataset.optIdx);
-        const ex = topic.practice[exIdx];
-        const card = btn.closest('.exercise-card');
-        const fb = this.contentEl.querySelector(`#fb-${topic.id}-${exIdx}`);
-        const isCorrect = optIdx === ex.answerIndex;
-
-        card.querySelectorAll('.mcq-opt').forEach((o, i) => {
-          o.classList.remove('is-correct', 'is-wrong');
-          if (i === ex.answerIndex) o.classList.add('is-correct');
-          else if (i === optIdx && !isCorrect) o.classList.add('is-wrong');
-        });
-        fb.hidden = false;
-        fb.className = `exercise-feedback ${isCorrect ? 'ok' : 'err'}`;
-        fb.textContent = `${isCorrect ? 'Correct! ' : 'Not quite — '}${ex.explanation}`;
-        this.state.recordPractice(topic.id, exIdx, isCorrect);
-      });
-    });
-
-    // Fill-in practice
-    this.contentEl.querySelectorAll('[data-insert-for]').forEach((pill) => {
-      pill.addEventListener('click', () => {
-        const inp = this.contentEl.querySelector(`#fill-${topic.id}-${pill.dataset.insertFor}`);
-        if (!inp) return;
-        const start = inp.selectionStart ?? inp.value.length;
-        const end = inp.selectionEnd ?? inp.value.length;
-        inp.value = inp.value.slice(0, start) + pill.dataset.char + inp.value.slice(end);
-        inp.focus();
-        inp.setSelectionRange(start + 1, start + 1);
-      });
-    });
-
-    const checkFill = (exIdx) => {
-      const ex = topic.practice[exIdx];
-      const inp = this.contentEl.querySelector(`#fill-${topic.id}-${exIdx}`);
-      const fb = this.contentEl.querySelector(`#fb-${topic.id}-${exIdx}`);
-      if (!inp || !fb) return;
-      const val = inp.value.trim().toLowerCase().replace(/\s+/g, ' ');
-      const ok = ex.acceptedAnswers.some((a) => a.trim().toLowerCase() === val);
-      fb.hidden = false;
-      fb.className = `exercise-feedback ${ok ? 'ok' : 'err'}`;
-      fb.textContent = ok
-        ? `Correct! ${ex.explanation}`
-        : `Accepted: ${ex.acceptedAnswers.join(' / ')}. ${ex.explanation}`;
-      this.state.recordPractice(topic.id, exIdx, ok);
-    };
-
-    this.contentEl.querySelectorAll('[data-check-fill]').forEach((btn) => {
-      btn.addEventListener('click', () => checkFill(Number(btn.dataset.checkFill)));
-    });
-    this.contentEl.querySelectorAll('.fill-input').forEach((inp) => {
-      inp.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter') {
-          const exIdx = Number(inp.id.split('-').pop());
-          checkFill(exIdx);
-        }
       });
     });
 

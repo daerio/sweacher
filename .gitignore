@@ -17,8 +17,8 @@ var/
 *.p12
 *.pfx
 
-# Generated curriculum bundle (rebuilt with `npm run build`)
-public/data/curriculum.json
+# Generated curriculum & exercise bundles (rebuilt with `npm run build`)
+public/data/
 
 # Dependencies, logs & archives
 node_modules/

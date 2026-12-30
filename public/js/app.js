@@ -4,6 +4,7 @@ import { GrammarMap } from './map.js';
 import { DetailDrawer } from './detail.js';
 import { GrammarSearch } from './search.js';
 import { ReviewModal } from './review.js';
+import { ModuleExamModal } from './exam.js';
 
 const showError = (msg) => {
   const el = document.getElementById('app-error');
@@ -105,6 +106,7 @@ async function init() {
 
   let map;
   let drawer;
+  let examModal;
 
   const openTopic = (topicId, updateHash = true) => {
     if (!curriculum.topics.some((t) => t.id === topicId)) return;
@@ -115,6 +117,16 @@ async function init() {
       history.replaceState(null, '', `#topic=${topicId}`);
     }
   };
+
+  examModal = new ModuleExamModal({
+    modal: document.getElementById('exam-modal'),
+    titleEl: document.getElementById('exam-modal-title'),
+    bodyEl: document.getElementById('exam-body'),
+    closeBtn: document.getElementById('exam-close-btn'),
+    curriculum,
+    state,
+    onOpenTopic: (id) => openTopic(id),
+  });
 
   map = new GrammarMap({
     viewport: document.getElementById('map-view'),
@@ -127,6 +139,7 @@ async function init() {
     curriculum,
     state,
     onSelectTopic: (id) => openTopic(id),
+    onStartModuleTest: (catId) => examModal.open(catId),
   });
 
   drawer = new DetailDrawer({
@@ -328,7 +341,8 @@ async function init() {
       e.preventDefault();
       document.getElementById('search-input').focus();
     } else if (e.key === 'Escape') {
-      if (!settingsModal.hidden) settingsModal.hidden = true;
+      if (!document.getElementById('exam-modal').hidden) examModal.close();
+      else if (!settingsModal.hidden) settingsModal.hidden = true;
       else if (!document.getElementById('review-modal').hidden) reviewModal.close();
       else if (drawer.currentTopicId) drawer.close();
     }
