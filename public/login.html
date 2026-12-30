@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sign in — Sweacher</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="login-body">
+  <main class="login-shell">
+    <div class="login-card">
+      <div class="login-header">
+        <span class="brand-badge login-badge" aria-hidden="true">SE</span>
+        <div>
+          <h1>Swedish Grammar</h1>
+          <p class="muted-small">Sign in to access your grammar map and synced progress.</p>
+        </div>
+      </div>
+
+      <form id="login-form" class="login-form" novalidate>
+        <div class="field-group">
+          <label for="login-username">Username</label>
+          <input
+            id="login-username"
+            name="username"
+            type="text"
+            autocomplete="username"
+            autocapitalize="none"
+            spellcheck="false"
+            required
+            placeholder="Your username"
+          />
+        </div>
+
+        <div class="field-group">
+          <label for="login-password">Password</label>
+          <input
+            id="login-password"
+            name="password"
+            type="password"
+            autocomplete="current-password"
+            required
+            placeholder="Your password"
+          />
+        </div>
+
+        <div id="login-error" class="login-error" role="alert" hidden></div>
+
+        <button id="login-submit" type="submit" class="btn btn-primary login-submit">
+          Sign in
+        </button>
+      </form>
+
+      <p class="login-footnote">
+        Private workspace · Accounts are managed manually.
+      </p>
+    </div>
+  </main>
+
+  <script type="module" src="./js/login.js"></script>
+</body>
+</html>

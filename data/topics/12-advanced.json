@@ -1,0 +1,406 @@
+[
+  {
+    "id": "adv-indirect-speech",
+    "categoryId": "cat-advanced",
+    "order": 1,
+    "title": "Indirect speech",
+    "tagline": "Reporting statements & questions",
+    "shortSummary": "Indirect speech (indirekt tal) reports what someone said or asked without quotation marks. It uses 'att' for statements, 'om' for yes/no questions, and 'question word (+ som)' for wh-questions—all following BIFF word order.",
+    "fullExplanation": [
+      "When switching from direct to indirect speech, three calm adjustments happen together: (1) choose the right connector ('att', 'om', or a question word—adding 'som' if the question word is the subject), (2) switch to subordinate-clause word order (no inversion, BIFF for 'inte'), and (3) shift pronouns and tenses when reporting from a past perspective ('Jag är trött' → 'Hon sa att hon var trött').",
+      "Notice that indirect yes/no questions NEVER invert the verb—instead, use 'om' (if/whether): Direct: 'Kommer du?' → Indirect: 'Hon frågade om jag kom.' Direct wh-question: 'Vem ringde?' → Indirect: 'Han undrade vem som ringde.'"
+    ],
+    "rules": [
+      {
+        "heading": "Direct → indirect speech conversions",
+        "table": {
+          "headers": ["Type", "Direct speech", "Indirect speech", "Rule"],
+          "rows": [
+            ["Statement", "\"Jag jobbar inte.\"", "Han sa att han inte jobbade.", "att + BIFF + tense shift"],
+            ["Yes/No question", "\"Bor du här?\"", "Hon frågade om jag bodde här.", "om (no inversion!)"],
+            ["Wh-question (obj.)", "\"Var bor du?\"", "Han frågade var jag bodde.", "wh-word + S + V"],
+            ["Wh-question (subj.)", "\"Vad hände?\"", "Hon undrade vad som hände.", "wh-word + som + V"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Hon sa att hon inte hade tid.", "en": "She said that she didn't have time.", "highlight": "att hon inte hade", "note": "BIFF + tense shift (har → hade)." },
+      { "sv": "Han frågade om jag ville följa med.", "en": "He asked if I wanted to come along.", "highlight": "om jag ville", "note": "'om' introduces indirect yes/no question." },
+      { "sv": "Läraren frågade vad jag hette.", "en": "The teacher asked what my name was.", "highlight": "vad jag hette", "note": "No inversion in indirect question." },
+      { "sv": "De undrade vem som hade ringt.", "en": "They wondered who had called.", "highlight": "vem som hade", "note": "'som' required for subject question word." },
+      { "sv": "Sara säger att hon kommer snart.", "en": "Sara says that she is coming soon.", "highlight": "säger ... kommer", "note": "No tense shift when reporting verb is present." },
+      { "sv": "Vi frågade när tåget gick.", "en": "We asked when the train left.", "highlight": "när tåget gick", "note": "Straight order inside indirect question." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Forgetting 'som' after subject question words",
+        "wrong": "Jag vet inte vem kom.",
+        "right": "Jag vet inte vem som kom.",
+        "explanation": "Add 'som' whenever vem/vad/vilken acts as the subject of the indirect question."
+      },
+      {
+        "title": "Keeping direct-question inversion",
+        "wrong": "Hon frågade var bor jag.",
+        "right": "Hon frågade var jag bor / bodde.",
+        "explanation": "Indirect questions are subordinate clauses—always Subject before Verb."
+      }
+    ],
+    "connections": [
+      { "targetId": "wo-subordinate", "type": "builds_on", "reason": "Indirect clauses follow subordinate BIFF order." },
+      { "targetId": "pron-interrogative", "type": "builds_on", "reason": "Uses vem/vad/vilken + som in indirect questions." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Report: 'Har du tid?' → 'Hon frågade ___'",
+        "options": ["har jag tid.", "om jag hade tid.", "att jag hade tid.", "om hade jag tid."],
+        "answerIndex": 1,
+        "explanation": "Indirect yes/no questions use 'om' + straight subordinate order + past shift."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Han frågade vem ___ vann matchen.'",
+        "acceptedAnswers": ["som"],
+        "hint": "Mandatory after subject question word.",
+        "explanation": "Add 'som' because 'vem' is the subject."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Report: 'Jag dricker inte kaffe.' → 'Han sa ___'",
+        "options": ["att han dricker inte kaffe.", "att han inte drack kaffe.", "om han inte drack kaffe.", "att inte han drack kaffe."],
+        "answerIndex": 1,
+        "explanation": "att + BIFF ('inte drack') + past tense shift."
+      }
+    ],
+    "masteryCriteria": [
+      "I report statements with 'att', yes/no questions with 'om', and subject wh-questions with 'som'.",
+      "I apply BIFF word order and shift tenses naturally after past reporting verbs.",
+      "I avoid keeping direct-question inversion inside indirect questions."
+    ]
+  },
+  {
+    "id": "adv-relative-clauses",
+    "categoryId": "cat-advanced",
+    "order": 2,
+    "title": "Relative clauses in depth",
+    "tagline": "Restrictive, non-restrictive & prepositions",
+    "shortSummary": "Beyond basic 'som', advanced relative clauses handle stranded prepositions (Stolen jag sitter på), formal 'vilken' after prepositions, whole-clause 'vilket', and commas separating extra information.",
+    "fullExplanation": [
+      "Swedish distinguishes two types of relative clauses with subtle punctuation: a restrictive (necessary) clause narrows down which noun you mean and takes NO comma ('Mannen som bor i huset är läkare'). A non-restrictive clause adds bonus information about an already identified noun and takes commas ('Min bror, som bor i Lund, är läkare').",
+      "With prepositions, everyday Swedish prefers 'som' with the preposition left at the end (preposition stranding): 'Huset som vi bor i.' Formal writing sometimes moves the preposition in front of 'vilken/vilket/vilka': 'Huset i vilket vi bor.' Note that you can NEVER put a preposition directly before 'som' (*'Huset i som vi bor')."
+    ],
+    "rules": [
+      {
+        "heading": "Everyday vs formal preposition placement",
+        "table": {
+          "headers": ["Style", "Pattern", "Example"],
+          "rows": [
+            ["Everyday (preferred)", "(som) … preposition at end", "Stolen (som) jag sitter på är hård."],
+            ["Formal writing", "preposition + vilken/vilket/vilka", "Stolen på vilken jag sitter är hård."],
+            ["Whole-clause comment", ", vilket + verb", "Han kom i tid, vilket överraskade oss."],
+            ["Never allowed", "preposition + som", "✗ Stolen på som jag sitter"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Min syster, som bor i Oslo, kommer på besök.", "en": "My sister, who lives in Oslo, is coming to visit.", "highlight": ", som bor i Oslo,", "note": "Non-restrictive clause gets commas." },
+      { "sv": "Vännen jag pratade med heter Erik.", "en": "The friend I talked to is named Erik.", "highlight": "pratade med", "note": "Object 'som' omitted; preposition stranded." },
+      { "sv": "Det var en fråga som ingen kunde svara på.", "en": "It was a question that no one could answer.", "highlight": "som ingen kunde svara på", "note": "Preposition 'på' at the end." },
+      { "sv": "Hon fick jobbet, vilket gjorde hela familjen glad.", "en": "She got the job, which made the whole family happy.", "highlight": ", vilket", "note": "Comments on the entire clause." },
+      { "sv": "Rummet i vilket mötet hölls var fullt.", "en": "The room in which the meeting was held was full.", "highlight": "i vilket", "note": "Formal preposition + 'vilket'." },
+      { "sv": "Staden vars historia är lång lockar många turister.", "en": "The city whose history is long attracts many tourists.", "highlight": "vars", "note": "Formal/neutral possessive relative." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Putting a preposition right before 'som'",
+        "wrong": "Boken om som jag berättade.",
+        "right": "Boken (som) jag berättade om.",
+        "explanation": "Never put a preposition before 'som'—strand it at the end (or use formal 'om vilken')."
+      },
+      {
+        "title": "Using 'vilken' when 'som' is more natural",
+        "explanation": "In everyday Swedish, 'vilken/vilket/vilka' sounds stiff for simple noun clauses. Save 'vilket' for commenting on an entire previous clause."
+      }
+    ],
+    "connections": [
+      { "targetId": "pron-relative", "type": "builds_on", "reason": "Expands basic som, vars, där, dit, and vilket." },
+      { "targetId": "wo-subordinate", "type": "builds_on", "reason": "Relative clauses are subordinate clauses obeying BIFF." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Which sentence is grammatically correct?",
+        "options": ["Staden i som jag bor.", "Staden som jag bor i.", "Staden som i jag bor.", "Staden i där jag bor."],
+        "answerIndex": 1,
+        "explanation": "Keep the preposition at the end of a 'som'-clause."
+      },
+      {
+        "type": "fill",
+        "prompt": "Refer to the whole clause: 'Vi missade bussen, ___ var synd.'",
+        "acceptedAnswers": ["vilket"],
+        "hint": "Neuter relative pronoun for an entire idea.",
+        "explanation": "Use 'vilket' to comment on the whole previous clause."
+      },
+      {
+        "type": "mcq",
+        "prompt": "In formal Swedish, what replaces 'som … i' when referring to 'en stad'?",
+        "options": ["i som", "i vilken", "i vilket", "i vars"],
+        "answerIndex": 1,
+        "explanation": "'Stad' is an en-word, so formal preposition + relative is 'i vilken'."
+      }
+    ],
+    "masteryCriteria": [
+      "I strand prepositions naturally at the end of 'som'-clauses and never write 'prep + som'.",
+      "I use commas properly for non-restrictive relative clauses.",
+      "I recognize formal 'prep + vilken/vilket/vilka'."
+    ]
+  },
+  {
+    "id": "adv-emphasis-focus",
+    "categoryId": "cat-advanced",
+    "order": 3,
+    "title": "Emphasis & focus",
+    "tagline": "Cleft sentences & topicalization",
+    "shortSummary": "Swedish highlights new or important information with two sleek tools: topicalization (moving any word to slot 1 with V2) and cleft sentences ('Det är/var … som …', meaning 'It is/was X that…').",
+    "fullExplanation": [
+      "Topicalization is the simplest spotlight in Swedish: pull the word you want to emphasize straight into slot 1, and let V2 swap the verb and subject: 'Kaffe gillar jag, men inte te' (Coffee I like, but not tea). It works with objects, time, place, and even adjectives!",
+      "Cleft sentences (utbrytning) add an even stronger spotlight: wrap the focused word in 'Det är/var [FOCUS] som [rest]': 'Det var Lisa som ringde' (It was Lisa who called). You even use it inside questions: 'Vem var det som ringde?' (Who was it that called?)."
+    ],
+    "rules": [
+      {
+        "heading": "Two main emphasis strategies",
+        "table": {
+          "headers": ["Strategy", "Pattern", "Example", "Nuance"],
+          "rows": [
+            ["Topicalization", "Focus in slot 1 + V + S", "Den boken läste jag i går.", "Spotlights 'that book'"],
+            ["Cleft sentence", "Det är/var + Focus + som …", "Det var i går som vi ses/sågs.", "Strong contrast ('not today')"],
+            ["Cleft question", "Vem/Vad är det som …?", "Vad är det som händer?", "Natural, softer question"],
+            ["Contrastive 'ju/väl'", "Add modal particle", "Det var ju DU som sa det!", "Strong spoken emphasis"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Det var Anna som bakade kakan.", "en": "It was Anna who baked the cake.", "highlight": "Det var Anna som", "note": "Cleft focuses on 'Anna'." },
+      { "sv": "Det är på fredag som vi åker.", "en": "It is on Friday that we're leaving.", "highlight": "Det är på fredag som", "note": "Cleft focuses on time." },
+      { "sv": "Henne har jag aldrig träffat.", "en": "Her, I have never met.", "highlight": "Henne har jag", "note": "Object topicalization + V2." },
+      { "sv": "Vad är det som låter?", "en": "What is that noise? / What is it that's making sound?", "highlight": "Vad är det som", "note": "Very common spoken cleft question." },
+      { "sv": "Trött är jag, men jag ska ändå gå.", "en": "Tired I am, but I'll still go.", "highlight": "Trött är jag", "note": "Adjective topicalization." },
+      { "sv": "Det var inte jag som gjorde det!", "en": "It wasn't me who did it!", "highlight": "Det var inte jag som", "note": "Negated cleft sentence." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Forgetting 'som' in cleft sentences",
+        "wrong": "Det var Erik bakade kakan.",
+        "right": "Det var Erik som bakade kakan.",
+        "explanation": "The cleft frame always uses 'som' (never 'vem' or 'att') to introduce the rest of the clause."
+      },
+      {
+        "title": "Forgetting V2 after topicalization",
+        "wrong": "Den boken jag läste i går.",
+        "right": "Den boken läste jag i går.",
+        "explanation": "Moving an object or adverb to slot 1 always requires inverting the finite verb and subject."
+      }
+    ],
+    "connections": [
+      { "targetId": "wo-v2", "type": "builds_on", "reason": "Topicalization relies directly on V2 inversion." },
+      { "targetId": "pron-relative", "type": "builds_on", "reason": "Cleft sentences use relative 'som'." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Which sentence uses a cleft to emphasize 'yesterday'?",
+        "options": ["I går var det som jag kom.", "Det var i går som jag kom.", "Det var i går att jag kom.", "Jag kom det var i går."],
+        "answerIndex": 1,
+        "explanation": "Cleft pattern: 'Det var + [focus] + som + clause'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete the cleft question: 'Vad är det ___ händer?'",
+        "acceptedAnswers": ["som"],
+        "hint": "Always the same connector in clefts.",
+        "explanation": "Vad är det som händer?"
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sentence correctly topicalizes the object 'den filmen'?",
+        "options": ["Den filmen jag såg i går.", "Den filmen såg jag i går.", "Såg jag den filmen i går.", "I går den filmen såg jag."],
+        "answerIndex": 1,
+        "explanation": "Object in slot 1 triggers V2: 'såg jag'."
+      }
+    ],
+    "masteryCriteria": [
+      "I can build cleft sentences with 'Det är/var … som …' to highlight key information.",
+      "I use topicalization with V2 inversion comfortably.",
+      "I form natural cleft questions like 'Vad är det som händer?'."
+    ]
+  },
+  {
+    "id": "adv-fixed-expressions",
+    "categoryId": "cat-advanced",
+    "order": 4,
+    "title": "Common fixed expressions",
+    "tagline": "Idioms, connectors & everyday chunks",
+    "shortSummary": "Natural Swedish relies on compact, ready-made expressions—like 'det spelar ingen roll' (it doesn't matter), 'så klart' (of course), 'i alla fall' (anyway), and 'på grund av' (because of).",
+    "fullExplanation": [
+      "Learning high-frequency chunks saves mental energy during real conversations: you don't have to assemble every word from scratch. Swedish connectors like 'i alla fall' (anyway / at least), 'dessutom' (besides / moreover), 'däremot' (however / on the other hand), and 'trots allt' (despite everything) also double as smooth transitions in writing.",
+      "Pay attention to whether a fixed phrase is a preposition phrase (på grund av + noun) or a sentence connector (däremot = adverb triggering V2 when placed first!)."
+    ],
+    "rules": [
+      {
+        "heading": "High-value Swedish expressions",
+        "table": {
+          "headers": ["Swedish chunk", "English meaning", "Example"],
+          "rows": [
+            ["det spelar ingen roll", "it doesn't matter", "Det spelar ingen roll för mig."],
+            ["i alla fall", "anyway / at least", "Vi försökte i alla fall."],
+            ["på grund av", "because of (+ noun)", "Inställt på grund av snö."],
+            ["tack vare", "thanks to (+ noun)", "Tack vare dig hann vi!"],
+            ["för det mesta", "mostly / usually", "Jag jobbar hemma för det mesta."],
+            ["så klart / självklart", "of course", "Så klart att du får komma!"],
+            ["dessutom / däremot", "moreover / however", "Däremot regnade det inte."],
+            ["det beror på", "it depends", "Det beror på när vi åker."]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Vi tar en paus, så klart!", "en": "We'll take a break, of course!", "highlight": "så klart", "note": "Warm, everyday agreement." },
+      { "sv": "Tåget är försenat på grund av vädret.", "en": "The train is delayed because of the weather.", "highlight": "på grund av", "note": "Always followed by a noun, not a clause." },
+      { "sv": "Tack vare din hjälp blev allt klart.", "en": "Thanks to your help, everything got finished.", "highlight": "Tack vare", "note": "Positive cause." },
+      { "sv": "Det regnade. Däremot var det varmt.", "en": "It rained. However, it was warm.", "highlight": "Däremot var det", "note": "V2 inversion after 'Däremot'." },
+      { "sv": "Det spelar ingen roll vilket vi väljer.", "en": "It doesn't matter which one we choose.", "highlight": "spelar ingen roll", "note": "Literally 'plays no role'." },
+      { "sv": "För det mesta cyklar jag till jobbet.", "en": "Mostly / usually I cycle to work.", "highlight": "För det mesta", "note": "Triggers V2 at start." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Using 'på grund av' before a full clause",
+        "wrong": "på grund av jag var sjuk",
+        "right": "på grund av sjukdom / eftersom jag var sjuk",
+        "explanation": "'På grund av' takes a noun phrase. Before a full clause (S + V), use 'eftersom' or 'därför att'."
+      },
+      {
+        "title": "Forgetting V2 after fronted 'däremot' or 'dessutom'",
+        "wrong": "Däremot det var varmt.",
+        "right": "Däremot var det varmt.",
+        "explanation": "Connectors like 'däremot' and 'dessutom' are adverbs, so they take slot 1 and invert verb and subject."
+      }
+    ],
+    "connections": [
+      { "targetId": "conj-subordinating", "type": "related", "reason": "Contrast noun-taking 'på grund av' with clause-taking 'eftersom'." },
+      { "targetId": "wo-v2", "type": "related", "reason": "Fronted connectors like 'däremot' and 'dessutom' trigger V2." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "What does 'Det spelar ingen roll' mean?",
+        "options": ["It's not playing.", "It doesn't matter.", "It's very important.", "I don't know."],
+        "answerIndex": 1,
+        "explanation": "Literally 'it plays no role' = it doesn't matter."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete 'thanks to': '___ vare dig klarade vi det!'",
+        "acceptedAnswers": ["tack"],
+        "hint": "Opposite of 'på grund av' (positive).",
+        "explanation": "'tack vare' = thanks to."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which phrase correctly finishes 'Tåget ställdes in ___ stormen' (because of the storm)?",
+        "options": ["eftersom", "på grund av", "därför", "trots"],
+        "answerIndex": 1,
+        "explanation": "'Stormen' is a noun, so use 'på grund av'."
+      }
+    ],
+    "masteryCriteria": [
+      "I use core chunks like spelar ingen roll, i alla fall, för det mesta, and så klart.",
+      "I pair 'på grund av' and 'tack vare' with nouns, not full clauses.",
+      "I trigger V2 after fronted sentence connectors like däremot and dessutom."
+    ]
+  },
+  {
+    "id": "adv-style",
+    "categoryId": "cat-advanced",
+    "order": 5,
+    "title": "Spoken vs written Swedish",
+    "tagline": "Register shifts & everyday reductions",
+    "shortSummary": "Swedish sounds noticeably different in relaxed speech than in formal writing. Knowing pairs like dom/de/dem, mej/mig, nåt/något, and sa/sade helps you understand real Swedes effortlessly—and write cleanly too.",
+    "fullExplanation": [
+      "In spoken Swedish, many common words smoothly shorten: 'de/dem' merge into 'dom', 'mig/dig/sig' sound like 'mej/dej/sej', 'någon/något' become 'nån/nåt', 'sådan/sådant' become 'sån/sånt', and the verb 'äro/sade/lade' are written 'är/sa/la' even in neutral journalism.",
+      "Syntax also shifts slightly by register: formal writing uses more s-passive ('Beslutet fattades'), compound nouns, and formal connectors ('dock', 'emellertid', 'vidare'). Everyday speech prefers active sentences with 'man' or 'de' ('Man bestämde'), 'den här' over 'denna', and soft particles like 'ju', 'nog', and 'liksom'."
+    ],
+    "rules": [
+      {
+        "heading": "Spoken vs written Swedish pairs",
+        "table": {
+          "headers": ["Written (standard)", "Spoken (everyday)", "English"],
+          "rows": [
+            ["de / dem", "dom", "they / them"],
+            ["mig / dig / sig", "mej / dej / sej", "me / you / self"],
+            ["någon / något / några", "nån / nåt / nåra", "some / any"],
+            ["sådan / sådant / sådana", "sån / sånt / såna", "such / like that"],
+            ["den här boken", "denna bok (formal written)", "this book"],
+            ["sedan / för att", "sen / för å", "then / in order to"],
+            ["inte sant? / eller hur?", "va? / visst?", "right?"],
+            ["sade / lade / tagit", "sa / la / tatt (very casual)", "said / put / taken"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Written: De frågade om jag hade något att säga.", "en": "They asked if I had anything to say.", "highlight": "De ... något", "note": "Formal/neutral spelling." },
+      { "sv": "Spoken: Dom fråga om ja hade nåt å säga.", "en": "(Same sentence in relaxed speech)", "highlight": "Dom ... nåt", "note": "Understand this, write the standard version." },
+      { "sv": "Written: Denna regel gäller samtliga deltagare.", "en": "This rule applies to all participants.", "highlight": "Denna regel", "note": "Formal written style." },
+      { "sv": "Spoken: Den här regeln gäller alla.", "en": "This rule applies to everyone.", "highlight": "Den här regeln", "note": "Warm, natural everyday style." },
+      { "sv": "Written: Det är dock viktigt att vänta.", "en": "However, it is important to wait.", "highlight": "dock", "note": "'dock' is mostly written." },
+      { "sv": "Spoken: Men det är ju viktigt att vänta.", "en": "But it's important to wait, you know.", "highlight": "Men ... ju", "note": "Spoken prefers 'men' + 'ju'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Writing casual spoken spellings in formal texts",
+        "wrong": "Dom sa att nåt va fel med mej.",
+        "right": "De sa att något var fel med mig.",
+        "explanation": "Use standard written forms (de/dem, något, var, mig) in emails, essays, and work documents."
+      },
+      {
+        "title": "Sounding overly stiff in casual conversation",
+        "explanation": "Words like 'emellertid', 'samtliga', and formal 'denna bok' are great in reports—switch to 'men', 'alla', and 'den här boken' when chatting."
+      }
+    ],
+    "connections": [
+      { "targetId": "pron-personal", "type": "builds_on", "reason": "de/dem → dom and mig/dig/sig → mej/dej/sej." },
+      { "targetId": "verb-passive", "type": "related", "reason": "Formal writing favors s-passive; speech favors active 'man'." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "What written words correspond to spoken 'nån' and 'nåt'?",
+        "options": ["nu / natt", "någon / något", "när / nytt", "ingen / inget"],
+        "answerIndex": 1,
+        "explanation": "någon → nån; något → nåt."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sentence fits a formal report best?",
+        "options": ["Den här regeln funkar för alla.", "Denna regel gäller samtliga.", "Dom säger att nåt händer.", "Men det är ju viktigt."],
+        "answerIndex": 1,
+        "explanation": "'Denna' + indefinite noun + 'samtliga' is classic formal written Swedish."
+      },
+      {
+        "type": "fill",
+        "prompt": "Write the standard written form of spoken 'sen' (then / later):",
+        "acceptedAnswers": ["sedan"],
+        "hint": "Spoken drops the 'd'.",
+        "explanation": "Spoken 'sen' corresponds to written 'sedan'."
+      }
+    ],
+    "masteryCriteria": [
+      "I understand common spoken reductions (dom, mej, nån, nåt, sån, sen).",
+      "I switch cleanly to standard written Swedish in emails and formal texts.",
+      "I recognize formal connectors like 'dock' and 'samtliga'."
+    ]
+  }
+]

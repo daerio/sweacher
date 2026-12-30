@@ -1,0 +1,262 @@
+[
+  {
+    "id": "conj-coordinating",
+    "categoryId": "cat-conjunctions",
+    "order": 1,
+    "title": "Coordinating conjunctions",
+    "tagline": "och, men, eller, för, så",
+    "shortSummary": "Coordinating conjunctions join two equal words, phrases, or main clauses without changing word order. The five classics are och (and), men (but), eller (or), för (because/for), and så (so).",
+    "fullExplanation": [
+      "Think of coordinating conjunctions as neutral glue sitting BETWEEN two complete clauses. They do NOT count as position 1 in V2 word order, and they do NOT trigger subordinate-clause BIFF order—both sides keep normal main-clause word order!",
+      "For example: 'Jag dricker inte kaffe, MEN jag dricker gärna te.' Notice 'inte' stays AFTER 'dricker'. Compare 'för' (coordinating = 'because/for') with 'eftersom' (subordinating = 'since/because'): 'Han stannade hemma, för han mådde inte bra' (main-clause order: inte AFTER mådde) vs 'Han stannade hemma eftersom han inte mådde bra' (bisats order: inte BEFORE mådde)."
+    ],
+    "rules": [
+      {
+        "heading": "The 5 coordinating conjunctions",
+        "table": {
+          "headers": ["Swedish", "English", "Word order effect", "Example"],
+          "rows": [
+            ["och", "and", "None (keeps huvudsats)", "Jag läser och han lyssnar."],
+            ["men", "but", "None (keeps huvudsats)", "Hon är trött, men hon jobbar ändå."],
+            ["eller", "or", "None (keeps huvudsats)", "Tar du kaffe eller te?"],
+            ["för", "for / because", "None (keeps huvudsats)", "Vi stannar, för det regnar inte än."],
+            ["så", "so (therefore)", "None (keeps huvudsats)", "Det var kallt, så vi tog bussen."]
+          ]
+        }
+      },
+      {
+        "heading": "Bonus pair conjunctions",
+        "bullets": [
+          "både … och (both … and)",
+          "antingen … eller (either … or)",
+          "varken … eller (neither … nor)"
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Vi åt frukost och drack kaffe.", "en": "We ate breakfast and drank coffee.", "highlight": "och", "note": "Links two equal verb phrases." },
+      { "sv": "Hon vill komma, men hon har inte tid.", "en": "She wants to come, but she doesn't have time.", "highlight": "men ... har inte", "note": "Keeps main-clause order after 'men'." },
+      { "sv": "Ska vi gå hem eller stanna en stund?", "en": "Should we go home or stay a while?", "highlight": "eller", "note": "Choice." },
+      { "sv": "Han gick hem tidigt, för han kände sig inte bra.", "en": "He went home early, for he didn't feel well.", "highlight": "för ... kände sig inte", "note": "'för' keeps 'inte' after the verb." },
+      { "sv": "Det snöade mycket, så tågen blev försenade.", "en": "It snowed a lot, so the trains were delayed.", "highlight": "så", "note": "Result clause keeps main-clause order." },
+      { "sv": "Hon talar varken tyska eller franska.", "en": "She speaks neither German nor French.", "highlight": "varken ... eller", "note": "Do NOT add 'inte' with 'varken'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Adding 'inte' with 'varken … eller'",
+        "wrong": "Jag gillar inte varken kaffe eller te.",
+        "right": "Jag gillar varken kaffe eller te.",
+        "explanation": "'Varken … eller' is already negative—adding 'inte' creates an awkward double negative."
+      },
+      {
+        "title": "Treating 'och/men' as position 1 in V2",
+        "wrong": "…men gick han inte hem.",
+        "right": "…men han gick inte hem.",
+        "explanation": "Coordinating conjunctions stand outside the clause; the next clause restarts counting at position 1."
+      }
+    ],
+    "connections": [
+      { "targetId": "conj-subordinating", "type": "related", "reason": "Contrast: subjunctions change word order; conjunctions do not." },
+      { "targetId": "conj-bisats-huvudsats", "type": "related", "reason": "Full side-by-side comparison of clause types." },
+      { "targetId": "wo-v2", "type": "related", "reason": "Explains why conjunctions do not count as slot 1." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Which sentence has correct word order after 'för'?",
+        "options": ["Jag stannar, för jag inte orkar gå.", "Jag stannar, för jag orkar inte gå.", "Jag stannar, för orkar jag inte gå.", "Jag stannar, för orkar inte jag gå."],
+        "answerIndex": 1,
+        "explanation": "'För' is a coordinating conjunction, so main-clause order applies: 'orkar inte'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Hon äter ___ kött ___ fisk.' (neither … nor — fill in the FIRST word)",
+        "acceptedAnswers": ["varken"],
+        "hint": "Pairs with 'eller'.",
+        "explanation": "varken … eller = neither … nor."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which of these is NOT a coordinating conjunction?",
+        "options": ["och", "men", "eftersom", "eller"],
+        "answerIndex": 2,
+        "explanation": "'Eftersom' is a subordinating conjunction (subjunktion) that starts a bisats."
+      }
+    ],
+    "masteryCriteria": [
+      "I know all five coordinating conjunctions (och, men, eller, för, så).",
+      "I keep main-clause word order after them and never count them as V2 slot 1.",
+      "I use varken … eller without adding 'inte'."
+    ]
+  },
+  {
+    "id": "conj-subordinating",
+    "categoryId": "cat-conjunctions",
+    "order": 2,
+    "title": "Subordinating conjunctions",
+    "tagline": "att, eftersom, när, om, fast, trots att",
+    "shortSummary": "Subordinating conjunctions (subjunktioner) open a dependent clause (bisats) that cannot stand alone. Inside that clause, Swedish always switches to subordinate word order (BIFF: inte/adverbs BEFORE the verb).",
+    "fullExplanation": [
+      "Whenever you say 'att' (that), 'eftersom' (because/since), 'när' (when), 'om' (if/whether), 'medan' (while), 'innan' (before), 'fast / även om / trots att' (even though/although), or 'därför att' (because), you have opened a bisats. The moment a bisats starts, look for any sentence adverb (inte, alltid, aldrig, ofta) and place it BEFORE the finite verb.",
+      "Another big bonus: if you place the ENTIRE bisats first in the sentence, it counts as slot 1 of the main clause—so the main clause immediately inverts its verb and subject! 'Om det regnar, stannar vi hemma.' (NOT 'vi stannar hemma')."
+    ],
+    "rules": [
+      {
+        "heading": "Essential subjunctions by meaning",
+        "table": {
+          "headers": ["Category", "Subjunctions", "English"],
+          "rows": [
+            ["Statement", "att", "that"],
+            ["Cause", "eftersom, därför att", "since, because"],
+            ["Time", "när, då, medan, innan, sedan, tills", "when, while, before, since, until"],
+            ["Condition", "om, ifall, så länge", "if, in case, as long as"],
+            ["Contrast", "fast, fastän, även om, trots att", "although, even though, despite the fact that"],
+            ["Indirect question", "om, hur, varför, vem som", "whether, how, why, who"]
+          ]
+        }
+      },
+      {
+        "heading": "When a bisats goes first",
+        "bullets": [
+          "Formula: [Bisats], [Verb] [Subject] …",
+          "Example: 'Eftersom jag inte har bil, tar jag bussen.'"
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Hon sa att hon inte kan komma.", "en": "She said that she can't come.", "highlight": "att hon inte kan", "note": "BIFF: 'inte' before 'kan'." },
+      { "sv": "Eftersom det inte regnar går vi ut.", "en": "Since it isn't raining, we're going out.", "highlight": "inte regnar går vi", "note": "Bisats first → 'går vi' inverted." },
+      { "sv": "Jag läser medan jag väntar på bussen.", "en": "I read while I wait for the bus.", "highlight": "medan", "note": "Time subjunction." },
+      { "sv": "Vi går ut även om det blåser.", "en": "We're going out even though it's windy.", "highlight": "även om", "note": "Contrast subjunction." },
+      { "sv": "Hon undrar om vi vill följa med.", "en": "She wonders if/whether we want to come along.", "highlight": "om", "note": "Indirect yes/no question uses 'om'." },
+      { "sv": "Tvätta händerna innan du äter!", "en": "Wash your hands before you eat!", "highlight": "innan", "note": "Note: 'innan' before clause; 'före' before noun." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Confusing 'för' vs 'därför att' vs 'eftersom'",
+        "explanation": "'För' = coordinating (inte after verb). 'Eftersom' and 'därför att' = subordinating (inte before verb). Use 'eftersom' at the start of a sentence; 'därför att' works best after the main clause."
+      },
+      {
+        "title": "Forgetting V2 inversion after a fronted bisats",
+        "wrong": "När jag kommer hem, jag lagar mat.",
+        "right": "När jag kommer hem, lagar jag mat.",
+        "explanation": "The whole 'när'-clause fills slot 1, so the main clause verb 'lagar' must come right after the comma."
+      }
+    ],
+    "connections": [
+      { "targetId": "conj-bisats-huvudsats", "type": "related", "reason": "Visual comparison of main vs subordinate clauses." },
+      { "targetId": "wo-subordinate", "type": "related", "reason": "Deep dive into the BIFF word-order template." },
+      { "targetId": "wo-inversion", "type": "related", "reason": "Fronting a bisats triggers main-clause inversion." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct sentence starting with a bisats:",
+        "options": ["När jag har tid, jag tränar.", "När jag har tid, tränar jag.", "När har jag tid, tränar jag.", "När jag tid har, tränar jag."],
+        "answerIndex": 1,
+        "explanation": "Inside the bisats: straight order ('jag har'). Main clause after it: inverted V2 ('tränar jag')."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete with 'even though': '___ om det regnar går vi ut.'",
+        "acceptedAnswers": ["även"],
+        "hint": "Two words: ___ om.",
+        "explanation": "'även om' means 'even though'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which word introduces a clause ('before you leave') rather than a noun?",
+        "options": ["före", "innan", "för", "under"],
+        "answerIndex": 1,
+        "explanation": "'Innan' introduces a full clause (innan du går); 'före' precedes a noun (före mötet)."
+      }
+    ],
+    "masteryCriteria": [
+      "I recognize common subjunctions (att, eftersom, när, om, medan, innan, även om, trots att).",
+      "I always place 'inte' and sentence adverbs before the verb inside a bisats.",
+      "I invert Subject and Verb in the main clause when a bisats comes first."
+    ]
+  },
+  {
+    "id": "conj-bisats-huvudsats",
+    "categoryId": "cat-conjunctions",
+    "order": 3,
+    "title": "Bisats vs huvudsats",
+    "tagline": "Spotting the two clause types",
+    "shortSummary": "Every Swedish sentence is built from two kinds of clauses: huvudsats (independent main clause, follows V2) and bisats (dependent subordinate clause, follows BIFF). Knowing which one you are in instantly tells you where every word goes.",
+    "fullExplanation": [
+      "A quick mental test tells them apart: Can the clause stand alone as a full sentence? 'Jag stannar hemma.' — Yes! That is a huvudsats. '…eftersom jag inte mår bra.' — No! That is a bisats (it depends on the main clause to make sense).",
+      "The only word order difference you need to remember at a glance is the dance between the finite verb and the sentence adverb (inte, alltid, aldrig, ofta): huvudsats = Verb THEN inte; bisats = inte THEN Verb."
+    ],
+    "rules": [
+      {
+        "heading": "Side-by-side comparison",
+        "table": {
+          "headers": ["Feature", "Huvudsats (Main clause)", "Bisats (Subordinate clause)"],
+          "rows": [
+            ["Stands alone?", "Yes", "No (introduced by subjunction / som)"],
+            ["Position of finite verb", "Always slot 2 (V2 rule)", "After subject AND sentence adverb"],
+            ["Position of 'inte'", "AFTER finite verb", "BEFORE finite verb (BIFF)"],
+            ["Can invert S and V?", "Yes (if slot 1 ≠ subject)", "No (always Subject → Adv. → Verb)"],
+            ["Example", "Hon kommer inte i dag.", "…att hon inte kommer i dag."]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Huvudsats: Jag vill inte gå ut.", "en": "Main clause: I don't want to go out.", "highlight": "vill inte", "note": "Finite verb before 'inte'." },
+      { "sv": "Bisats: …eftersom jag inte vill gå ut.", "en": "Subordinate: …because I don't want to go out.", "highlight": "inte vill", "note": "'inte' before finite verb." },
+      { "sv": "Huvudsats: I går sov han inte bra.", "en": "Main clause: Yesterday he didn't sleep well.", "highlight": "sov han inte", "note": "Inversion + 'inte' after subject." },
+      { "sv": "Bisats: Hon sa att han inte sov bra i går.", "en": "Subordinate: She said he didn't sleep well yesterday.", "highlight": "han inte sov", "note": "No inversion in bisats, 'inte' before verb." },
+      { "sv": "Mannen som inte svarade var upptagen.", "en": "The man who didn't answer was busy.", "highlight": "som inte svarade", "note": "Relative clause is also a bisats." },
+      { "sv": "Om du inte skyndar dig missar vi bussen.", "en": "If you don't hurry, we'll miss the bus.", "highlight": "du inte skyndar ... missar vi", "note": "BIFF inside bisats; V2 inversion in main clause." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Using V2 inversion inside a bisats",
+        "wrong": "Jag vet att i går gick han hem.",
+        "right": "Jag vet att han gick hem i går.",
+        "explanation": "Subordinate clauses stick strictly to Subjunction → Subject → Sentence adverb → Verb."
+      },
+      {
+        "title": "Treating relative 'som' clauses as main clauses",
+        "wrong": "Boken som jag läser inte är tråkig.",
+        "right": "Boken som jag inte läser är tråkig.",
+        "explanation": "A relative clause introduced by 'som' is a bisats, so BIFF applies inside it."
+      }
+    ],
+    "connections": [
+      { "targetId": "wo-v2", "type": "related", "reason": "Huvudsats architecture." },
+      { "targetId": "wo-subordinate", "type": "related", "reason": "Bisats architecture (BIFF)." },
+      { "targetId": "conj-subordinating", "type": "builds_on", "reason": "Subjunctions signal the start of a bisats." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Which clause is a bisats?",
+        "options": ["Hon läser inte tidningen.", "Men hon läser tidningen.", "Eftersom hon inte läser tidningen.", "I går läste hon tidningen."],
+        "answerIndex": 2,
+        "explanation": "It starts with 'eftersom', cannot stand alone, and places 'inte' before 'läser'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which order is correct inside a bisats?",
+        "options": ["Subjunction + Verb + Subject + inte", "Subjunction + Subject + inte + Verb", "Subjunction + Subject + Verb + inte", "Subjunction + inte + Verb + Subject"],
+        "answerIndex": 1,
+        "explanation": "BIFF: Subject → inte (sentence adverb) → finite Verb."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete the main clause: 'Om det snöar ___ vi hemma.' (stannar)",
+        "acceptedAnswers": ["stannar"],
+        "hint": "Verb immediately after the fronted bisats.",
+        "explanation": "Fronted bisats counts as slot 1, so 'stannar' comes next (V2)."
+      }
+    ],
+    "masteryCriteria": [
+      "I can instantly tell whether a clause is a huvudsats or a bisats.",
+      "I apply V2 only in main clauses and BIFF only in subordinate clauses.",
+      "I remember to invert the main clause when a bisats precedes it."
+    ]
+  }
+]

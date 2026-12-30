@@ -1,0 +1,672 @@
+[
+  {
+    "id": "noun-gender",
+    "categoryId": "cat-nouns",
+    "order": 1,
+    "title": "Gender (en / ett)",
+    "tagline": "Utrum vs neutrum basics",
+    "shortSummary": "Every Swedish noun belongs to one of two grammatical genders: common gender (en-words / utrum) or neuter gender (ett-words / neutrum). Roughly 75–80% of Swedish nouns are en-words, and learning each noun together with its article pays off across the entire language.",
+    "fullExplanation": [
+      "Unlike English (which only has 'a/an'), Swedish splits nouns into two groups that control articles, pronouns, adjectives, and plural endings. En-words (common gender) are by far the largest group—around three out of every four nouns. Ett-words (neuter gender) are fewer, so if you ever have to guess, 'en' is statistically the safer bet.",
+      "Although gender often has to be memorized with the noun, useful semantic and suffix patterns cover a big slice of everyday vocabulary. People, animals (mostly), days, months, and words ending in -are, -ing, -het, -tion, or -else are almost always en-words. Countries, languages, letters, and words ending in -ment, -um, or -ande (abstract concepts) are typically ett-words."
+    ],
+    "rules": [
+      {
+        "heading": "Reliable en- vs ett-word clues",
+        "table": {
+          "headers": ["Usually en-word (utrum)", "Examples", "Usually ett-word (neutrum)", "Examples"],
+          "rows": [
+            ["People & professions", "en lärare, en läkare", "Countries & continents", "ett Sverige, ett Europa"],
+            ["Days, months, seasons", "en måndag, en sommar", "Languages & letters", "ett språk, ett A"],
+            ["-ing / -ning", "en tidning, en övning", "-ment", "ett dokument, ett moment"],
+            ["-het / -else", "en frihet, en händelse", "-um / -eri", "ett museum, ett bageri"],
+            ["-tion / -sion", "en station, en lektion", "Single-syllable materials/things", "ett hus, ett bord, ett barn"]
+          ]
+        }
+      },
+      {
+        "heading": "Best learning habit",
+        "bullets": [
+          "Always learn new nouns as a pair: 'en bok' (not just 'bok'), 'ett bord' (not just 'bord').",
+          "For compound nouns, ONLY the last word determines gender: en barn + ett hus → ett barnhus (wait: en bok + ett bord → ett bokbord; ett hus + en nyckel → en husnyckel)."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "En vän väntar utanför.", "en": "A friend is waiting outside.", "highlight": "En vän", "note": "People are almost always en-words." },
+      { "sv": "Ett barn leker i parken.", "en": "A child is playing in the park.", "highlight": "Ett barn", "note": "Famous exception: 'barn' is an ett-word." },
+      { "sv": "Hon läser en intressant tidning.", "en": "She is reading an interesting newspaper.", "highlight": "en ... tidning", "note": "The suffix -ning reliably predicts 'en'." },
+      { "sv": "Det är ett stort problem.", "en": "It is a big problem.", "highlight": "ett stort problem", "note": "'Problem' is neuter, affecting the adjective too." },
+      { "sv": "Vi besökte ett fint museum.", "en": "We visited a nice museum.", "highlight": "ett ... museum", "note": "Nouns ending in -um are normally ett-words." },
+      { "sv": "Jag köpte en nyckelring.", "en": "I bought a keyring.", "highlight": "en nyckelring", "note": "Last part 'ring' is an en-word." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Assuming living things are always en-words",
+        "wrong": "en barn / en djur / en lejon",
+        "right": "ett barn / ett djur / ett lejon",
+        "explanation": "A few very common words for people and animals are ett-words: barn (child), djur (animal), lejon (lion), får (sheep), bi (bee), och syskon (sibling)."
+      },
+      {
+        "title": "Using the first part of a compound noun for gender",
+        "explanation": "In 'en husnyckel' (a house key), 'hus' is an ett-word, but 'nyckel' is an en-word. The final noun always wins."
+      }
+    ],
+    "connections": [
+      { "targetId": "noun-four-forms", "type": "related", "reason": "Gender determines both the definite suffix (-en/-et) and plural pattern." },
+      { "targetId": "adj-agreement", "type": "related", "reason": "Adjectives take -t after ett-words." },
+      { "targetId": "pron-personal", "type": "related", "reason": "Gender selects 'den' vs 'det' when replacing a noun." },
+      { "targetId": "noun-compounds", "type": "related", "reason": "The final element of a compound sets the gender." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Which article goes with 'tidning' (newspaper)?",
+        "options": ["en", "ett", "den", "det"],
+        "answerIndex": 0,
+        "explanation": "Words ending in -ning/-ing are en-words."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which of these nouns is an ett-word?",
+        "options": ["station", "lärare", "barn", "frihet"],
+        "answerIndex": 2,
+        "explanation": "'Barn' is a high-frequency ett-word."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in 'en' or 'ett': '___ bageri' (a bakery)",
+        "acceptedAnswers": ["ett"],
+        "hint": "Suffix -eri.",
+        "explanation": "Nouns ending in -eri are almost always ett-words."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Ett barn' + 'en bok' → What article does the compound 'barnbok' (children's book) take?",
+        "options": ["en", "ett", "de", "no article"],
+        "answerIndex": 0,
+        "explanation": "The last part of the compound ('bok') decides the gender: en barnbok."
+      }
+    ],
+    "masteryCriteria": [
+      "I always record new nouns together with 'en' or 'ett'.",
+      "I recognize key gender suffixes (-ning, -het, -tion vs -ment, -eri, -um).",
+      "I know that the last word of a compound determines its gender."
+    ]
+  },
+  {
+    "id": "noun-four-forms",
+    "categoryId": "cat-nouns",
+    "order": 2,
+    "title": "The four noun forms",
+    "tagline": "Indefinite, definite, singular, plural",
+    "shortSummary": "Swedish nouns have four core forms: singular indefinite (a book), singular definite (the book), plural indefinite (books), and plural definite (the books). Crucially, Swedish attaches 'the' directly onto the end of the noun.",
+    "fullExplanation": [
+      "Instead of putting a separate word 'the' in front of a noun, Swedish uses a definite suffix: '-en/-n' for en-words and '-et/-t' for ett-words. If the noun already ends in an unstressed vowel (like 'kvinna' or 'äpple'), you just add '-n' or '-t': kvinnan, äpplet.",
+      "In the plural definite, Swedish adds '-na' to most nouns (bilar → bilarna, böcker → böckerna, äpplen → äpplena), and '-en' to zero-plural ett-words (hus → husen, bord → borden). Learning a noun's four forms as a steady rhythm (en bil · bilen · bilar · bilarna) makes grammar feel automatic."
+    ],
+    "rules": [
+      {
+        "heading": "The four-form pattern",
+        "table": {
+          "headers": ["Sg. indefinite", "Sg. definite", "Pl. indefinite", "Pl. definite"],
+          "rows": [
+            ["en flicka", "flickan", "flickor", "flickorna"],
+            ["en bil", "bilen", "bilar", "bilarna"],
+            ["en park", "parken", "parker", "parkerna"],
+            ["ett äpple", "äpplet", "äpplen", "äpplena"],
+            ["ett hus", "huset", "hus", "husen"]
+          ]
+        }
+      },
+      {
+        "heading": "When to use indefinite vs definite",
+        "bullets": [
+          "Indefinite: introducing something new ('Jag har en katt'), after possessives ('min katt'), after 'många/få/någon'.",
+          "Definite: known or already mentioned ('Katten sover'), unique items ('solen', 'jorden'), general facts in some contexts."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Jag köpte en bok. Boken var billig.", "en": "I bought a book. The book was cheap.", "highlight": "en bok ... Boken", "note": "First mention is indefinite; second mention is definite." },
+      { "sv": "Vi bor i ett hus. Huset är gammalt.", "en": "We live in a house. The house is old.", "highlight": "ett hus ... Huset", "note": "Neuter singular definite adds '-et'." },
+      { "sv": "Det står tre bilar på gatan.", "en": "There are three cars on the street.", "highlight": "bilar", "note": "Plural indefinite." },
+      { "sv": "Bilarna körde förbi snabbt.", "en": "The cars drove past quickly.", "highlight": "Bilarna", "note": "Plural definite adds '-na'." },
+      { "sv": "Äpplena är mogna nu.", "en": "The apples are ripe now.", "highlight": "Äpplena", "note": "N-plural adds '-a' (äpplen → äpplena)." },
+      { "sv": "Husen vid sjön är röda.", "en": "The houses by the lake are red.", "highlight": "Husen", "note": "Zero-plural ett-word adds '-en' for plural definite." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Forgetting to drop double vowels",
+        "wrong": "en flicka → flickaen / ett äpple → äppleet",
+        "right": "flickan / äpplet",
+        "explanation": "Nouns ending in a vowel usually take just '-n' or '-t', never '-aen' or '-eet'."
+      },
+      {
+        "title": "Putting 'en' AND '-en' on the same noun",
+        "wrong": "en boken",
+        "right": "en bok (a book) OR boken (the book)",
+        "explanation": "Never combine an indefinite article with a definite suffix."
+      }
+    ],
+    "connections": [
+      { "targetId": "noun-gender", "type": "builds_on", "reason": "Singular definite suffix depends on en vs ett." },
+      { "targetId": "noun-plurals", "type": "related", "reason": "Explains which plural ending a noun belongs to." },
+      { "targetId": "noun-definite-articles", "type": "related", "reason": "Shows when a front article (den/det/de) joins the suffix." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Write the singular definite form of 'en lampa':",
+        "acceptedAnswers": ["lampan"],
+        "hint": "Ends in vowel 'a' → just add -n.",
+        "explanation": "en lampa → lampan."
+      },
+      {
+        "type": "fill",
+        "prompt": "Write the plural definite form of 'ett hus' (plural: hus):",
+        "acceptedAnswers": ["husen"],
+        "hint": "Zero-plural ett-words add -en.",
+        "explanation": "ett hus → huset → hus → husen."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What are the four forms of 'en bil'?",
+        "options": ["bil, bilen, bilar, bilarna", "bil, bilt, biler, bilerna", "bil, bilen, bilor, bilorna", "bil, biler, bilen, bilena"],
+        "answerIndex": 0,
+        "explanation": "'Bil' belongs to the -ar group: bil, bilen, bilar, bilarna."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sentence naturally introduces a new item?",
+        "options": ["Jag såg katten i går.", "Jag såg en katt i går.", "Jag såg en katten i går.", "Jag såg katterna i går."],
+        "answerIndex": 1,
+        "explanation": "New, unspecified items use the indefinite form 'en katt'."
+      }
+    ],
+    "masteryCriteria": [
+      "I can produce all four forms of regular en- and ett-nouns.",
+      "I know to add '-n/-t' after unstressed vowels and '-na/-en' for plural definite.",
+      "I switch naturally from indefinite to definite on second mention."
+    ]
+  },
+  {
+    "id": "noun-plurals",
+    "categoryId": "cat-nouns",
+    "order": 3,
+    "title": "Plural patterns",
+    "tagline": "The 5 Swedish declensions",
+    "shortSummary": "Swedish organizes nouns into five main plural groups: -or, -ar, -er, -n, and zero plural (no ending). Knowing a noun's gender and final letter predicts its plural correctly most of the time.",
+    "fullExplanation": [
+      "Swedish plurals follow clear rhythmic groups called declensions (deklinationer). The first three groups (-or, -ar, -er) are mainly en-words, while groups four (-n) and five (no ending / zero plural) are mainly ett-words—plus professions ending in -are.",
+      "Watch for tiny spelling adjustments: en-words ending in -a drop the -a before adding -or (flicka → flickor). Words ending in unstressed -el, -en, or -er drop the 'e' before -ar (nyckel → nycklar, syster → systrar). And some loanwords and native nouns change their vowel in the plural (stad → städer, bok → böcker)."
+    ],
+    "rules": [
+      {
+        "heading": "The 5 plural groups",
+        "table": {
+          "headers": ["Group", "Ending", "Typical nouns", "Example (sg. → pl.)"],
+          "rows": [
+            ["1", "-or", "en-words ending in -a", "en blomma → blommor"],
+            ["2", "-ar", "Many 1-syllable en-words, -e, -el/-er/-en, -ing", "en bil → bilar, en nyckel → nycklar"],
+            ["3", "-er", "Loanwords, -het, -tion, vowel-change nouns", "en station → stationer, en bok → böcker"],
+            ["4", "-n", "ett-words ending in a vowel", "ett äpple → äpplen, ett piano → pianon"],
+            ["5", "Ø (no change)", "ett-words ending in consonant, -are", "ett hus → hus, en lärare → lärare"]
+          ]
+        }
+      },
+      {
+        "heading": "Plural definite tip",
+        "bullets": [
+          "Groups 1, 2, 3 add '-na': blommorna, bilarna, stationerna.",
+          "Group 4 adds '-a': äpplena, pianona.",
+          "Group 5 adds '-en' for ett-words (husen) and '-na' (dropping final e) for -are nouns (lärarna)."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Det finns många lampor i rummet.", "en": "There are many lamps in the room.", "highlight": "lampor", "note": "Group 1: en lampa → lampor." },
+      { "sv": "Vi köpte två tidningar.", "en": "We bought two newspapers.", "highlight": "tidningar", "note": "Group 2: -ing nouns take -ar." },
+      { "sv": "Jag tappade mina nycklar.", "en": "I lost my keys.", "highlight": "nycklar", "note": "Group 2 drops the 'e' in -el." },
+      { "sv": "Hon talar tre språk och besöker många länder.", "en": "She speaks three languages and visits many countries.", "highlight": "språk ... länder", "note": "'Ett språk' is zero plural; 'ett land' takes -er + umlaut." },
+      { "sv": "Vi åt fem äpplen.", "en": "We ate five apples.", "highlight": "äpplen", "note": "Group 4: ett-word ending in a vowel." },
+      { "sv": "Lärarna har möte i dag.", "en": "The teachers have a meeting today.", "highlight": "Lärarna", "note": "Group 5 en-word ending in -are." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Adding '-s' for plural like English",
+        "wrong": "två bils / tre problems",
+        "right": "två bilar / tre problem",
+        "explanation": "Standard Swedish almost never uses '-s' as a plural ending."
+      },
+      {
+        "title": "Forgetting to drop -e in -el/-er/-en nouns",
+        "wrong": "nyckelar / systerar",
+        "right": "nycklar / systrar",
+        "explanation": "The unstressed 'e' drops before adding '-ar'."
+      }
+    ],
+    "connections": [
+      { "targetId": "noun-four-forms", "type": "builds_on", "reason": "Plural indefinite feeds directly into plural definite." },
+      { "targetId": "noun-irregular", "type": "related", "reason": "Covers high-frequency exceptions outside the five neat patterns." },
+      { "targetId": "noun-gender", "type": "builds_on", "reason": "en vs ett narrows down which plural group applies." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Write the plural indefinite of 'en blomma':",
+        "acceptedAnswers": ["blommor"],
+        "hint": "en-word ending in -a.",
+        "explanation": "Drop -a and add -or: blommor."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the plural of 'ett problem'?",
+        "options": ["problemar", "problemer", "problem", "problemor"],
+        "answerIndex": 2,
+        "explanation": "ett-words ending in a consonant usually take zero plural: ett problem → två problem."
+      },
+      {
+        "type": "fill",
+        "prompt": "Write the plural indefinite of 'en nyckel':",
+        "acceptedAnswers": ["nycklar"],
+        "hint": "Drop the unstressed 'e' before -ar.",
+        "explanation": "en nyckel → nycklar."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which plural belongs to Group 4 (-n)?",
+        "options": ["en stol → stolar", "ett konto → konton", "en gata → gator", "ett bord → bord"],
+        "answerIndex": 1,
+        "explanation": "'Ett konto' is an ett-word ending in a vowel, so it takes -n: konton."
+      }
+    ],
+    "masteryCriteria": [
+      "I can sort unfamiliar nouns into one of the five plural groups using gender and endings.",
+      "I remember vowel-drop rules for -a and -el/-er/-en nouns.",
+      "I avoid English '-s' plurals on Swedish nouns."
+    ]
+  },
+  {
+    "id": "noun-definite-articles",
+    "categoryId": "cat-nouns",
+    "order": 4,
+    "title": "Definite articles",
+    "tagline": "Suffix vs double definiteness",
+    "shortSummary": "Swedish marks definiteness with a suffix on the noun (boken), NOT a separate article—EXCEPT when an adjective stands before the noun. Then Swedish uses 'double definiteness': a front article (den/det/de) PLUS the definite suffix on the noun.",
+    "fullExplanation": [
+      "This is one of Swedish's signature quirks. When a noun stands alone, 'the book' is simply 'boken'—never 'den boken'. The front article 'den/det/de' only appears when an adjective sits in between the article and the noun: 'den stora boken' (the big book), 'det röda huset' (the red house), 'de gamla böckerna' (the old books).",
+      "A few idiomatic place/direction phrases and expressions with words like 'första', 'sista', 'nästa', 'samma', 'hela', and 'halva' drop either the front article or the suffix (e.g., 'hela dagen', 'samma bok', 'första gången')."
+    ],
+    "rules": [
+      {
+        "heading": "Single vs double definiteness",
+        "table": {
+          "headers": ["Pattern", "en-word", "ett-word", "Plural"],
+          "rows": [
+            ["Noun alone", "bilen", "huset", "bilarna"],
+            ["Adjective + noun (definite)", "den nya bilen", "det nya huset", "de nya bilarna"],
+            ["With possessive (no front article)", "min nya bil", "mitt nya hus", "mina nya bilar"]
+          ]
+        }
+      },
+      {
+        "heading": "Special words that change the rule",
+        "bullets": [
+          "hela / halva (the whole / half): suffix only → hela dagen, halva äpplet.",
+          "samma / nästa (same / next): NO suffix → samma dag, nästa vecka.",
+          "egen (own): indefinite noun → min egen bil, mitt eget rum."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Stolen står i köket.", "en": "The chair is in the kitchen.", "highlight": "Stolen ... köket", "note": "No adjective → suffix only." },
+      { "sv": "Den bekväma stolen står i köket.", "en": "The comfortable chair is in the kitchen.", "highlight": "Den bekväma stolen", "note": "Double definiteness: den + -a + -en." },
+      { "sv": "Det kalla vattnet smakar gott.", "en": "The cold water tastes good.", "highlight": "Det kalla vattnet", "note": "Double definiteness for ett-word." },
+      { "sv": "De långa vintrarna är mörka.", "en": "The long winters are dark.", "highlight": "De långa vintrarna", "note": "Double definiteness for plural." },
+      { "sv": "Vi jobbade hela dagen.", "en": "We worked the whole day.", "highlight": "hela dagen", "note": "No front 'den' needed with 'hela'." },
+      { "sv": "Vi tar nästa tåg.", "en": "We'll take the next train.", "highlight": "nästa tåg", "note": "Keep noun indefinite after 'nästa'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Using 'den/det/de' with no adjective",
+        "wrong": "Den boken är bra.",
+        "right": "Boken är bra. (or: Den här boken är bra.)",
+        "explanation": "Only use 'den' before a definite noun when there is an adjective or when you mean 'that' (often stressed)."
+      },
+      {
+        "title": "Forgetting the suffix in double definiteness",
+        "wrong": "det röda hus",
+        "right": "det röda huset",
+        "explanation": "Standard Swedish requires BOTH the front article (det) and the end suffix (-et) when an adjective is present."
+      }
+    ],
+    "connections": [
+      { "targetId": "adj-definiteness", "type": "related", "reason": "Double definiteness always uses the -a form of the adjective." },
+      { "targetId": "det-articles", "type": "related", "reason": "Summarizes indefinite and definite articles in one place." },
+      { "targetId": "pron-demonstrative", "type": "related", "reason": "'Den här' uses the same double-definiteness structure." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'the big house' (ett hus, stor)?",
+        "options": ["stora huset", "det stora hus", "det stora huset", "den stora huset"],
+        "answerIndex": 2,
+        "explanation": "Double definiteness requires 'det' + 'stora' + 'huset'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: '___ gamla bilarna står ute.' (plural definite front article)",
+        "acceptedAnswers": ["de"],
+        "hint": "Plural of den/det.",
+        "explanation": "Use 'de' for plural double definiteness."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which phrase is correct?",
+        "options": ["den hela dagen", "hela dagen", "hela dag", "det hela dagen"],
+        "answerIndex": 1,
+        "explanation": "'Hela' does not take a front article; just keep the noun definite."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the right translation for 'the same book':",
+        "options": ["samma boken", "den samma boken", "samma bok", "det samma bok"],
+        "answerIndex": 2,
+        "explanation": "After 'samma' and 'nästa', the noun stays indefinite."
+      }
+    ],
+    "masteryCriteria": [
+      "I use the suffix alone when there is no adjective before the noun.",
+      "I consistently apply double definiteness (den/det/de + adj-a + noun-suffix).",
+      "I handle common exceptions like hela dagen, nästa vecka, and samma bok."
+    ]
+  },
+  {
+    "id": "noun-compounds",
+    "categoryId": "cat-nouns",
+    "order": 5,
+    "title": "Compound nouns",
+    "tagline": "Building one word from many",
+    "shortSummary": "Swedish writes compound nouns together as a single word—unlike English, which often puts spaces between them. Splitting a compound changes its meaning, so keeping words joined is essential.",
+    "fullExplanation": [
+      "When two or more nouns combine to name a single concept, Swedish glues them together: 'en kaffekopp' (a coffee cup), 'ett sommarhus' (a summer house), 'en sjuksköterska' (a nurse). The golden rule is that the LAST noun sets both the gender and the plural ending of the whole compound.",
+      "Sometimes Swedish inserts a linking letter (fogebokstav), most commonly '-s-' (called foge-s), especially when the first part is already a compound or ends in -tion, -ing, -het, or -skap: 'en födelsedagspresent' (birthday gift), 'ett universitetssjukhus' (university hospital). Other words drop a final '-a' or '-e' before joining: 'en flicka + en skola → en flickskola', 'en kaka + en burk → en kakburk'."
+    ],
+    "rules": [
+      {
+        "heading": "How Swedish compounds are glued together",
+        "table": {
+          "headers": ["Type", "Parts", "Compound", "Rule"],
+          "rows": [
+            ["Direct join", "kaffe + kopp", "kaffekopp", "No linker needed"],
+            ["Linking -s-", "dag + tidning", "dagstidning", "Common connector (foge-s)"],
+            ["After compound", "fotboll + lag", "fotbollslag", "2+ parts often trigger -s-"],
+            ["Drop final -a", "flicka + skola", "flickskola", "Final -a often drops"],
+            ["Drop final -e", "pojke + vän", "pojkvän", "Final -e often drops"]
+          ]
+        }
+      },
+      {
+        "heading": "Why spaces matter (särskrivning)",
+        "bullets": [
+          "'en brun hårig sjuksköterska' literally means 'a brown, hairy nurse'!",
+          "'en brunhårig sjuksköterska' means 'a brown-haired nurse'.",
+          "'kyckling lever' means 'chicken is alive'; 'kycklinglever' means 'chicken liver'."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Vi dricker kaffe ur en ny kaffekopp.", "en": "We drink coffee from a new coffee cup.", "highlight": "kaffekopp", "note": "Written as one word." },
+      { "sv": "Hon läser dagstidningen varje morgon.", "en": "She reads the daily newspaper every morning.", "highlight": "dagstidningen", "note": "Uses linking '-s-'." },
+      { "sv": "De spelar i ett bra fotbollslag.", "en": "They play on a good football team.", "highlight": "fotbollslag", "note": "First part is itself a compound ('fotboll'), so '-s-' appears." },
+      { "sv": "Jag glömde min husnyckel hemma.", "en": "I forgot my house key at home.", "highlight": "husnyckel", "note": "Gender comes from 'nyckel' (en)." },
+      { "sv": "Barnen åt en god äppelkaka.", "en": "The children ate a tasty apple cake.", "highlight": "äppelkaka", "note": "'äpple' becomes 'äppel-' in compounds." },
+      { "sv": "Det är min födelsedag i morgon!", "en": "It is my birthday tomorrow!", "highlight": "födelsedag", "note": "Classic multi-part compound." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Splitting compounds (särskrivning)",
+        "wrong": "en sommar stuga / en sjuk sköterska",
+        "right": "en sommarstuga / en sjuksköterska",
+        "explanation": "If you pronounce it with one main stress on the first part, write it as one word."
+      },
+      {
+        "title": "Assigning gender from the first word",
+        "explanation": "Even though 'ett hus' is neuter, 'husnyckel' is 'en husnyckel' because 'nyckel' is an en-word."
+      }
+    ],
+    "connections": [
+      { "targetId": "noun-gender", "type": "builds_on", "reason": "The final element of a compound controls gender." },
+      { "targetId": "noun-plurals", "type": "builds_on", "reason": "The final element also controls the plural ending." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Which is the properly written Swedish compound for 'summer house'?",
+        "options": ["sommar hus", "sommarhus", "sommarshus", "sommarhuset"],
+        "answerIndex": 1,
+        "explanation": "No linking letter is needed here, and compounds are written as one word."
+      },
+      {
+        "type": "fill",
+        "prompt": "Combine 'en kaka' + 'en burk' (cookie jar):",
+        "acceptedAnswers": ["kakburk"],
+        "hint": "Drop the final -a of 'kaka'.",
+        "explanation": "en kaka + en burk → en kakburk."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What article does 'tidningsartikel' (ett/en tidning + en artikel) take?",
+        "options": ["en", "ett", "de", "det"],
+        "answerIndex": 0,
+        "explanation": "The last element 'artikel' is an en-word."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which compound naturally uses a linking '-s-'?",
+        "options": ["kaffekopp", "skolbok", "fotbollslag", "sommarvärme"],
+        "answerIndex": 2,
+        "explanation": "When the first part is already a compound ('fotboll'), Swedish usually inserts '-s-'."
+      }
+    ],
+    "masteryCriteria": [
+      "I write Swedish compound nouns together as single words.",
+      "I know that the last noun decides both gender and plural form.",
+      "I recognize linking '-s-' and dropped '-a/-e' in common compounds."
+    ]
+  },
+  {
+    "id": "noun-irregular",
+    "categoryId": "cat-nouns",
+    "order": 6,
+    "title": "Irregular nouns",
+    "tagline": "High-frequency exceptions to know",
+    "shortSummary": "A small group of very common Swedish nouns—like man, öga, barn, hand, and bok—break the regular plural or vowel patterns. Because they appear in everyday speech constantly, learning them as a compact set pays off immediately.",
+    "fullExplanation": [
+      "Most irregular Swedish nouns fall into two mini-families: vowel-change plurals (umlaut, similar to English foot → feet, man → men) and old neuter plurals ending in '-on' (like öga → ögon, öra → öron). A couple of nouns even have unique stems, such as 'man → män' and 'mus → möss'.",
+      "The good news is that there are only about 15–20 high-frequency irregular nouns you truly need to memorize. Once you know them, you will rarely be surprised."
+    ],
+    "rules": [
+      {
+        "heading": "Must-know irregular nouns",
+        "table": {
+          "headers": ["Sg. indefinite", "Sg. definite", "Pl. indefinite", "Pl. definite", "Meaning"],
+          "rows": [
+            ["en man", "mannen", "män", "männen", "man"],
+            ["en bok", "boken", "böcker", "böckerna", "book"],
+            ["en hand", "handen", "händer", "händerna", "hand"],
+            ["en fot", "foten", "fötter", "fötterna", "foot"],
+            ["en stad", "staden", "städer", "städerna", "city"],
+            ["ett land", "landet", "länder", "länderna", "country"],
+            ["ett öga", "ögat", "ögon", "ögonen", "eye"],
+            ["ett öra", "örat", "öron", "öronen", "ear"],
+            ["en mus", "musen", "möss", "mössen", "mouse"],
+            ["en bror", "brodern", "bröder", "bröderna", "brother"]
+          ]
+        }
+      },
+      {
+        "heading": "Double-consonant reminder",
+        "bullets": [
+          "Some short nouns double the final consonant in definite and plural forms: en man → mannen, ett rum → rummet, en vän → vännen → vänner."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Två män pratar vid dörren.", "en": "Two men are talking by the door.", "highlight": "män", "note": "Notice 'män' (plural) vs 'mannen' (sg. def.)." },
+      { "sv": "Hon har bruna ögon.", "en": "She has brown eyes.", "highlight": "ögon", "note": "Irregular -on plural." },
+      { "sv": "Tvätta händerna före maten!", "en": "Wash your hands before the meal!", "highlight": "händerna", "note": "Vowel shifts a → ä." },
+      { "sv": "Vi besökte tre länder i somras.", "en": "We visited three countries last summer.", "highlight": "länder", "note": "Vowel shifts a → ä." },
+      { "sv": "Jag har tre bröder och en syster.", "en": "I have three brothers and one sister.", "highlight": "bröder", "note": "Vowel shifts o → ö." },
+      { "sv": "Katten fångade två möss.", "en": "The cat caught two mice.", "highlight": "möss", "note": "Irregular stem + vowel shift." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Confusing 'män' and 'männen'",
+        "explanation": "'Män' = men (indefinite plural). 'Männen' = the men (definite plural). 'Mannen' = the man (definite singular)."
+      },
+      {
+        "title": "Regularizing 'öga' and 'öra'",
+        "wrong": "två ögor / två öror",
+        "right": "två ögon / två öron",
+        "explanation": "Both are ett-words ending in -a that take the unique plural ending '-on'."
+      }
+    ],
+    "connections": [
+      { "targetId": "noun-plurals", "type": "builds_on", "reason": "Contrasts irregular vowel shifts with the five regular declensions." },
+      { "targetId": "noun-four-forms", "type": "builds_on", "reason": "Uses the same four-form structure." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Write the plural indefinite of 'en bok':",
+        "acceptedAnswers": ["böcker"],
+        "hint": "Vowel changes o → ö and consonant doubles.",
+        "explanation": "en bok → böcker."
+      },
+      {
+        "type": "fill",
+        "prompt": "Write the plural indefinite of 'ett öga':",
+        "acceptedAnswers": ["ögon"],
+        "hint": "Special -on ending.",
+        "explanation": "ett öga → ögon."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does 'männen' mean?",
+        "options": ["the man", "men", "the men", "a man"],
+        "answerIndex": 2,
+        "explanation": "mannen = the man; män = men; männen = the men."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which plural is correct for 'ett land'?",
+        "options": ["land", "landen", "länder", "landor"],
+        "answerIndex": 2,
+        "explanation": "'Ett land' shifts a → ä and adds -er: länder."
+      }
+    ],
+    "masteryCriteria": [
+      "I know the plurals of man, bok, hand, fot, stad, land, öga, öra, mus, and bror.",
+      "I can distinguish mannen, män, and männen immediately.",
+      "I remember to double consonants in words like rummet and vännen."
+    ]
+  },
+  {
+    "id": "noun-countability",
+    "categoryId": "cat-nouns",
+    "order": 7,
+    "title": "Countable vs uncountable",
+    "tagline": "mycket vs många, lite vs få",
+    "shortSummary": "Countable nouns can be counted one by one (en bok, två böcker), while uncountable (mass) nouns represent substances or abstract concepts (vatten, tid, pengar). Swedish pairs each type with different quantity words and omits 'en/ett' before uncountables.",
+    "fullExplanation": [
+      "Knowing whether a noun is countable or uncountable prevents common errors with 'much/many' and 'a/an'. Use 'många' (many) and 'få' (few) with countable plurals: 'många vänner', 'få timmar'. Use 'mycket' (much/a lot of) and 'lite' (a little) with uncountable nouns: 'mycket tid', 'lite kaffe'.",
+      "A few nouns behave differently than in English! 'Pengar' (money) is grammatically plural in Swedish, so you say 'många pengar' or 'mycket pengar' (both exist, with 'mycket pengar' very common), and 'möbler' (furniture) is plural countable: 'vi har nya möbler' (we have new furniture). By contrast, 'information', 'musik', 'väder', 'mjölk', and 'kunskap' are uncountable and take NO indefinite article."
+    ],
+    "rules": [
+      {
+        "heading": "Countable vs uncountable pairings",
+        "table": {
+          "headers": ["Meaning", "Countable (plural)", "Uncountable (singular)"],
+          "rows": [
+            ["many / much", "många (många böcker)", "mycket (mycket kaffe)"],
+            ["few / little", "få (få frågor)", "lite (lite tid)"],
+            ["not many / not much", "inte många", "inte mycket"],
+            ["indefinite article?", "Yes: en bok, ett äpple", "No: vatten, mjölk, musik"]
+          ]
+        }
+      },
+      {
+        "heading": "Surprising English → Swedish mismatches",
+        "bullets": [
+          "ett råd / flera råd (advice) — countable in Swedish!",
+          "en möbel / möbler (furniture) — countable in Swedish!",
+          "pengar (money) — plural noun ('de här pengarna').",
+          "en nyhet / nyheter (news) — countable in Swedish!"
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Jag dricker inte mycket kaffe.", "en": "I don't drink much coffee.", "highlight": "mycket kaffe", "note": "Uncountable noun." },
+      { "sv": "Vi har många vänner i Uppsala.", "en": "We have many friends in Uppsala.", "highlight": "många vänner", "note": "Countable plural." },
+      { "sv": "Har du lite tid i dag?", "en": "Do you have a little time today?", "highlight": "lite tid", "note": "Uncountable noun." },
+      { "sv": "Det kom få gäster till festen.", "en": "Few guests came to the party.", "highlight": "få gäster", "note": "Countable plural." },
+      { "sv": "Hon gav mig ett bra råd.", "en": "She gave me a good piece of advice.", "highlight": "ett bra råd", "note": "'Råd' is countable in Swedish." },
+      { "sv": "Vi ska köpa nya möbler.", "en": "We are going to buy new furniture.", "highlight": "nya möbler", "note": "'Möbler' takes plural adjective 'nya'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Using 'många' with uncountable nouns",
+        "wrong": "Jag har många tid.",
+        "right": "Jag har mycket tid.",
+        "explanation": "Use 'mycket' for mass/abstract nouns you cannot count individually."
+      },
+      {
+        "title": "Forgetting plural agreement with 'möbler' and 'pengar'",
+        "wrong": "Den här pengarna / en ny möbler",
+        "right": "De här pengarna / nya möbler",
+        "explanation": "Both words behave as plurals in Swedish."
+      }
+    ],
+    "connections": [
+      { "targetId": "det-quantifiers", "type": "related", "reason": "Full overview of quantifiers including alla, flera, and några." },
+      { "targetId": "adj-agreement", "type": "related", "reason": "Uncountable nouns still control en/ett adjective endings (gott kaffe, kall mjölk)." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Complete: 'Vi har ___ arbete kvar.' (a lot of / much)",
+        "options": ["många", "mycket", "få", "flera"],
+        "answerIndex": 1,
+        "explanation": "'Arbete' (work) is uncountable, so use 'mycket'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in 'few' before countable 'frågor': 'Det finns ___ frågor.'",
+        "acceptedAnswers": ["få"],
+        "hint": "Opposite of 'många'.",
+        "explanation": "Use 'få' with countable plural nouns."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which Swedish word IS countable even though English 'advice' is not?",
+        "options": ["mjölk", "musik", "råd", "vatten"],
+        "answerIndex": 2,
+        "explanation": "You can say 'ett råd' (one piece of advice) and 'många råd'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Vill du ha ___ socker i teet?' (a little)",
+        "acceptedAnswers": ["lite"],
+        "hint": "Used with uncountable nouns.",
+        "explanation": "'Socker' is uncountable, so use 'lite'."
+      }
+    ],
+    "masteryCriteria": [
+      "I pair 'många/få' with countable plurals and 'mycket/lite' with uncountables.",
+      "I know that råd, möbel, and nyhet are countable in Swedish.",
+      "I treat 'pengar' as a grammatically plural noun."
+    ]
+  }
+]

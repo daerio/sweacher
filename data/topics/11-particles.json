@@ -1,0 +1,169 @@
+[
+  {
+    "id": "part-common",
+    "categoryId": "cat-particles",
+    "order": 1,
+    "title": "Common particle verbs",
+    "tagline": "High-frequency verb + particle pairs",
+    "shortSummary": "Particles like av, på, upp, ner, ut, in, om, and med reshape basic Swedish verbs into completely new meanings. Learning the most frequent pairs—and stressing the particle—unlocks natural everyday Swedish.",
+    "fullExplanation": [
+      "Particle verbs are everywhere in spoken Swedish—often replacing longer formal verbs. For example, instead of saying 'avlägsna' (remove), Swedes say 'ta BORT'; instead of 'starta', they often say 'sätta I GÅNG' or 'slå PÅ'.",
+      "The golden pronunciation rule bears repeating: always lean your voice on the PARTICLE (bolded below), NOT the verb. That single beat of stress signals to the listener that the two words form one combined meaning."
+    ],
+    "rules": [
+      {
+        "heading": "Must-know particle verb families",
+        "table": {
+          "headers": ["Particle verb", "English meaning", "Example"],
+          "rows": [
+            ["ta BORT / ta FRAM", "remove / bring out", "Kan du ta bort tallriken?"],
+            ["sätta PÅ / stänga AV", "turn on / turn off", "Stäng av lampan, tack."],
+            ["klä PÅ sig / klä AV sig", "get dressed / undress", "Hon klär på sig jackan."],
+            ["skriva NER / skriva UPP", "write down / note down", "Jag skriver upp adressen."],
+            ["ge UPP / hålla UT", "give up / hang in there", "Ge inte upp!"],
+            ["komma IHÅG / glömma BORT", "remember / forget", "Jag kommer ihåg dig."],
+            ["göra OM / börja OM", "redo / start over", "Vi får börja om."],
+            ["hålla MED / säga EMOT", "agree / contradict", "Jag håller med dig helt."],
+            ["känna IGEN", "recognize", "Jag kände igen rösten."],
+            ["gå NER / gå UPP", "decrease / increase", "Priserna gick upp."]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Jag kommer inte IHÅG hans nummer.", "en": "I don't remember his number.", "highlight": "kommer ... IHÅG", "note": "Very common particle verb." },
+      { "sv": "Hon kände IGEN mig direkt.", "en": "She recognized me right away.", "highlight": "kände IGEN", "note": "Pronoun object follows particle." },
+      { "sv": "Vi måste börja OM från början.", "en": "We have to start over from the beginning.", "highlight": "börja OM", "note": "'om' often adds the meaning 'again / redo'." },
+      { "sv": "Ta FRAM papper och penna.", "en": "Take out paper and pen.", "highlight": "Ta FRAM", "note": "'fram' = forward / out into view." },
+      { "sv": "Han glömde BORT mötet.", "en": "He forgot about the meeting.", "highlight": "glömde BORT", "note": "'bort' emphasizes completely forgetting." },
+      { "sv": "Stäng AV mobilen under filmen.", "en": "Turn off your phone during the movie.", "highlight": "Stäng AV", "note": "Tech/device particle pair." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Forgetting the particle changes the meaning",
+        "wrong": "Jag kommer inte hans namn. / Jag håller dig.",
+        "right": "Jag kommer inte ihåg hans namn. / Jag håller med dig.",
+        "explanation": "Without 'ihåg', 'komma' just means 'come'. Without 'med', 'hålla' means 'hold physically'."
+      },
+      {
+        "title": "Translating English particle verbs word-for-word",
+        "explanation": "Swedish doesn't match English 1-to-1: 'turn on' = sätta PÅ / slå PÅ; 'remember' = komma IHÅG; 'redo' = göra OM."
+      }
+    ],
+    "connections": [
+      { "targetId": "verb-particles", "type": "builds_on", "reason": "Core introduction to particle stress and meaning." },
+      { "targetId": "part-word-order", "type": "related", "reason": "Shows exact placement of objects, 'inte', and participles." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "What does 'känna IGEN' mean?",
+        "options": ["to feel again", "to recognize", "to know well", "to forget"],
+        "answerIndex": 1,
+        "explanation": "'känna igen' = to recognize someone or something."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Jag kommer ___ hans ansikte.' (I remember)",
+        "acceptedAnswers": ["ihåg"],
+        "hint": "komma ___ = remember.",
+        "explanation": "komma ihåg = remember."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which particle often means 'again / redo'?",
+        "options": ["av", "om", "bort", "ner"],
+        "answerIndex": 1,
+        "explanation": "göra om (redo), börja om (start over), läsa om (re-read)."
+      }
+    ],
+    "masteryCriteria": [
+      "I know at least 10 high-frequency particle verbs and stress the particle.",
+      "I understand directional clues of om (again), av/på (off/on), bort (away), and ner/upp.",
+      "I never drop the particle when the verb requires it for the idiomatic meaning."
+    ]
+  },
+  {
+    "id": "part-word-order",
+    "categoryId": "cat-particles",
+    "order": 2,
+    "title": "Word order with particles",
+    "tagline": "Fast vs löst sammansatta verb",
+    "shortSummary": "In active Swedish sentences, the particle stays right after the verb—even BEFORE objects and pronouns (Stäng av den!). Sentence adverbs like 'inte' slip BETWEEN the verb and particle (Han slog inte upp ordet). In participles, the particle glues onto the front (en avstängd mobil).",
+    "fullExplanation": [
+      "Compare Swedish directly with English: English says 'Turn it off' (splitting the verb and particle around the pronoun). Swedish NEVER does that—it keeps the object after the particle: 'Stäng av den!' (Turn off it!).",
+      "The only thing allowed to step BETWEEN the verb and the particle is a sentence adverb like 'inte', 'aldrig', 'alltid', or the subject in an inverted clause/question: 'Kommer du ihåg?' (Do you remember?), 'Jag tycker inte om regn' (I don't like rain). Finally, when you turn a particle verb into an adjective/participle (past or present), the particle jumps to the FRONT and glues on as one word: 'slå på → påslagen', 'stänga av → avstängd', 'känna igen → igenkänd'."
+    ],
+    "rules": [
+      {
+        "heading": "Particle word-order rules",
+        "table": {
+          "headers": ["Structure", "Order", "Example"],
+          "rows": [
+            ["Normal active clause", "V + Particle + Object", "Jag stängde av teven."],
+            ["Pronoun object (NO split!)", "V + Particle + Pronoun", "Jag stängde av den."],
+            ["With 'inte' (main clause)", "V + inte + Particle + Object", "Jag stängde inte av den."],
+            ["Inverted / question", "V + Subject (+ inte) + Particle", "Stängde du (inte) av den?"],
+            ["Subordinate clause (BIFF)", "Subj. + S + inte + V + Particle", "…att jag inte stängde av den."],
+            ["Participle (glued front)", "Particle-verb participle", "en avstängd teve / ett omskrivet kapitel"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Jag tycker inte om kaffe.", "en": "I don't like coffee.", "highlight": "tycker inte om", "note": "'inte' slips between verb and particle." },
+      { "sv": "Känner du igen honom?", "en": "Do you recognize him?", "highlight": "Känner du igen", "note": "Subject slips between verb and particle in question." },
+      { "sv": "Hon slog upp den i boken.", "en": "She looked it up in the book.", "highlight": "slog upp den", "note": "Pronoun stays AFTER 'upp'." },
+      { "sv": "Teven är avstängd.", "en": "The TV is turned off.", "highlight": "avstängd", "note": "Glues to the front in participle form." },
+      { "sv": "Vi vet att han inte kommer ihåg.", "en": "We know that he doesn't remember.", "highlight": "inte kommer ihåg", "note": "BIFF puts 'inte' before 'kommer'." },
+      { "sv": "Sätt inte på lampan än.", "en": "Don't turn on the light yet.", "highlight": "Sätt inte på", "note": "'inte' between imperative and particle." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Putting object pronouns between verb and particle",
+        "wrong": "Hon tog den av. / Jag tycker honom om.",
+        "right": "Hon tog av den. / Jag tycker om honom.",
+        "explanation": "Never separate verb and particle with an object pronoun."
+      },
+      {
+        "title": "Misplacing 'inte' with particle verbs in main clauses",
+        "wrong": "Jag tycker om inte fisk.",
+        "right": "Jag tycker inte om fisk.",
+        "explanation": "Place 'inte' (and other sentence adverbs) between the verb and the particle."
+      }
+    ],
+    "connections": [
+      { "targetId": "part-common", "type": "builds_on", "reason": "Applies word-order rules to common particle verbs." },
+      { "targetId": "wo-inte", "type": "related", "reason": "Shows how 'inte' behaves between verb and particle." },
+      { "targetId": "wo-subordinate", "type": "related", "reason": "Shows BIFF pulling 'inte' back in front of the verb." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'I don't remember it'?",
+        "options": ["Jag kommer ihåg inte det.", "Jag kommer det inte ihåg.", "Jag kommer inte ihåg det.", "Jag inte kommer ihåg det."],
+        "answerIndex": 2,
+        "explanation": "'inte' sits between 'kommer' and 'ihåg', and the object 'det' follows 'ihåg'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which is the participle of 'stänga av' (turned off)?",
+        "options": ["stängdav", "avstängd", "stängd av", "av stängd"],
+        "answerIndex": 1,
+        "explanation": "In participles, the particle moves to the front as one word: avstängd."
+      },
+      {
+        "type": "fill",
+        "prompt": "Reorder: 'Jag slog [den / upp].' (I looked it up)",
+        "acceptedAnswers": ["upp den"],
+        "hint": "Pronoun AFTER particle.",
+        "explanation": "Jag slog upp den."
+      }
+    ],
+    "masteryCriteria": [
+      "I always place objects and pronouns AFTER the particle.",
+      "I put 'inte' and inverted subjects BETWEEN the verb and particle.",
+      "I recognize glued front particles in participles like avstängd and igenkänd."
+    ]
+  }
+]

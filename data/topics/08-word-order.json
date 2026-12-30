@@ -1,0 +1,416 @@
+[
+  {
+    "id": "wo-v2",
+    "categoryId": "cat-word-order",
+    "order": 1,
+    "title": "Main clause (V2 rule)",
+    "tagline": "Finite verb always in slot 2",
+    "shortSummary": "The single most famous rule in Swedish grammar: in every declarative main clause (huvudsats), the finite (tensed) verb MUST sit in position 2—never position 1, never position 3.",
+    "fullExplanation": [
+      "Think of a Swedish main clause as a row of numbered boxes (the classic 'satsschema'). Box 1 (Fundament) can hold almost anything you want to start with: the subject, a time word, a place word, an object, or even a whole subordinate clause. No matter how long Box 1 is, Box 2 is ALWAYS reserved for the finite (present or past) verb.",
+      "If Box 1 is NOT the subject, the subject simply steps right behind the verb into Box 3! So 'Jag åker till Lund i morgon' becomes 'I morgon åker jag till Lund' (NOT 'I morgon jag åker till Lund')."
+    ],
+    "rules": [
+      {
+        "heading": "The Swedish main-clause template (Satsschema)",
+        "table": {
+          "headers": ["1. Fundament", "2. Finite Verb", "3. Subject", "4. Satsadv.", "5. Inf./Sup.", "6. Object/Place/Time"],
+          "rows": [
+            ["Jag", "dricker", "—", "inte", "—", "kaffe på kvällen."],
+            ["I morgon", "ska", "vi", "nog", "resa", "till Malmö."],
+            ["Den boken", "har", "jag", "redan", "läst", "hemma."],
+            ["Om det regnar", "stannar", "jag", "inte", "—", "ute."]
+          ]
+        }
+      },
+      {
+        "heading": "Remember: slot 2 ≠ word 2",
+        "bullets": [
+          "Slot 1 can be many words long ('För två år sedan', 'Min äldsta bror', 'När solen går ner'). The finite verb still comes right after that whole phrase."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "I dag jobbar jag hemifrån.", "en": "Today I work from home.", "highlight": "I dag jobbar jag", "note": "'I dag' fills slot 1; 'jobbar' is slot 2." },
+      { "sv": "Nästa vecka reser vi till Norge.", "en": "Next week we are traveling to Norway.", "highlight": "reser vi", "note": "Subject moves to slot 3." },
+      { "sv": "Den här filmen gillar jag verkligen.", "en": "I really like this movie.", "highlight": "gillar jag", "note": "Fronted object triggers inversion." },
+      { "sv": "För tre år sedan bodde hon i Umeå.", "en": "Three years ago she lived in Umeå.", "highlight": "bodde hon", "note": "Multi-word phrase counts as ONE slot." },
+      { "sv": "På vintern är det mörkt.", "en": "In winter it is dark.", "highlight": "är det", "note": "Dummy subject 'det' inverts too." },
+      { "sv": "Hon har alltid bott i Sverige.", "en": "She has always lived in Sweden.", "highlight": "har alltid bott", "note": "Finite verb 'har' takes slot 2." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Putting two elements before the verb (English V3 trap)",
+        "wrong": "I går jag köpte en ny jacka.",
+        "right": "I går köpte jag en ny jacka.",
+        "explanation": "Never put both a time expression AND the subject before the verb."
+      },
+      {
+        "title": "Putting 'och/men' into slot 1",
+        "explanation": "Coordinating conjunctions (och, men, eller, för, så) sit outside the template—slot 1 starts AFTER them."
+      }
+    ],
+    "connections": [
+      { "targetId": "wo-inversion", "type": "related", "reason": "Inversion is the automatic result of V2 when slot 1 ≠ subject." },
+      { "targetId": "wo-subordinate", "type": "related", "reason": "Contrasts V2 main clauses with BIFF subordinate clauses." },
+      { "targetId": "adv-sentence", "type": "related", "reason": "Slot 4 holds sentence adverbs like inte, aldrig, ofta." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Which sentence obeys the V2 rule?",
+        "options": ["I kväll vi ska se en film.", "I kväll ska vi se en film.", "I kväll vi en film ska se.", "Ska i kväll vi se en film."],
+        "answerIndex": 1,
+        "explanation": "'I kväll' = slot 1, 'ska' = slot 2 (finite verb), 'vi' = slot 3 (subject)."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in the verb to obey V2: 'På måndag ___ jag ett möte.' (har)",
+        "acceptedAnswers": ["har"],
+        "hint": "Finite verb sits immediately after 'På måndag'.",
+        "explanation": "På måndag har jag ett möte."
+      },
+      {
+        "type": "mcq",
+        "prompt": "In 'För två veckor sedan köpte Lisa en cykel', which phrase is in slot 1?",
+        "options": ["För", "För två veckor sedan", "köpte", "Lisa"],
+        "answerIndex": 1,
+        "explanation": "Slot 1 holds a full grammatical phrase, not just one word."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which word does NOT take slot 1 in V2?",
+        "options": ["I morgon", "Men", "Den boken", "När han kommer"],
+        "answerIndex": 1,
+        "explanation": "Coordinating conjunctions like 'men' sit outside the V2 count."
+      }
+    ],
+    "masteryCriteria": [
+      "I always place the finite verb in slot 2 of declarative main clauses.",
+      "I invert Subject and Verb whenever anything other than the subject starts the sentence.",
+      "I know that slot 1 can be a multi-word phrase or an entire subordinate clause."
+    ]
+  },
+  {
+    "id": "wo-subordinate",
+    "categoryId": "cat-word-order",
+    "order": 2,
+    "title": "Subordinate clause order",
+    "tagline": "The BIFF rule in bisats",
+    "shortSummary": "Subordinate clauses (bisats) follow a strict, calm pattern with NO inversion: Subjunction → Subject → Sentence adverb (inte, alltid, ofta) → Finite verb → rest of clause.",
+    "fullExplanation": [
+      "Remember the classic Swedish acronym BIFF: 'i Bisats kommer Inte Före Finita verbet' (in a subordinate clause, 'inte'—and every other sentence adverb—comes BEFORE the finite verb). Unlike main clauses, a bisats never puts the verb in position 2.",
+      "Even when a bisats contains two verbs (like 'inte kan komma' or 'aldrig har sett'), the sentence adverb stays right in front of the FIRST (finite) verb: '…att han inte kan komma', '…som jag aldrig har sett'."
+    ],
+    "rules": [
+      {
+        "heading": "The BIFF subordinate-clause template",
+        "table": {
+          "headers": ["1. Subjunction", "2. Subject", "3. Satsadv. (BIFF)", "4. Finite Verb", "5. Rest"],
+          "rows": [
+            ["att", "hon", "inte", "kommer", "i dag."],
+            ["eftersom", "vi", "alltid", "cyklar", "till jobbet."],
+            ["om", "du", "inte", "har", "tid."],
+            ["som", "jag", "aldrig", "ska", "glömma."]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Hon sa att hon inte ville följa med.", "en": "She said that she didn't want to come along.", "highlight": "inte ville", "note": "BIFF: 'inte' before 'ville'." },
+      { "sv": "Jag vet inte om han redan har åkt.", "en": "I don't know if he has already left.", "highlight": "redan har åkt", "note": "'redan' before finite verb 'har'." },
+      { "sv": "Vi tog taxi eftersom bussen inte kom.", "en": "We took a taxi because the bus didn't come.", "highlight": "inte kom", "note": "Bisats introduced by 'eftersom'." },
+      { "sv": "Det är en film som jag verkligen gillar.", "en": "It is a movie that I really like.", "highlight": "verkligen gillar", "note": "Relative clause is a bisats." },
+      { "sv": "Han log fast han inte förstod.", "en": "He smiled even though he didn't understand.", "highlight": "inte förstod", "note": "Contrast bisats." },
+      { "sv": "Jag frågade varför de alltid kommer sent.", "en": "I asked why they always arrive late.", "highlight": "alltid kommer", "note": "Indirect question follows BIFF." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Putting 'inte' between two verbs inside a bisats",
+        "wrong": "…att jag kan inte simma.",
+        "right": "…att jag inte kan simma.",
+        "explanation": "In a bisats, 'inte' jumps in front of the very first (finite) verb."
+      },
+      {
+        "title": "Confusing 'inte' after a comma with a main clause",
+        "explanation": "Even when a bisats sits at the start or end of a long sentence, the moment you enter 'att/eftersom/om/när/som', switch back to BIFF order."
+      }
+    ],
+    "connections": [
+      { "targetId": "conj-bisats-huvudsats", "type": "builds_on", "reason": "Contrasts huvudsats V2 vs bisats BIFF." },
+      { "targetId": "wo-inte", "type": "related", "reason": "Focuses specifically on 'inte' across clause types." },
+      { "targetId": "adv-sentence", "type": "builds_on", "reason": "All sentence adverbs follow BIFF inside a bisats." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct att-clause:",
+        "options": ["Han tror att det kommer inte att regna.", "Han tror att det inte kommer att regna.", "Han tror att inte det kommer att regna.", "Han tror att kommer det inte att regna."],
+        "answerIndex": 1,
+        "explanation": "BIFF places 'inte' before the finite verb 'kommer'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Reorder inside the bisats: 'eftersom jag [aldrig / äter] kött'",
+        "acceptedAnswers": ["aldrig äter"],
+        "hint": "Adverb BEFORE finite verb.",
+        "explanation": "…eftersom jag aldrig äter kött."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does the acronym BIFF stand for?",
+        "options": ["Before In Fast Form", "i Bisats kommer Inte Före Finita verbet", "Bisats Inverts First Form", "Bare Infinitive Follows First"],
+        "answerIndex": 1,
+        "explanation": "BIFF reminds you that in a bisats, 'inte' comes before the finite verb."
+      }
+    ],
+    "masteryCriteria": [
+      "I consistently put 'inte' and sentence adverbs before the finite verb in every bisats.",
+      "I apply BIFF even with two-verb phrases (…att jag inte har sett).",
+      "I recognize att-, eftersom-, när-, om-, and som-clauses as bisatser."
+    ]
+  },
+  {
+    "id": "wo-inte",
+    "categoryId": "cat-word-order",
+    "order": 3,
+    "title": "Position of 'inte'",
+    "tagline": "Every slot 'inte' can live in",
+    "shortSummary": "'Inte' (not) is the most common sentence adverb in Swedish. It changes position predictably depending on whether you have a statement, an inverted main clause, a question, a command, or a subordinate clause.",
+    "fullExplanation": [
+      "If you ever feel unsure where 'inte' goes, check just four cases: (1) Normal main clause → right after the finite verb ('Jag förstår inte'). (2) Inverted main clause or yes/no question → right after the subject ('I dag jobbar jag inte' / 'Kommer du inte?'). (3) Imperative command → right after the imperative verb ('Glöm inte!'). (4) Subordinate clause (bisats) → right BEFORE the finite verb ('…att jag inte förstår').",
+      "A neat nuance: with unstressed object pronouns in simple-tense main clauses, Swedish often slides the pronoun in front of 'inte' (called object shift): 'Jag gillar den inte' (I don't like it), 'Jag ser honom inte'. With stressed nouns or two verbs, 'inte' stays first: 'Jag har inte sett den'."
+    ],
+    "rules": [
+      {
+        "heading": "Complete 'inte' placement cheat sheet",
+        "table": {
+          "headers": ["Sentence type", "Pattern", "Example"],
+          "rows": [
+            ["Straight main clause", "S + V + inte", "Jag äter inte fisk."],
+            ["Inverted main clause", "X + V + S + inte", "I kväll äter jag inte fisk."],
+            ["Yes/No question", "V + S + inte", "Äter du inte fisk?"],
+            ["Command (imperative)", "Verb! + inte", "Prata inte!"],
+            ["Subordinate clause", "Subj. + S + inte + V", "…eftersom jag inte äter fisk."],
+            ["Object shift (1 verb + pron.)", "S + V + pron. + inte", "Jag gillar den inte."]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Jag dricker inte mjölk.", "en": "I don't drink milk.", "highlight": "dricker inte", "note": "Straight main clause." },
+      { "sv": "I dag arbetar hon inte.", "en": "Today she isn't working.", "highlight": "arbetar hon inte", "note": "After subject in inverted clause." },
+      { "sv": "Vill du inte ha kaffe?", "en": "Don't you want coffee?", "highlight": "Vill du inte", "note": "After subject in question." },
+      { "sv": "Säg inte det!", "en": "Don't say that!", "highlight": "Säg inte", "note": "After imperative." },
+      { "sv": "Han sa att han inte visste.", "en": "He said that he didn't know.", "highlight": "inte visste", "note": "Before verb in bisats." },
+      { "sv": "Jag känner henne inte.", "en": "I don't know her.", "highlight": "henne inte", "note": "Object shift with unstressed pronoun." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Translating English 'do not' with 'göra inte'",
+        "wrong": "Jag gör inte förstår.",
+        "right": "Jag förstår inte.",
+        "explanation": "Swedish has NO 'do-support'—simply place 'inte' after the main verb."
+      },
+      {
+        "title": "Putting 'inte' between verb and subject in inversion",
+        "wrong": "I dag jobbar inte jag.",
+        "right": "I dag jobbar jag inte.",
+        "explanation": "Keep verb + subject tightly together unless emphasizing 'NOT ME (someone else)'."
+      }
+    ],
+    "connections": [
+      { "targetId": "adv-sentence", "type": "builds_on", "reason": "'inte' is the model sentence adverb." },
+      { "targetId": "pron-indefinite", "type": "related", "reason": "'inte någon' replaces 'ingen' with two verbs or in bisats." },
+      { "targetId": "wo-subordinate", "type": "related", "reason": "BIFF controls 'inte' in subordinate clauses." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'I don't know'?",
+        "options": ["Jag inte vet.", "Jag gör inte vet.", "Jag vet inte.", "Inte jag vet."],
+        "answerIndex": 2,
+        "explanation": "Straight main clause: Subject + Verb + inte."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the neutral order for 'Yesterday I didn't sleep':",
+        "options": ["I går jag sov inte.", "I går sov inte jag.", "I går sov jag inte.", "I går inte sov jag."],
+        "answerIndex": 2,
+        "explanation": "Inverted main clause: Time + Verb + Subject + inte."
+      },
+      {
+        "type": "fill",
+        "prompt": "Place 'inte' in the question: 'Kommer han ___?'",
+        "acceptedAnswers": ["inte"],
+        "hint": "Right after the subject 'han'.",
+        "explanation": "Yes/No question: Verb + Subject + inte."
+      }
+    ],
+    "masteryCriteria": [
+      "I place 'inte' accurately in statements, inversions, questions, commands, and bisatser.",
+      "I never add English-style 'gör inte' before verbs.",
+      "I recognize natural object shift (Jag gillar den inte)."
+    ]
+  },
+  {
+    "id": "wo-adverbs",
+    "categoryId": "cat-word-order",
+    "order": 4,
+    "title": "Adverb placement",
+    "tagline": "Middle slot vs end slot (PT order)",
+    "shortSummary": "Not all adverbs sit in the same spot! Sentence adverbs (inte, ofta, alltid) live in the MIDDLE slot, while manner, place, and time adverbs sit at the END—normally in Place → Time order.",
+    "fullExplanation": [
+      "Knowing the two separate adverb zones cleans up Swedish sentences immediately: the Middle Zone (slot 4) belongs to satsadverbial (inte, aldrig, alltid, ofta, ju, nog, redan, tyvärr). The End Zone (slot 6/7) belongs to Manner, Place, and Time adverbs.",
+      "In the End Zone, Swedish strongly prefers PLACE before TIME (just like English: 'at home yesterday', never 'yesterday at home'): 'Vi åt middag i stan (place) i går (time).' If you want to spotlight the time, move the time adverb ALL the way to slot 1 (and invert the verb!): 'I går åt vi middag i stan.'"
+    ],
+    "rules": [
+      {
+        "heading": "Where every adverb type lives",
+        "table": {
+          "headers": ["Zone", "Adverb type", "Examples", "Position"],
+          "rows": [
+            ["Slot 1 (optional)", "Time or Place (emphasis)", "I morgon…, Hemma…", "Start of sentence (triggers V2)"],
+            ["Slot 4 (Middle)", "Sentence adverbs", "inte, alltid, aldrig, ofta, redan, ju, nog", "After finite verb (before in bisats)"],
+            ["Slot 6a (End)", "Manner", "snabbt, bra, lugnt", "After object"],
+            ["Slot 6b (End)", "Place", "hemma, i parken, i Lund", "Before Time"],
+            ["Slot 6c (End)", "Time", "i går, kl. 18, varje dag", "Very end"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Han springer snabbt i parken varje morgon.", "en": "He runs quickly in the park every morning.", "highlight": "snabbt ... i parken ... varje morgon", "note": "Manner → Place → Time." },
+      { "sv": "Hon jobbar ofta hemma på fredagar.", "en": "She often works at home on Fridays.", "highlight": "ofta ... hemma ... på fredagar", "note": "Sentence adv. (middle) + Place + Time." },
+      { "sv": "Vi träffades på ett kafé i går.", "en": "We met at a café yesterday.", "highlight": "på ett kafé i går", "note": "Place before Time." },
+      { "sv": "I går träffades vi på ett kafé.", "en": "Yesterday we met at a café.", "highlight": "I går träffades vi", "note": "Time fronted to slot 1 → V2 inversion." },
+      { "sv": "De har redan flyttat till Göteborg.", "en": "They have already moved to Gothenburg.", "highlight": "redan ... till Göteborg", "note": "'redan' middle, place at end." },
+      { "sv": "Hon sjunger alltid vackert på konserter.", "en": "She always sings beautifully at concerts.", "highlight": "alltid ... vackert ... på konserter", "note": "Sentence adv. + Manner + Place." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Putting Time before Place at the end",
+        "wrong": "Jag var i går i Stockholm.",
+        "right": "Jag var i Stockholm i går. (or: I går var jag i Stockholm.)",
+        "explanation": "Keep Place → Time at the end, or move Time to slot 1."
+      },
+      {
+        "title": "Mixing up slot 4 (middle) and slot 6 (end) adverbs",
+        "explanation": "Short frequency adverbs like 'ofta', 'alltid', and 'aldrig' normally belong in slot 4 right after the finite verb—not after the object."
+      }
+    ],
+    "connections": [
+      { "targetId": "adv-types", "type": "builds_on", "reason": "Distinguishes manner, place, and time adverbs." },
+      { "targetId": "adv-sentence", "type": "builds_on", "reason": "Explains the middle slot (satsadverbial)." },
+      { "targetId": "wo-v2", "type": "builds_on", "reason": "Fronting a time/place adverb triggers V2." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Which sentence has the most natural end-zone order?",
+        "options": ["Vi åt i går på en restaurang.", "Vi åt på en restaurang i går.", "Vi i går åt på en restaurang.", "Vi åt i går lunch."],
+        "answerIndex": 1,
+        "explanation": "Place ('på en restaurang') comes before Time ('i går')."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Where does 'alltid' go in 'Hon dricker kaffe på morgonen'?",
+        "options": ["Before 'Hon'", "After 'dricker'", "After 'kaffe'", "At the very end"],
+        "answerIndex": 1,
+        "explanation": "Sentence adverbs sit in slot 4, right after the finite verb."
+      },
+      {
+        "type": "fill",
+        "prompt": "Move 'i dag' to the front of 'Jag pluggar hemma i dag': 'I dag ___ ___ hemma.'",
+        "acceptedAnswers": ["pluggar jag"],
+        "hint": "V2 inversion.",
+        "explanation": "I dag pluggar jag hemma."
+      }
+    ],
+    "masteryCriteria": [
+      "I separate middle-slot sentence adverbs from end-slot manner/place/time adverbs.",
+      "I put Place before Time at the end of a clause.",
+      "I front time adverbs smoothly to slot 1 with V2 inversion."
+    ]
+  },
+  {
+    "id": "wo-inversion",
+    "categoryId": "cat-word-order",
+    "order": 5,
+    "title": "Inversion",
+    "tagline": "When Verb comes before Subject",
+    "shortSummary": "Inversion (omvänd ordföljd) swaps the subject and finite verb so the verb comes first. It happens in three everyday situations: non-subject slot 1 (V2), yes/no questions, and conditional clauses without 'om'.",
+    "fullExplanation": [
+      "Swedish inversion is very systematic—there are only three triggers you ever need to watch for. First, whenever a main clause starts with anything other than the subject (time, place, object, adverb, or a fronted bisats), V2 forces Verb → Subject.",
+      "Second, yes/no questions drop 'do' completely and start directly with the verb: 'Pratar du svenska?' 'Har ni varit här?' Third, conditional 'if' clauses can drop 'om' and use Verb → Subject instead, just like English 'Had I known': 'Regnar det, stannar vi hemma' = 'Om det regnar, stannar vi hemma'."
+    ],
+    "rules": [
+      {
+        "heading": "The 3 triggers for inversion",
+        "table": {
+          "headers": ["Trigger", "Example", "English"],
+          "rows": [
+            ["1. Non-subject in slot 1 (V2)", "I morgon reser vi.", "Tomorrow we travel."],
+            ["2. Yes/No question", "Gillar du kaffe?", "Do you like coffee?"],
+            ["3. Question word + V2", "Var bor du?", "Where do you live?"],
+            ["4. Dropped 'om' (conditional)", "Kommer han, så blir vi glada.", "If he comes, we'll be glad."]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Bor du i Uppsala?", "en": "Do you live in Uppsala?", "highlight": "Bor du", "note": "Yes/No question starts with verb." },
+      { "sv": "Vad gjorde ni i helgen?", "en": "What did you do this weekend?", "highlight": "gjorde ni", "note": "Question word = slot 1 → V2." },
+      { "sv": "Henne träffade jag i går.", "en": "I met her yesterday (her, I met).", "highlight": "träffade jag", "note": "Fronted object triggers inversion." },
+      { "sv": "Eftersom vi var trötta gick vi hem.", "en": "Since we were tired, we went home.", "highlight": "gick vi", "note": "Fronted bisats triggers inversion." },
+      { "sv": "Blir det fint väder badar vi.", "en": "If the weather is nice, we'll swim.", "highlight": "Blir det", "note": "Conditional without 'om'." },
+      { "sv": "Nu börjar filmen!", "en": "Now the movie starts!", "highlight": "börjar filmen", "note": "Fronted time adverb 'Nu'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Adding English 'do' in questions",
+        "wrong": "Gör du gillar te?",
+        "right": "Gillar du te?",
+        "explanation": "Simply move the finite verb in front of the subject."
+      },
+      {
+        "title": "Forgetting inversion in wh-questions",
+        "wrong": "Var du bor?",
+        "right": "Var bor du?",
+        "explanation": "Direct wh-questions follow V2; indirect questions do NOT (Jag vet var du bor)."
+      }
+    ],
+    "connections": [
+      { "targetId": "wo-v2", "type": "builds_on", "reason": "Inversion is the natural consequence of keeping the verb in slot 2." },
+      { "targetId": "pron-interrogative", "type": "related", "reason": "Direct questions with vem/vad/vilken invert Subject and Verb." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Turn 'Du kommer i kväll' into a yes/no question:",
+        "options": ["Gör du kommer i kväll?", "Kommer du i kväll?", "Du kommer i kväll?", "Att du kommer i kväll?"],
+        "answerIndex": 1,
+        "explanation": "Start directly with the verb 'Kommer'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fix the direct question word order: 'När [börjar / filmen]?'",
+        "acceptedAnswers": ["börjar filmen"],
+        "hint": "V2 inversion after 'När'.",
+        "explanation": "När börjar filmen?"
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does 'Har du tid, kan vi fika' mean?",
+        "options": ["Do you have time, we can fika?", "If you have time, we can fika.", "You have time so we fika.", "When did you have time?"],
+        "answerIndex": 1,
+        "explanation": "Inversion at the start of a statement can replace 'om' (if)."
+      }
+    ],
+    "masteryCriteria": [
+      "I invert Subject and Verb in yes/no questions and wh-questions.",
+      "I invert automatically after any non-subject slot 1.",
+      "I recognize verb-first conditional clauses replacing 'om'."
+    ]
+  }
+]

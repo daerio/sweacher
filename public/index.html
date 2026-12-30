@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sweacher — Swedish Grammar Mastery</title>
+  <meta name="description" content="A calm, visual bird's-eye map of Swedish grammar with progressive disclosure, real graph connections, interactive practice, and spaced repetition." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-brand">
+        <a href="./" class="brand-link" aria-label="Swedish Grammar Mastery Home">
+          <span class="brand-badge" aria-hidden="true">SE</span>
+          <span class="brand-text">
+            <strong>Swedish Grammar</strong>
+            <span class="brand-sub">Bird's-eye map</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="search-wrap" role="search">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="9" cy="9" r="6"></circle>
+          <path d="M13.8 13.8L17.5 17.5" stroke-linecap="round"></path>
+        </svg>
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search grammar topics, rules, examples…"
+          autocomplete="off"
+          aria-label="Search grammar topics"
+          aria-controls="search-results"
+          aria-expanded="false"
+        />
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="search-results" class="search-results" role="listbox" hidden></div>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="continue-btn" class="btn btn-primary" type="button" title="Jump to next recommended topic">
+          Continue learning
+        </button>
+        <button id="review-btn" class="btn btn-soft" type="button" title="Review due or tricky topics">
+          Review <span id="review-badge" class="pill-count" hidden>0</span>
+        </button>
+        <button id="theme-btn" class="btn btn-icon" type="button" aria-label="Toggle dark mode" title="Toggle light/dark theme">
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke-linecap="round"></path>
+          </svg>
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" hidden>
+            <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z" stroke-linejoin="round"></path>
+          </svg>
+        </button>
+        <button id="settings-btn" class="btn btn-icon" type="button" aria-label="Settings and progress backup" title="Settings & account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"></path>
+          </svg>
+        </button>
+        <span id="user-pill" class="user-pill" hidden></span>
+        <button id="logout-btn" class="btn btn-soft logout-btn" type="button" title="Log out">Log out</button>
+      </div>
+    </header>
+
+    <!-- Progress + Filter Strip -->
+    <section class="control-strip" aria-label="Progress and filters">
+      <div class="progress-summary">
+        <div class="progress-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="overall-progressbar">
+          <div class="progress-bar-fill" id="overall-progress-fill"></div>
+        </div>
+        <span class="progress-label" id="overall-progress-label">0 / 59 mastered</span>
+        <span class="daily-goal-chip" id="daily-goal-chip" hidden></span>
+      </div>
+
+      <div class="filter-group" role="group" aria-label="Filter topics">
+        <button class="filter-pill is-active" data-filter="all" type="button">All</button>
+        <button class="filter-pill" data-filter="not_started" type="button">Not started</button>
+        <button class="filter-pill" data-filter="in_progress" type="button">In progress</button>
+        <button class="filter-pill" data-filter="mastered" type="button">Mastered</button>
+        <button class="filter-pill" data-filter="bookmarked" type="button">Bookmarked</button>
+        <button class="filter-pill" data-filter="review_due" type="button">Review due</button>
+      </div>
+
+      <div class="view-toggle" role="group" aria-label="Switch view">
+        <button id="view-map-btn" class="view-btn is-active" type="button">Map</button>
+        <button id="view-outline-btn" class="view-btn" type="button">Outline</button>
+      </div>
+    </section>
+
+    <!-- Main Workspace -->
+    <main class="main-area">
+      <!-- Interactive Bird's-Eye Map View -->
+      <div id="map-view" class="map-viewport" tabindex="0" aria-label="Interactive Swedish grammar map">
+        <div id="map-canvas" class="map-canvas">
+          <svg id="map-edges" class="map-edges" aria-hidden="true"></svg>
+          <div id="map-nodes" class="map-nodes"></div>
+        </div>
+
+        <div class="map-legend" aria-hidden="true">
+          <span class="legend-item"><span class="legend-line solid"></span>Prerequisite</span>
+          <span class="legend-item"><span class="legend-line dashed"></span>Related</span>
+          <span class="legend-item"><span class="legend-dot mastered"></span>Mastered</span>
+          <span class="legend-item"><span class="legend-dot learning"></span>In progress</span>
+        </div>
+
+        <div class="map-controls" role="group" aria-label="Map controls">
+          <button id="expand-all-btn" class="map-ctrl-btn" type="button" title="Expand all categories">Expand all</button>
+          <button id="collapse-all-btn" class="map-ctrl-btn" type="button" title="Collapse all categories">Collapse all</button>
+          <span class="ctrl-divider" aria-hidden="true"></span>
+          <button id="zoom-out-btn" class="map-ctrl-btn icon" type="button" aria-label="Zoom out" title="Zoom out">−</button>
+          <span id="zoom-level" class="zoom-readout">100%</span>
+          <button id="zoom-in-btn" class="map-ctrl-btn icon" type="button" aria-label="Zoom in" title="Zoom in">+</button>
+          <button id="fit-btn" class="map-ctrl-btn" type="button" title="Fit entire map">Fit all</button>
+        </div>
+
+        <div id="map-empty-toast" class="map-empty-toast" hidden>
+          No topics match this filter yet.
+        </div>
+      </div>
+
+      <!-- Accessible Outline View -->
+      <div id="outline-view" class="outline-view" hidden aria-label="Curriculum outline view"></div>
+
+      <!-- Slide-over Topic Detail Panel -->
+      <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+      <aside id="detail-drawer" class="detail-drawer" aria-label="Topic details" hidden>
+        <div id="detail-content" class="detail-content"></div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Spaced Repetition Review Modal -->
+  <div id="review-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="review-modal-title">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <h2 id="review-modal-title">Calm Review Session</h2>
+        <button id="review-close-btn" class="btn btn-icon" type="button" aria-label="Close review">✕</button>
+      </div>
+      <div id="review-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Settings & Backup Modal -->
+  <div id="settings-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="settings-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="settings-modal-title">Settings & Progress</h2>
+        <button id="settings-close-btn" class="btn btn-icon" type="button" aria-label="Close settings">✕</button>
+      </div>
+      <div id="settings-body" class="modal-body">
+        <div class="setting-row">
+          <div>
+            <strong>Optional daily goal</strong>
+            <p class="muted-small">A gentle nudge only—never a stressful streak counter.</p>
+          </div>
+          <label class="switch">
+            <input id="goal-enabled-input" type="checkbox" />
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="setting-row">
+          <label for="goal-target-input">Topics touched per day</label>
+          <input id="goal-target-input" class="small-num-input" type="number" min="1" max="15" value="2" />
+        </div>
+        <hr class="soft-divider" />
+        <div class="setting-block">
+          <strong>Account & sync</strong>
+          <p class="muted-small" id="sync-status-line">Checking sync status…</p>
+          <form id="password-form" class="pw-form" novalidate>
+            <input id="pw-current" type="password" autocomplete="current-password" placeholder="Current password" required />
+            <input id="pw-new" type="password" autocomplete="new-password" placeholder="New password (min 8 chars)" required />
+            <button type="submit" class="btn btn-soft">Change password</button>
+          </form>
+          <p id="pw-feedback" class="muted-small" role="status"></p>
+        </div>
+        <hr class="soft-divider" />
+        <div class="setting-block">
+          <strong>Backup & restore</strong>
+          <p class="muted-small">Your progress syncs to your account and is cached locally. Export a JSON file anytime as a backup.</p>
+          <div class="btn-row">
+            <button id="export-btn" class="btn btn-soft" type="button">Export JSON</button>
+            <label class="btn btn-soft file-label">
+              Import JSON
+              <input id="import-input" type="file" accept="application/json" hidden />
+            </label>
+            <button id="reset-btn" class="btn btn-danger-soft" type="button">Reset progress</button>
+          </div>
+          <p id="settings-feedback" class="muted-small" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading / Error Banner -->
+  <div id="app-error" class="app-error" hidden role="alert"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

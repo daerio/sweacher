@@ -1,0 +1,370 @@
+[
+  {
+    "id": "prep-time",
+    "categoryId": "cat-prepositions",
+    "order": 1,
+    "title": "Time prepositions",
+    "tagline": "i, på, om, under, för … sedan",
+    "shortSummary": "Swedish time prepositions work as a neat system: 'i' for durations, seasons, and months; 'på' for weekdays and recurring habits; 'om' for future wait time ('in 10 minutes'); and 'för … sedan' for past ('ago').",
+    "fullExplanation": [
+      "Mastering Swedish time prepositions removes one of the biggest guesswork areas for English speakers. The trick is to ask what kind of time you mean: Is it a calendar slot? A habit? How long something lasted? How soon it happens? Or how long ago it happened?",
+      "Be especially careful with 'om' vs 'i' vs 'på': 'Jag åker om en timme' = I leave IN an hour (from now). 'Jag läste i en timme' = I read FOR an hour (duration). 'Jag läste boken på en timme' = I finished reading the book IN an hour (how fast). And for 'ago', always wrap the time in 'för … sedan': 'för två år sedan'."
+    ],
+    "rules": [
+      {
+        "heading": "Swedish time preposition map",
+        "table": {
+          "headers": ["Preposition", "Use", "Example", "English"],
+          "rows": [
+            ["på", "Weekdays, holidays, recurring times", "på måndag, på kvällen, på sommaren", "on Monday, in the evening, in summer (habit)"],
+            ["i", "Duration, months, this/last season", "i två timmar, i maj, i somras", "for two hours, in May, last summer"],
+            ["om", "Future from now", "om fem minuter, om ett år", "in five minutes, in a year"],
+            ["på (speed)", "Time taken to finish", "Hon sprang 5 km på 25 minuter.", "She ran 5 km in 25 minutes."],
+            ["för … sedan", "Past ago", "för tre dagar sedan", "three days ago"],
+            ["under", "During a period/event", "under mötet, under vintern", "during the meeting, during winter"],
+            ["efter / före", "After / before", "efter jobbet, före kl. 9", "after work, before 9 o'clock"]
+          ]
+        }
+      },
+      {
+        "heading": "Handy 'i' time idioms",
+        "bullets": [
+          "i dag (today), i morgon (tomorrow), i går (yesterday), i år (this year), i kväll (tonight), i morse (this morning)."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Vi ses på fredag!", "en": "See you on Friday!", "highlight": "på fredag", "note": "Weekdays take 'på'." },
+      { "sv": "Jag sov i åtta timmar.", "en": "I slept for eight hours.", "highlight": "i åtta timmar", "note": "Duration takes 'i'." },
+      { "sv": "Tåget går om tio minuter.", "en": "The train leaves in ten minutes.", "highlight": "om tio minuter", "note": "Future from now takes 'om'." },
+      { "sv": "Hon lagade middagen på tjugo minuter.", "en": "She cooked dinner in twenty minutes.", "highlight": "på tjugo minuter", "note": "Completion time takes 'på'." },
+      { "sv": "De flyttade hit för två år sedan.", "en": "They moved here two years ago.", "highlight": "för två år sedan", "note": "Always bracket with 'för … sedan'." },
+      { "sv": "Jag ska resa i juli.", "en": "I am going to travel in July.", "highlight": "i juli", "note": "Months take 'i'." },
+      { "sv": "Han brukar läsa på kvällarna.", "en": "He usually reads in the evenings.", "highlight": "på kvällarna", "note": "Habitual time takes 'på' + definite plural." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Using 'i' for future 'in 5 minutes'",
+        "wrong": "Jag kommer i fem minuter.",
+        "right": "Jag kommer om fem minuter.",
+        "explanation": "'I fem minuter' means 'for five minutes' (duration). For 'five minutes from now', always use 'om'."
+      },
+      {
+        "title": "Forgetting 'för' in 'ago'",
+        "wrong": "två år sedan",
+        "right": "för två år sedan",
+        "explanation": "Swedish requires BOTH 'för' and 'sedan' around the time span."
+      }
+    ],
+    "connections": [
+      { "targetId": "num-dates-times-ages", "type": "related", "reason": "Time prepositions pair directly with clock times, dates, and months." },
+      { "targetId": "prep-place", "type": "related", "reason": "Compares how 'i' and 'på' shift between time and space." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Bussen kommer ___ tio minuter.' (in 10 min from now)",
+        "acceptedAnswers": ["om"],
+        "hint": "Future from now.",
+        "explanation": "Use 'om' for future time intervals."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'I lived in Uppsala for three years'?",
+        "options": ["Jag bodde i Uppsala om tre år.", "Jag bodde i Uppsala i tre år.", "Jag bodde i Uppsala på tre år.", "Jag bodde i Uppsala för tre år."],
+        "answerIndex": 1,
+        "explanation": "Duration uses 'i'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete 'two weeks ago': 'för två veckor ___'",
+        "acceptedAnswers": ["sedan", "sen"],
+        "hint": "Second half of 'för … ___'.",
+        "explanation": "'för två veckor sedan' (or spoken 'sen')."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sentence means 'He wrote the essay in two hours' (completion speed)?",
+        "options": ["Han skrev uppsatsen i två timmar.", "Han skrev uppsatsen om två timmar.", "Han skrev uppsatsen på två timmar.", "Han skrev uppsatsen för två timmar sedan."],
+        "answerIndex": 2,
+        "explanation": "Use 'på' for the time it takes to complete a task."
+      }
+    ],
+    "masteryCriteria": [
+      "I distinguish 'i' (duration), 'på' (speed/weekdays/habits), and 'om' (future from now).",
+      "I always form 'ago' with 'för … sedan'.",
+      "I use 'i' for months and 'på' for weekdays."
+    ]
+  },
+  {
+    "id": "prep-place",
+    "categoryId": "cat-prepositions",
+    "order": 2,
+    "title": "Place prepositions",
+    "tagline": "i, på, vid, till, från, hos",
+    "shortSummary": "Swedish place prepositions show containment (i), surface or public venue (på), proximity (vid), movement toward (till), origin (från), and visiting a person's home/business (hos).",
+    "fullExplanation": [
+      "The biggest difference between English and Swedish is 'i' vs 'på' for buildings and places. Use 'i' for enclosed rooms, cities, countries, forests, and schools/churches (i köket, i Stockholm, i Sverige, i skolan). Use 'på' for surfaces, islands, jobs/institutions, and public venues (på bordet, på Gotland, på jobbet, på restaurang, på bio, på sjukhuset, på banken).",
+      "Another gem is 'hos' (like French 'chez' or German 'bei'): it means 'at someone's place / with someone'—'Jag är hos Anna', 'Jag ska till tandläkaren → Jag är hos tandläkaren.' For going to a place, use 'till'; for leaving it, use 'från'."
+    ],
+    "rules": [
+      {
+        "heading": "Core place prepositions",
+        "table": {
+          "headers": ["Preposition", "Core idea", "Common examples"],
+          "rows": [
+            ["i", "Inside, enclosed, cities, countries", "i rummet, i väskan, i Lund, i Sverige, i skolan"],
+            ["på", "Surface, islands, venues, work", "på bordet, på Gotland, på jobbet, på bio, på bussen"],
+            ["vid", "Right next to / at (edge)", "vid bordet, vid havet, vid stationen"],
+            ["hos", "At a person's home / office", "hos min bror, hos läkaren, hos frisören"],
+            ["till", "Motion toward", "till jobbet, till skolan, till Sverige"],
+            ["från", "Motion away from", "från Malmö, från jobbet, från min vän"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Vi bor i Göteborg, nära havet.", "en": "We live in Gothenburg, near the sea.", "highlight": "i Göteborg", "note": "Cities take 'i'." },
+      { "sv": "De åkte till Gotland och stannade på ön.", "en": "They went to Gotland and stayed on the island.", "highlight": "till ... på", "note": "Islands take 'på'." },
+      { "sv": "Jag är på jobbet till klockan fem.", "en": "I'm at work until five o'clock.", "highlight": "på jobbet", "note": "Work takes 'på'." },
+      { "sv": "Boken ligger på bordet vid fönstret.", "en": "The book is on the table by the window.", "highlight": "på ... vid", "note": "Surface vs proximity." },
+      { "sv": "I kväll ska vi äta middag hos Sara.", "en": "Tonight we are having dinner at Sara's place.", "highlight": "hos Sara", "note": "'hos' for someone's home." },
+      { "sv": "Hon sitter på bussen just nu.", "en": "She is on the bus right now.", "highlight": "på bussen", "note": "Public transport (buss, tåg, flyg) takes 'på'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Saying 'i jobbet' or 'i Gotland'",
+        "wrong": "Jag är i jobbet / i bio / i restaurangen.",
+        "right": "Jag är på jobbet / på bio / på restaurang.",
+        "explanation": "Swedish idioms treat work, islands, and public entertainment venues as 'på' places."
+      },
+      {
+        "title": "Using 'i' instead of 'hos' for people",
+        "wrong": "Jag är i läkaren / i min vän.",
+        "right": "Jag är hos läkaren / hos min vän.",
+        "explanation": "Always use 'hos' when the location is defined by a person or profession."
+      }
+    ],
+    "connections": [
+      { "targetId": "prep-time", "type": "related", "reason": "Reuses 'i' and 'på' in temporal contexts." },
+      { "targetId": "adv-types", "type": "related", "reason": "Pairs with place adverbs like där/dit/därifrån." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Jag ska hälsa på ___ min mormor.' (at grandma's place)",
+        "acceptedAnswers": ["hos"],
+        "hint": "French 'chez'.",
+        "explanation": "Use 'hos' for being at a person's home."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which preposition goes with 'bio' (cinema) and 'jobbet' (work)?",
+        "options": ["i", "på", "vid", "hos"],
+        "answerIndex": 1,
+        "explanation": "Public venues and 'jobbet' use 'på'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Complete: 'Familjen bor ___ en liten lägenhet ___ Malmö.'",
+        "options": ["på / på", "i / i", "vid / på", "i / på"],
+        "answerIndex": 1,
+        "explanation": "Both apartments (enclosed) and cities take 'i'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Vi väntar ___ busshållplatsen.' (at / right by)",
+        "acceptedAnswers": ["vid", "på"],
+        "hint": "Proximity next to a spot.",
+        "explanation": "'vid busshållplatsen' is very natural for waiting right by the stop."
+      }
+    ],
+    "masteryCriteria": [
+      "I choose 'i' for rooms, cities, countries, and 'skolan', and 'på' for islands, surfaces, public venues, and 'jobbet'.",
+      "I use 'hos' when located at a person's home or business.",
+      "I use 'till' and 'från' cleanly for direction."
+    ]
+  },
+  {
+    "id": "prep-common",
+    "categoryId": "cat-prepositions",
+    "order": 3,
+    "title": "Other common prepositions",
+    "tagline": "för, med, av, om, utan, genom",
+    "shortSummary": "Beyond time and place, a small core of prepositions—för, med, av, om, utan, mot, genom, mellan—handles cause, means, ownership, topics, and contrasts.",
+    "fullExplanation": [
+      "Swedish prepositions do not always map 1-to-1 to English! For example, English 'of' can become 'av' (made of / by), 'i' (capital of Sweden = Sveriges huvudstad / i Sverige), or simply disappear in a compound or genitive (-s). English 'about' is 'om' (a book about horses = en bok om hästar).",
+      "Always remember: any personal pronoun that follows a preposition switches to its OBJECT form—med mig, för henne, utan oss, mot dem."
+    ],
+    "rules": [
+      {
+        "heading": "Everyday relational prepositions",
+        "table": {
+          "headers": ["Swedish", "Core meanings", "Example"],
+          "rows": [
+            ["med", "with, by (transport)", "en kopp med lock, åka med tåg"],
+            ["utan", "without", "kaffe utan socker"],
+            ["för", "for, to (beneficiary), too (degree)", "en present för dig, för dyrt"],
+            ["av", "of (material), by (agent), off", "ett bord av trä, skriven av Astrid"],
+            ["om", "about (topic)", "vi pratar om vädret"],
+            ["mot", "toward, against", "vänlig mot alla, spela mot laget"],
+            ["genom", "through, by means of", "gå genom parken"],
+            ["mellan", "between", "mellan måndag och fredag"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Vill du ha te med citron eller utan?", "en": "Do you want tea with lemon or without?", "highlight": "med ... utan", "note": "Opposites." },
+      { "sv": "Vi pratar om den nya filmen.", "en": "We are talking about the new movie.", "highlight": "om", "note": "'om' = about (topic)." },
+      { "sv": "Den här stolen är gjord av ek.", "en": "This chair is made of oak.", "highlight": "av", "note": "'av' = made of (material)." },
+      { "sv": "Det är för kallt att bada i dag.", "en": "It is too cold to swim today.", "highlight": "för kallt", "note": "'för' before adjective means 'too'." },
+      { "sv": "Hunden sprang genom skogen.", "en": "The dog ran through the forest.", "highlight": "genom", "note": "Movement through." },
+      { "sv": "Butiken ligger mellan banken och apoteket.", "en": "The shop is between the bank and the pharmacy.", "highlight": "mellan", "note": "Between two items." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Forgetting object pronouns after prepositions",
+        "wrong": "Jag gick dit med han.",
+        "right": "Jag gick dit med honom.",
+        "explanation": "Every preposition requires the object form: mig, dig, honom, henne, oss, er, dem."
+      },
+      {
+        "title": "Translating 'made of' with 'om' or 'från'",
+        "wrong": "ett hus från trä",
+        "right": "ett hus av trä",
+        "explanation": "Use 'av' for materials and passive agents."
+      }
+    ],
+    "connections": [
+      { "targetId": "pron-personal", "type": "builds_on", "reason": "Object pronouns always follow prepositions." },
+      { "targetId": "prep-fixed", "type": "related", "reason": "Many verbs lock onto one specific preposition." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Jag läser en bok ___ svensk historia.' (about)",
+        "acceptedAnswers": ["om"],
+        "hint": "Topic preposition.",
+        "explanation": "'om' means 'about' when naming a topic."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which preposition expresses material ('a ring of gold')?",
+        "options": ["om", "med", "av", "för"],
+        "answerIndex": 2,
+        "explanation": "en ring av guld."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Complete: 'Jag kom ___ ___.' (without him)",
+        "options": ["utan han", "utan honom", "med honom", "utan hans"],
+        "answerIndex": 1,
+        "explanation": "'utan' + object form 'honom'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Vi promenerade ___ parken.' (through)",
+        "acceptedAnswers": ["genom"],
+        "hint": "Movement through an area.",
+        "explanation": "'genom' means 'through'."
+      }
+    ],
+    "masteryCriteria": [
+      "I use med, utan, för, av, om, mot, genom, and mellan naturally.",
+      "I always follow prepositions with object pronouns.",
+      "I choose 'av' for materials and 'om' for topics."
+    ]
+  },
+  {
+    "id": "prep-fixed",
+    "categoryId": "cat-prepositions",
+    "order": 4,
+    "title": "Fixed verb + preposition pairs",
+    "tagline": "Think of, wait for, listen to",
+    "shortSummary": "Many Swedish verbs and adjectives are married to a specific preposition that does not match English—for example 'tänka på' (think of/about), 'lyssna på' (listen to), and 'intresserad av' (interested in).",
+    "fullExplanation": [
+      "Preposition choices often defy direct translation from English. Rather than guessing each time, learn high-frequency verb/adjective + preposition combinations as single chunks: 'vänta på' (wait for), 'titta på' (watch/look at), 'bero på' (depend on), 'prata med/om' (talk to/about), 'bli glad över' (happy about), 'rädd för' (afraid of).",
+      "Notice the subtle difference from particle verbs: in fixed verb + preposition phrases, the VERB carries the stress ('LYSSNA på musik', 'VÄNTA på bussen'). In particle verbs, the PARTICLE carries the stress ('tycka OM musik', 'hälsa PÅ mormor')."
+    ],
+    "rules": [
+      {
+        "heading": "High-frequency fixed combinations",
+        "table": {
+          "headers": ["Swedish chunk", "English", "Don't say (English trap)"],
+          "rows": [
+            ["lyssna på", "listen to", "lyssna till (rare/poetic)"],
+            ["titta på", "watch / look at", "titta vid"],
+            ["tänka på", "think of / about", "tänka av"],
+            ["vänta på", "wait for", "vänta för"],
+            ["prata med (någon) om (något)", "talk to (sb.) about (sth.)", "prata till om"],
+            ["bero på", "depend on", "bero av"],
+            ["intresserad av", "interested in", "intresserad i"],
+            ["rädd för", "afraid of", "rädd av"],
+            ["bra på", "good at", "bra vid"],
+            ["trött på", "tired of", "trött av"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Jag lyssnar på en svensk podd.", "en": "I'm listening to a Swedish podcast.", "highlight": "lyssnar på", "note": "Stress on 'lyssnar'." },
+      { "sv": "Vi väntar på tåget.", "en": "We're waiting for the train.", "highlight": "väntar på", "note": "'vänta på', never 'för'." },
+      { "sv": "Hon är mycket intresserad av musik.", "en": "She is very interested in music.", "highlight": "intresserad av", "note": "Uses 'av', not 'i'." },
+      { "sv": "Jag är inte rädd för spindlar.", "en": "I'm not afraid of spiders.", "highlight": "rädd för", "note": "Uses 'för', not 'av'." },
+      { "sv": "Han är jättebra på att laga mat.", "en": "He is really good at cooking.", "highlight": "bra på", "note": "Adjective + på + att + inf." },
+      { "sv": "Det beror på vädret.", "en": "It depends on the weather.", "highlight": "beror på", "note": "Very common everyday phrase." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Translating English 'for', 'of', and 'in' literally",
+        "wrong": "vänta för bussen / rädd av hundar / intresserad i konst",
+        "right": "vänta på bussen / rädd för hundar / intresserad av konst",
+        "explanation": "Always memorize the preposition together with the verb or adjective."
+      },
+      {
+        "title": "Stressing fixed prepositions like particles",
+        "explanation": "In fixed verb + preposition phrases ('LYSSNA på musik', 'VÄNTA på tåget'), keep the stress on the verb, not the preposition."
+      }
+    ],
+    "connections": [
+      { "targetId": "verb-particles", "type": "related", "reason": "Stress placement distinguishes fixed prepositions from particle verbs." },
+      { "targetId": "prep-common", "type": "builds_on", "reason": "Builds idiomatic chunks from core prepositions." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Hon är intresserad ___ historia.'",
+        "acceptedAnswers": ["av"],
+        "hint": "Not 'i'.",
+        "explanation": "intresserad av = interested in."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Jag väntar ___ min vän.'",
+        "acceptedAnswers": ["på"],
+        "hint": "Not 'för'.",
+        "explanation": "vänta på = wait for."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct phrase for 'afraid of dogs':",
+        "options": ["rädd av hundar", "rädd för hundar", "rädd på hundar", "rädd om hundar"],
+        "answerIndex": 1,
+        "explanation": "rädd för = afraid of."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Complete: 'Det beror ___ dig.'",
+        "options": ["i", "av", "på", "med"],
+        "answerIndex": 2,
+        "explanation": "bero på = depend on."
+      }
+    ],
+    "masteryCriteria": [
+      "I know the prepositions for lyssna på, vänta på, tänka på, titta på, and bero på.",
+      "I pair intresserad av, rädd för, bra på, and trött på accurately.",
+      "I keep verb stress on fixed prepositions rather than stressing the preposition."
+    ]
+  }
+]

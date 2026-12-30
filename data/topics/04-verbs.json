@@ -1,0 +1,1009 @@
+[
+  {
+    "id": "verb-present",
+    "categoryId": "cat-verbs",
+    "order": 1,
+    "title": "Present tense",
+    "tagline": "One form for every person",
+    "shortSummary": "Swedish verbs never conjugate for person or number—jag, du, han, vi, ni, and de all share the exact same present-tense form. Almost all present-tense verbs end in -r (mostly -ar or -er).",
+    "fullExplanation": [
+      "This is one of the most calming parts of Swedish grammar: there is no 'I am / you are / he is' split. Once you know 'pratar' (speak/speaks/am speaking), it works for everyone: jag pratar, du pratar, hon pratar, vi pratar, de pratar. Swedish also has no separate '-ing' continuous form—'jag läser' means both 'I read' and 'I am reading'.",
+      "The four verb groups form the present tense cleanly: Group 1 adds -r to the -a stem (talar), Group 2 adds -er (köper, läser), Group 3 adds -r to a short vowel stem (bor, syr), and Group 4 (strong/irregular) usually adds -er (skriver, sjunger)—plus a few -r exceptions like 'går', 'står', 'får', and 'är'."
+    ],
+    "rules": [
+      {
+        "heading": "Present tense by verb group",
+        "table": {
+          "headers": ["Group", "Imperative", "Infinitive", "Present", "Examples"],
+          "rows": [
+            ["Group 1 (-ar)", "tala!", "att tala", "talar", "pratar, jobbar, lagar, stannar"],
+            ["Group 2a (-er)", "stäng!", "att stänga", "stänger", "ringer, bygger, behöver, följer"],
+            ["Group 2b (-er)", "köp!", "att köpa", "köper", "läser, tycker, åker, hjälper"],
+            ["Group 3 (-r)", "bo!", "att bo", "bor", "syr, tror, mår, flyr"],
+            ["Group 4 (strong)", "skriv!", "att skriva", "skriver", "dricker, sjunger, kommer, sitter"]
+          ]
+        }
+      },
+      {
+        "heading": "Two tiny exceptions",
+        "bullets": [
+          "Stems ending in -r drop the extra -er: att lära → jag lär, att höra → jag hör, att köra → jag kör.",
+          "Common short present forms: är (be), har (have), gör (do), vet (know), kan (can), vill (want), ska (will)."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Jag talar lite svenska.", "en": "I speak a little Swedish.", "highlight": "talar", "note": "Group 1 (-ar)." },
+      { "sv": "Hon läser en bok just nu.", "en": "She is reading a book right now.", "highlight": "läser", "note": "No separate -ing form in Swedish." },
+      { "sv": "Vi bor i en liten stad.", "en": "We live in a small town.", "highlight": "bor", "note": "Group 3 (-r)." },
+      { "sv": "De kör bil till jobbet.", "en": "They drive to work.", "highlight": "kör", "note": "Stem ends in -r, so no -er added." },
+      { "sv": "Det snöar ofta i januari.", "en": "It often snows in January.", "highlight": "snöar", "note": "Group 1 weather verb." },
+      { "sv": "Jag mår bra i dag.", "en": "I feel good today.", "highlight": "mår", "note": "Group 3." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Translating English 'am/is/are + -ing' literally",
+        "wrong": "Jag är läser en bok.",
+        "right": "Jag läser en bok. (or: Jag sitter och läser.)",
+        "explanation": "Never put 'är' before a present-tense verb to make a progressive tense."
+      },
+      {
+        "title": "Adding -er to -r stems",
+        "wrong": "Han körer / hon hörer / jag lärer",
+        "right": "Han kör / hon hör / jag lär",
+        "explanation": "Verbs whose stem ends in -r stay short in the present tense."
+      }
+    ],
+    "connections": [
+      { "targetId": "verb-past", "type": "related", "reason": "The same 4 verb groups drive past-tense endings." },
+      { "targetId": "verb-imperative", "type": "related", "reason": "Removing -r/-er reveals the stem and imperative form." },
+      { "targetId": "verb-future", "type": "related", "reason": "Present tense often expresses near future with a time word." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Conjugate 'att köra' (to drive) in the present tense: 'Hon ___ snabbt.'",
+        "acceptedAnswers": ["kör"],
+        "hint": "Stem ends in -r.",
+        "explanation": "No extra -er after -r: hon kör."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'We are eating dinner'?",
+        "options": ["Vi är äter middag.", "Vi äter middag.", "Vi äta middag.", "Vi ätar middag."],
+        "answerIndex": 1,
+        "explanation": "Swedish uses the simple present tense for ongoing actions."
+      },
+      {
+        "type": "fill",
+        "prompt": "Conjugate 'att prata' in the present tense: 'De ___ svenska.'",
+        "acceptedAnswers": ["pratar"],
+        "hint": "Group 1 verb.",
+        "explanation": "prata → pratar."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sentence has the correct present-tense form of 'att höra'?",
+        "options": ["Jag hörer dig.", "Jag hörar dig.", "Jag hör dig.", "Jag hörde dig."],
+        "answerIndex": 2,
+        "explanation": "Stems ending in -r take no extra -er in the present tense: hör."
+      }
+    ],
+    "masteryCriteria": [
+      "I use the same present-tense form for all subjects.",
+      "I avoid translating English 'am/is/are -ing' with 'är'.",
+      "I recognize the -r stem exception (kör, hör, lär, gör)."
+    ]
+  },
+  {
+    "id": "verb-past",
+    "categoryId": "cat-verbs",
+    "order": 2,
+    "title": "Past tense (preteritum)",
+    "tagline": "Talking about finished past time",
+    "shortSummary": "Swedish uses preteritum (simple past) for completed actions anchored in a specific past time—like 'i går' (yesterday), 'förra veckan' (last week), or '2019'. Each of the four verb groups has its own clear past ending.",
+    "fullExplanation": [
+      "Just like English simple past (worked, went), preteritum points to a finished moment in the past. Once you know a verb's group, forming preteritum is very predictable: Group 1 adds -de to -a (talade), Group 2a adds -de (stängde), Group 2b adds -te after voiceless consonants k, p, s, t, x (köpte, läste), Group 3 adds -dde (bodde), and Group 4 changes its stem vowel with no ending (skrev, drack, gick).",
+      "A handy pronunciation tip for Group 2b: whisper the letters k, p, s, t, x—they are voiceless, so your vocal cords stay still, and '-te' flows more smoothly than '-de' (köpte, läste, åkte, hjälpte)."
+    ],
+    "rules": [
+      {
+        "heading": "Past tense (preteritum) endings",
+        "table": {
+          "headers": ["Group", "Ending", "Rule / Clue", "Examples"],
+          "rows": [
+            ["Group 1", "-ade", "Most common; largest group", "tala → talade, jobba → jobbade"],
+            ["Group 2a", "-de", "Voiced stem consonant", "stänga → stängde, ringa → ringde"],
+            ["Group 2b", "-te", "Stem ends in k, p, s, t, x", "köpa → köpte, läsa → läste, åka → åkte"],
+            ["Group 3", "-dde", "Short stressed vowel", "bo → bodde, tro → trodde, må → mådde"],
+            ["Group 4", "Vowel change", "Strong/irregular verbs", "skriva → skrev, dricka → drack, gå → gick"]
+          ]
+        }
+      },
+      {
+        "heading": "When to choose preteritum over perfekt",
+        "bullets": [
+          "With a finished past time marker: i går, i förra veckan, i somras, för två år sedan, när jag var liten.",
+          "To tell a sequence of past events in a story: Jag vaknade, åt frukost och gick ut."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Vi jobbade sent i går.", "en": "We worked late yesterday.", "highlight": "jobbade", "note": "Group 1 (-ade)." },
+      { "sv": "Hon ringde mig i morse.", "en": "She called me this morning.", "highlight": "ringde", "note": "Group 2a (-de)." },
+      { "sv": "Jag köpte en ny jacka förra veckan.", "en": "I bought a new jacket last week.", "highlight": "köpte", "note": "Group 2b (-te after p)." },
+      { "sv": "De bodde i Malmö i tre år.", "en": "They lived in Malmö for three years.", "highlight": "bodde", "note": "Group 3 (-dde)." },
+      { "sv": "Han skrev ett långt mejl.", "en": "He wrote a long email.", "highlight": "skrev", "note": "Group 4 vowel shift i → e." },
+      { "sv": "Vi gick på bio i lördags.", "en": "We went to the cinema last Saturday.", "highlight": "gick", "note": "Irregular past of 'gå'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Forgetting '-te' after k, p, s, t, x",
+        "wrong": "Jag läsde / jag köpde / han åkde",
+        "right": "Jag läste / jag köpte / han åkte",
+        "explanation": "Voiceless consonants (k, p, s, t, x) trigger '-te' in Group 2b."
+      },
+      {
+        "title": "Using 'har + supine' with 'i går'",
+        "wrong": "Jag har ätit pizza i går.",
+        "right": "Jag åt pizza i går.",
+        "explanation": "Specific finished past times like 'i går' require preteritum, not perfekt."
+      }
+    ],
+    "connections": [
+      { "targetId": "verb-present", "type": "builds_on", "reason": "Uses the exact same four verb groups." },
+      { "targetId": "verb-perfect", "type": "related", "reason": "Preteritum = finished past time; perfekt = link to the present." },
+      { "targetId": "verb-irregular", "type": "related", "reason": "Lists the most common Group 4 vowel-change patterns." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Write the preteritum of 'att köpa' (Group 2b): 'Hon ___ mjölk.'",
+        "acceptedAnswers": ["köpte"],
+        "hint": "Stem ends in voiceless 'p'.",
+        "explanation": "köpa → köpte."
+      },
+      {
+        "type": "fill",
+        "prompt": "Write the preteritum of 'att bo' (Group 3): 'Vi ___ i Lund.'",
+        "acceptedAnswers": ["bodde"],
+        "hint": "Short vowel stem adds -dde.",
+        "explanation": "bo → bodde."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the right tense with 'i går':",
+        "options": ["Jag har sett honom i går.", "Jag såg honom i går.", "Jag ser honom i går.", "Jag hade sett honom i går."],
+        "answerIndex": 1,
+        "explanation": "'I går' marks a finished past time, so use preteritum 'såg'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which verb belongs to Group 2b (-te)?",
+        "options": ["stänga", "ringa", "läsa", "bygga"],
+        "answerIndex": 2,
+        "explanation": "The stem 'läs-' ends in voiceless 's', so preteritum is 'läste'."
+      }
+    ],
+    "masteryCriteria": [
+      "I can form preteritum for Groups 1 (-ade), 2a (-de), 2b (-te), and 3 (-dde).",
+      "I remember the voiceless consonants k, p, s, t, x trigger -te.",
+      "I choose preteritum over perfekt with finished past time words like 'i går'."
+    ]
+  },
+  {
+    "id": "verb-perfect",
+    "categoryId": "cat-verbs",
+    "order": 3,
+    "title": "Perfect & pluperfect",
+    "tagline": "har/hade + supine form",
+    "shortSummary": "Swedish builds the perfect (have done) with 'har + supine' and the pluperfect (had done) with 'hade + supine'. It connects past events to the present or to an even earlier moment in the past.",
+    "fullExplanation": [
+      "Unlike English (which sometimes confuses past and past participle), Swedish has a dedicated verb form ONLY for 'har/hade': the supine (supinum). Every supine ends in '-t' (or '-it' for Group 4): 'har talat', 'har köpt', 'har bott', 'har skrivit'.",
+      "Use perfekt (har + supine) when the exact time is not stated or not finished yet (life experience: 'Jag har varit i Japan'; unfinished period: 'I år har jag läst tio böcker'; result visible now: 'Någon har öppnat fönstret'). Use pluskvamperfekt (hade + supine) for an action that happened before another past action: 'När vi kom hade tåget redan gått.'"
+    ],
+    "rules": [
+      {
+        "heading": "Supine forms by verb group",
+        "table": {
+          "headers": ["Group", "Ending", "Perfect (har + sup.)", "Pluperfect (hade + sup.)"],
+          "rows": [
+            ["Group 1", "-at", "har talat", "hade talat"],
+            ["Group 2a", "-t", "har stängt", "hade stängt"],
+            ["Group 2b", "-t", "har köpt, har läst", "hade köpt, hade läst"],
+            ["Group 3", "-tt", "har bott, har trott", "hade bott, hade trott"],
+            ["Group 4", "-it", "har skrivit, har ätit", "hade skrivit, hade ätit"]
+          ]
+        }
+      },
+      {
+        "heading": "Common time words with perfekt",
+        "bullets": [
+          "redan (already), ännu / än (yet), aldrig (never), någonsin (ever), nyss (just), i år (this year), i dag (today)."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Jag har bott i Sverige i fem år.", "en": "I have lived in Sweden for five years (and still do).", "highlight": "har bott", "note": "Unfinished situation continuing now." },
+      { "sv": "Har du någonsin ätit surströmming?", "en": "Have you ever eaten fermented herring?", "highlight": "Har ... ätit", "note": "Life experience uses perfekt." },
+      { "sv": "Vi har redan sett den filmen.", "en": "We have already seen that movie.", "highlight": "har redan sett", "note": "'redan' sits between 'har' and supine." },
+      { "sv": "I dag har jag jobbat hemifrån.", "en": "Today I have worked from home.", "highlight": "har ... jobbat", "note": "'I dag' is not finished yet." },
+      { "sv": "När jag kom hem hade han redan gått.", "en": "When I got home, he had already left.", "highlight": "hade redan gått", "note": "Pluperfect = earlier than 'kom'." },
+      { "sv": "Hon var glad eftersom hon hade klarat provet.", "en": "She was happy because she had passed the test.", "highlight": "hade klarat", "note": "Earlier past action inside a bisats." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Dropping 'har/hade' in main clauses",
+        "explanation": "In subordinate clauses (bisats), Swedish often drops 'har/hade' in writing ('Hon sa att hon redan sett filmen'). In main clauses, keep 'har/hade'."
+      },
+      {
+        "title": "Mixing up past and supine in Group 4",
+        "wrong": "Jag har skrev ett brev.",
+        "right": "Jag har skrivit ett brev.",
+        "explanation": "Always use the supine ending in '-it' (or '-t') after 'har/hade'."
+      }
+    ],
+    "connections": [
+      { "targetId": "verb-past", "type": "related", "reason": "Contrast: preteritum for finished past time vs perfekt for present relevance." },
+      { "targetId": "verb-infinitive-supine", "type": "builds_on", "reason": "Explains supine vs past participle." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Write the supine of 'att skriva': 'Jag har ___ ett mejl.'",
+        "acceptedAnswers": ["skrivit"],
+        "hint": "Group 4 supine ends in -it.",
+        "explanation": "skriva → skrev → har skrivit."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the right form for 'When I arrived, they had eaten':",
+        "options": ["När jag kom, har de ätit.", "När jag kom, hade de ätit.", "När jag kom, åt de.", "När jag kom, hade de åt."],
+        "answerIndex": 1,
+        "explanation": "Earlier past action uses pluperfect (hade + supine), and V2 puts 'hade' before 'de'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Write the supine of 'att bo': 'Hon har ___ här länge.'",
+        "acceptedAnswers": ["bott"],
+        "hint": "Group 3 supine ends in -tt.",
+        "explanation": "bo → bodde → har bott."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sentence sounds most natural?",
+        "options": ["Har du någonsin var i Norge?", "Har du någonsin varit i Norge?", "Var du någonsin i Norge i går?", "Du har varit i Norge förra året."],
+        "answerIndex": 1,
+        "explanation": "Life experience with 'någonsin' uses 'har + varit'."
+      }
+    ],
+    "masteryCriteria": [
+      "I form the supine for all four verb groups (-at, -t, -t, -tt, -it).",
+      "I use perfekt (har + supine) for experience, unfinished time, and current results.",
+      "I use pluperfect (hade + supine) for actions before another past event."
+    ]
+  },
+  {
+    "id": "verb-future",
+    "categoryId": "cat-verbs",
+    "order": 4,
+    "title": "Future tense",
+    "tagline": "ska, kommer att, tänker, present",
+    "shortSummary": "Swedish has no single future conjugation. Instead, you pick from four natural patterns depending on whether the future event is a plan/intention (ska, tänker), a prediction (kommer att), or simply near future with a time word (present tense).",
+    "fullExplanation": [
+      "Choosing the right future expression is about nuance: 'ska + infinitive' signals a decision, plan, promise, or someone's will ('Jag ska resa till Spanien' = I plan to go). 'Kommer att + infinitive' expresses a neutral prediction or something outside your control ('Det kommer att regna' = It is going to rain). In everyday speech, people often drop 'att' after 'kommer'.",
+      "For near-future plans with a clear time marker (i morgon, nästa vecka, kl. 18), native speakers very frequently just use the present tense: 'Vi åker till Göteborg i morgon.' Finally, 'tänker + infinitive' means 'intend to / am thinking of'."
+    ],
+    "rules": [
+      {
+        "heading": "Four ways to express the future",
+        "table": {
+          "headers": ["Construction", "Nuance", "Example", "English"],
+          "rows": [
+            ["Present + time word", "Scheduled / near future", "Vi flyger i morgon.", "We are flying tomorrow."],
+            ["ska + infinitive", "Plan, decision, promise", "Jag ska plugga i kväll.", "I'm going to study tonight."],
+            ["kommer att + infinitive", "Prediction / outside control", "Det kommer att bli kallt.", "It will get cold."],
+            ["tänker + infinitive", "Intention / considering", "Hon tänker byta jobb.", "She intends to change jobs."]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Jag åker till Stockholm på fredag.", "en": "I'm going to Stockholm on Friday.", "highlight": "åker", "note": "Present tense + time word." },
+      { "sv": "Vi ska laga tacos i kväll.", "en": "We're going to make tacos tonight.", "highlight": "ska laga", "note": "Planned decision." },
+      { "sv": "Du kommer att gilla den här boken!", "en": "You are going to like this book!", "highlight": "kommer att gilla", "note": "Prediction (you can't force liking it)." },
+      { "sv": "Det kommer att snöa hela helgen.", "en": "It will snow all weekend.", "highlight": "kommer att snöa", "note": "Weather is outside anyone's control." },
+      { "sv": "Jag lovar att jag ska ringa dig.", "en": "I promise that I will call you.", "highlight": "ska ringa", "note": "Promise." },
+      { "sv": "Vad tänker du göra efter skolan?", "en": "What do you plan to do after school?", "highlight": "tänker ... göra", "note": "Intention." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Using 'ska' for weather or predictions",
+        "wrong": "Det ska regna i morgon (sounds unnatural as a forecast).",
+        "right": "Det kommer att regna i morgon. (or: Det regnar i morgon.)",
+        "explanation": "Use 'kommer att' for events nobody decides or controls."
+      },
+      {
+        "title": "Putting 'att' after 'ska' or 'tänker'",
+        "wrong": "Jag ska att köpa mjölk.",
+        "right": "Jag ska köpa mjölk.",
+        "explanation": "Modal verbs like 'ska' and 'tänker' take a bare infinitive with NO 'att'. Only 'kommer att' keeps 'att'."
+      }
+    ],
+    "connections": [
+      { "targetId": "verb-modals", "type": "related", "reason": "'ska' and 'tänker' behave as modal/auxiliary verbs without 'att'." },
+      { "targetId": "verb-present", "type": "builds_on", "reason": "Present tense + time adverbial is the most frequent future option." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Which sentence best expresses a weather prediction?",
+        "options": ["Det ska blåsa i natt.", "Det kommer att blåsa i natt.", "Det tänker blåsa i natt.", "Det ska att blåsa i natt."],
+        "answerIndex": 1,
+        "explanation": "Predictions outside human control use 'kommer att + infinitive'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete the promise: 'Jag ___ hjälpa dig i morgon.'",
+        "acceptedAnswers": ["ska"],
+        "hint": "Plan or promise.",
+        "explanation": "Use 'ska' for promises, plans, and personal decisions."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sentence is grammatically correct?",
+        "options": ["Jag ska att resa.", "Jag tänker att stanna.", "Jag kommer att vinna.", "Vi ska att ses."],
+        "answerIndex": 2,
+        "explanation": "'kommer att' uses 'att'; 'ska' and 'tänker' do not."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Is 'Tåget går om fem minuter' a valid future sentence?",
+        "options": ["Yes, present tense works for scheduled near future.", "No, it must use 'ska'.", "No, it must use 'kommer att'.", "Only in questions."],
+        "answerIndex": 0,
+        "explanation": "Present tense + future time expression is completely natural in Swedish."
+      }
+    ],
+    "masteryCriteria": [
+      "I distinguish 'ska' (plan/promise) from 'kommer att' (prediction).",
+      "I never insert 'att' after 'ska' or 'tänker'.",
+      "I use present tense comfortably with future time expressions."
+    ]
+  },
+  {
+    "id": "verb-infinitive-supine",
+    "categoryId": "cat-verbs",
+    "order": 5,
+    "title": "Infinitive & supine",
+    "tagline": "Dictionary form vs har/hade form",
+    "shortSummary": "The infinitive (att tala, att bo) is the dictionary form used after 'att' and modal verbs. The supine (talat, bott, skrivit) is a special invariable form used exclusively after 'har' and 'hade'.",
+    "fullExplanation": [
+      "Most Swedish infinitives end in '-a' (tala, köpa, skriva), while Group 3 verbs end in another vowel (bo, sy, tro, gå, stå). You drop the infinitive marker 'att' after modal verbs (kan, vill, ska, måste, får, bör) and a few helpers like 'brukar' (usually) and 'försöker' (optional). Keep 'att' after most other verbs and adjectives: 'Jag gillar att läsa', 'Det är viktigt att sova.'",
+      "The supine (supinum) is one of Swedish's neatest inventions: it looks similar to a neuter past participle, ends in -at/-t/-tt/-it, and NEVER changes for gender or number—only ever following 'har' or 'hade'."
+    ],
+    "rules": [
+      {
+        "heading": "Infinitive vs Supine at a glance",
+        "table": {
+          "headers": ["Form", "Typical ending", "Appears after", "Example"],
+          "rows": [
+            ["Infinitive (with att)", "-a (or vowel)", "gillar, älskar, försöker, det är kul", "Jag gillar att simma."],
+            ["Bare infinitive (no att)", "-a (or vowel)", "kan, vill, ska, måste, får, bör, brukar", "Jag kan simma."],
+            ["Supine", "-at / -t / -tt / -it", "har, hade (exclusively)", "Jag har simmat."]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Jag tycker om att laga mat.", "en": "I like to cook.", "highlight": "att laga", "note": "Keep 'att' after 'tycker om'." },
+      { "sv": "Hon kan laga jättegod mat.", "en": "She can cook really good food.", "highlight": "kan laga", "note": "No 'att' after modal 'kan'." },
+      { "sv": "Vi brukar dricka te på kvällen.", "en": "We usually drink tea in the evening.", "highlight": "brukar dricka", "note": "No 'att' after 'brukar'." },
+      { "sv": "Det är roligt att lära sig svenska.", "en": "It is fun to learn Swedish.", "highlight": "att lära", "note": "Keep 'att' after adjective phrase." },
+      { "sv": "De har redan köpt biljetter.", "en": "They have already bought tickets.", "highlight": "har ... köpt", "note": "Supine form after 'har'." },
+      { "sv": "Han hade glömt sin nyckel.", "en": "He had forgotten his key.", "highlight": "hade glömt", "note": "Supine form after 'hade'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Adding 'att' after modal verbs",
+        "wrong": "Jag vill att gå hem. / Du måste att äta.",
+        "right": "Jag vill gå hem. / Du måste äta.",
+        "explanation": "Modal verbs connect directly to the bare infinitive."
+      },
+      {
+        "title": "Using supine as an adjective",
+        "wrong": "ett skrivit brev",
+        "right": "ett skrivet brev (past participle)",
+        "explanation": "The supine ('skrivit') only goes with 'har/hade'. As an adjective, use the past participle ('skriven/skrivet/skrivna')."
+      }
+    ],
+    "connections": [
+      { "targetId": "verb-modals", "type": "related", "reason": "Modal verbs always govern bare infinitives." },
+      { "targetId": "verb-perfect", "type": "related", "reason": "Supine is the core building block of perfect and pluperfect." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct sentence:",
+        "options": ["Hon vill att sova.", "Hon gillar sova.", "Hon gillar att sova.", "Hon måste att sova."],
+        "answerIndex": 2,
+        "explanation": "'Gillar' takes 'att + infinitive'; modals 'vill/måste' omit 'att'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Write the supine of 'att äta': 'Har du ___ lunch?'",
+        "acceptedAnswers": ["ätit"],
+        "hint": "Group 4 ends in -it.",
+        "explanation": "äta → åt → har ätit."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which verb is followed by a bare infinitive (NO 'att')?",
+        "options": ["älskar", "brukar", "glömmer", "tycker om"],
+        "answerIndex": 1,
+        "explanation": "'Brukar' (usually) takes a bare infinitive: brukar dricka."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in 'att' or leave blank (write 'none'): 'Jag måste ___ gå nu.'",
+        "acceptedAnswers": ["none", "-"],
+        "hint": "'måste' is a modal verb.",
+        "explanation": "Never put 'att' after 'måste': Jag måste gå nu."
+      }
+    ],
+    "masteryCriteria": [
+      "I know when to keep 'att' and when to drop it before an infinitive.",
+      "I use the supine exclusively after 'har' and 'hade'.",
+      "I can explain the difference between supine (skrivit) and participle (skrivet)."
+    ]
+  },
+  {
+    "id": "verb-imperative",
+    "categoryId": "cat-verbs",
+    "order": 6,
+    "title": "Imperative",
+    "tagline": "Giving commands and instructions",
+    "shortSummary": "The imperative (command form) is the core stem of every Swedish verb. For Group 1, it is identical to the infinitive (Tala!); for Groups 2 and 4, you simply drop the final -a from the infinitive (Köp! Skriv!).",
+    "fullExplanation": [
+      "Learning the imperative is doubly useful: it lets you give commands, advice, and instructions (Kom in! Sitt ner! Lyssna!), AND it reveals the exact stem you need to build the present, past, and supine forms.",
+      "To soften a command in Swedish so it sounds warm and polite, add 'gärna', 'snälla', or turn it into a question with 'kan du / skulle du kunna'. Negative commands simply put 'inte' right after the imperative: 'Glöm inte!' (Don't forget!)."
+    ],
+    "rules": [
+      {
+        "heading": "Imperative by verb group",
+        "table": {
+          "headers": ["Group", "Infinitive", "Imperative", "How to form"],
+          "rows": [
+            ["Group 1", "att tala", "Tala!", "Keep the -a (same as infinitive)"],
+            ["Group 2a", "att stänga", "Stäng!", "Drop the -a"],
+            ["Group 2b", "att köpa", "Köp!", "Drop the -a"],
+            ["Group 3", "att bo / att gå", "Bo! / Gå!", "Same as infinitive"],
+            ["Group 4", "att skriva / att komma", "Skriv! / Kom!", "Drop the -a (simplify -mm to -m)"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Lyssna noga!", "en": "Listen carefully!", "highlight": "Lyssna", "note": "Group 1 keeps -a." },
+      { "sv": "Stäng dörren, tack!", "en": "Close the door, please!", "highlight": "Stäng", "note": "Group 2 drops -a." },
+      { "sv": "Skriv ditt namn här.", "en": "Write your name here.", "highlight": "Skriv", "note": "Group 4 drops -a." },
+      { "sv": "Kom in och sätt dig!", "en": "Come in and sit down!", "highlight": "Kom ... sätt dig", "note": "Double -mm simplifies to single -m." },
+      { "sv": "Glöm inte nyckeln!", "en": "Don't forget the key!", "highlight": "Glöm inte", "note": "Negation comes right after the imperative." },
+      { "sv": "Ta gärna en kaka till.", "en": "Feel free to take another cookie.", "highlight": "Ta gärna", "note": "'gärna' softens the command." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Dropping -a on Group 1 verbs",
+        "wrong": "Tal! / Lyssn! / Öppn!",
+        "right": "Tala! / Lyssna! / Öppna!",
+        "explanation": "Group 1 verbs keep their -a in the imperative."
+      },
+      {
+        "title": "Keeping double -mm in 'kom'",
+        "wrong": "Komm in!",
+        "right": "Kom in!",
+        "explanation": "Swedish never writes double 'm' at the end of a word (kom, rum, hem)."
+      }
+    ],
+    "connections": [
+      { "targetId": "verb-present", "type": "related", "reason": "The imperative stem tells you which verb group a verb belongs to." },
+      { "targetId": "wo-inte", "type": "related", "reason": "In negative commands, 'inte' follows the imperative immediately." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Write the imperative of 'att lyssna' (Group 1):",
+        "acceptedAnswers": ["lyssna"],
+        "hint": "Group 1 keeps -a.",
+        "explanation": "lyssna → Lyssna!"
+      },
+      {
+        "type": "fill",
+        "prompt": "Write the imperative of 'att läsa' (Group 2b):",
+        "acceptedAnswers": ["läs"],
+        "hint": "Drop the -a.",
+        "explanation": "läsa → Läs!"
+      },
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'Don't sit there!'?",
+        "options": ["Inte sitt där!", "Sitt inte där!", "Sitta inte där!", "Inte sitta där!"],
+        "answerIndex": 1,
+        "explanation": "Imperative comes first, followed by 'inte'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the imperative of 'att komma'?",
+        "options": ["Komma!", "Komm!", "Kom!", "Kommer!"],
+        "answerIndex": 2,
+        "explanation": "Drop -a and simplify -mm → -m: Kom!"
+      }
+    ],
+    "masteryCriteria": [
+      "I keep -a for Group 1 imperatives and drop -a for Groups 2 and 4.",
+      "I place 'inte' directly after the verb in negative commands.",
+      "I use 'gärna' or 'snälla' to soften instructions politely."
+    ]
+  },
+  {
+    "id": "verb-modals",
+    "categoryId": "cat-verbs",
+    "order": 7,
+    "title": "Modal verbs",
+    "tagline": "kan, vill, ska, måste, bör, får",
+    "shortSummary": "Modal verbs express ability, desire, necessity, permission, and advice. They have short irregular present forms (no -r ending) and connect directly to the bare infinitive with NO 'att'.",
+    "fullExplanation": [
+      "The core Swedish modals are kan (can/able to), vill (want to), ska (will/shall/supposed to), måste (must/have to), får (may/allowed to), bör (should/ought to), and orkar (have the energy to). Watch out for 'få' vs 'måste' in negation: 'du får inte' means 'you must not / are not allowed to', while 'du behöver inte' means 'you don't have to'!",
+      "Many modals have slightly unusual past forms: kan → kunde, vill → ville, ska → skulle, får → fick, bör → borde. 'Måste' looks the same in present and past (jag måste gå i går)."
+    ],
+    "rules": [
+      {
+        "heading": "Core modal verbs table",
+        "table": {
+          "headers": ["Present", "Past", "Supine", "Meaning"],
+          "rows": [
+            ["kan", "kunde", "kunnat", "can, be able to"],
+            ["vill", "ville", "velat", "want to"],
+            ["ska", "skulle", "skolat (rare)", "will, shall, supposed to"],
+            ["måste", "måste", "måst", "must, have to"],
+            ["får", "fick", "fått", "may, be allowed to, get"],
+            ["bör", "borde", "bort", "should, ought to"],
+            ["behöver inte", "behövde inte", "behövt", "don't have to"]
+          ]
+        }
+      },
+      {
+        "heading": "Critical negation contrast",
+        "bullets": [
+          "Du får inte parkera här. = You may NOT park here (forbidden).",
+          "Du behöver inte komma. = You don't have to come (not necessary).",
+          "Avoid 'du måste inte' when you mean 'don't have to'—use 'behöver inte'."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Jag kan simma men jag orkar inte i dag.", "en": "I can swim, but I don't have the energy today.", "highlight": "kan simma ... orkar inte", "note": "No 'att' after modal verbs." },
+      { "sv": "Vill du ta en fika med mig?", "en": "Do you want to grab a fika with me?", "highlight": "Vill du ta", "note": "'Vill' means want, NOT 'will'." },
+      { "sv": "Får jag sitta här?", "en": "May I sit here?", "highlight": "Får jag sitta", "note": "Polite permission." },
+      { "sv": "Man får inte röka inomhus.", "en": "You must not smoke indoors.", "highlight": "får inte", "note": "Prohibition." },
+      { "sv": "Du behöver inte ta med något.", "en": "You don't need to bring anything.", "highlight": "behöver inte", "note": "Lack of necessity." },
+      { "sv": "Vi borde åka nu.", "en": "We should / ought to leave now.", "highlight": "borde åka", "note": "Gentle advice uses past-looking 'borde'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "False friend: 'vill' ≠ English 'will'",
+        "wrong": "Jag vill komma i morgon (meaning: I'll come tomorrow).",
+        "right": "Jag ska / kommer att komma i morgon.",
+        "explanation": "'Vill' strictly means 'want to'. Never use it as a neutral future tense."
+      },
+      {
+        "title": "'får inte' vs 'behöver inte'",
+        "explanation": "'Får inte' = forbidden. 'Behöver inte' = optional / not required."
+      }
+    ],
+    "connections": [
+      { "targetId": "verb-infinitive-supine", "type": "builds_on", "reason": "Modals always take a bare infinitive (no 'att')." },
+      { "targetId": "verb-future", "type": "related", "reason": "'ska' doubles as planned future." },
+      { "targetId": "wo-inte", "type": "related", "reason": "'inte' sits right after the modal verb in main clauses." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'You don't have to pay'?",
+        "options": ["Du får inte betala.", "Du behöver inte betala.", "Du vill inte betala.", "Du kan inte betala."],
+        "answerIndex": 1,
+        "explanation": "'Behöver inte' means 'don't have to'. 'Får inte' means 'must not'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in the past tense of 'vill': 'Han ___ inte gå ut i går.'",
+        "acceptedAnswers": ["ville"],
+        "hint": "Regular-looking modal past.",
+        "explanation": "vill → ville."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does 'Jag vill ha kaffe' mean?",
+        "options": ["I will have coffee (future).", "I want coffee.", "I have to have coffee.", "I can have coffee."],
+        "answerIndex": 1,
+        "explanation": "'Vill' always expresses desire ('want')."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in the modal for 'forbidden': 'Man ___ inte ta foto här.'",
+        "acceptedAnswers": ["får"],
+        "hint": "Present of 'få'.",
+        "explanation": "'Får inte' means 'must not / is not allowed to'."
+      }
+    ],
+    "masteryCriteria": [
+      "I know the present and past forms of kan, vill, ska, måste, får, and bör.",
+      "I never confuse 'vill' (want) with English 'will' (future).",
+      "I distinguish 'får inte' (forbidden) from 'behöver inte' (unnecessary)."
+    ]
+  },
+  {
+    "id": "verb-irregular",
+    "categoryId": "cat-verbs",
+    "order": 8,
+    "title": "Irregular & strong verbs",
+    "tagline": "Vowel-change families (tema)",
+    "shortSummary": "Swedish strong verbs (Group 4) change their stem vowel across past and supine—just like English sing/sang/sung and write/wrote/written. Grouping them into vowel families makes them much faster to remember.",
+    "fullExplanation": [
+      "Every Swedish learner hears the word 'tema' (verb theme): infinitive – present – preteritum – supine (e.g., skriva – skriver – skrev – skrivit). Most strong verbs follow one of four recognizable vowel melodies, so once you hear the rhythm, new verbs click into place.",
+      "Alongside those vowel families, a tiny VIP list of ultra-common irregular verbs (vara, ha, göra, gå, stå, få, se, ge, ta, komma, säga) makes up a huge share of daily Swedish speech."
+    ],
+    "rules": [
+      {
+        "heading": "Essential strong & irregular verbs",
+        "table": {
+          "headers": ["Infinitive", "Present", "Past (preteritum)", "Supine", "English"],
+          "rows": [
+            ["vara", "är", "var", "varit", "be"],
+            ["ha", "har", "hade", "haft", "have"],
+            ["göra", "gör", "gjorde", "gjort", "do / make"],
+            ["gå", "går", "gick", "gått", "go / walk"],
+            ["komma", "kommer", "kom", "kommit", "come"],
+            ["se", "ser", "såg", "sett", "see"],
+            ["säga", "säger", "sa (sade)", "sagt", "say"],
+            ["ta", "tar", "tog", "tagit", "take"],
+            ["ge", "ger", "gav", "gett", "give"],
+            ["skriva", "skriver", "skrev", "skrivit", "write"],
+            ["dricka", "dricker", "drack", "druckit", "drink"],
+            ["sjunga", "sjunger", "sjöng", "sjungit", "sing"]
+          ]
+        }
+      },
+      {
+        "heading": "Helpful vowel melodies",
+        "bullets": [
+          "i – e – i: skriva / skrev / skrivit, bli / blev / blivit, stiga / steg / stigit.",
+          "i – a – u: dricka / drack / druckit, springa / sprang / sprungit, sitta / satt / suttit.",
+          "u/y – ö – u: flyga / flög / flugit, bjuda / bjöd / bjudit, ljuga / ljög / ljugit."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Vi gick till stranden och såg solnedgången.", "en": "We walked to the beach and saw the sunset.", "highlight": "gick ... såg", "note": "gå → gick; se → såg." },
+      { "sv": "Han har aldrig gjort det förut.", "en": "He has never done that before.", "highlight": "har ... gjort", "note": "göra → gjorde → gjort." },
+      { "sv": "Jag tog bussen eftersom det regnade.", "en": "I took the bus because it was raining.", "highlight": "tog", "note": "ta → tog → tagit." },
+      { "sv": "Hon gav mig en fin present.", "en": "She gave me a nice gift.", "highlight": "gav", "note": "ge → gav → gett." },
+      { "sv": "Har ni druckit kaffe än?", "en": "Have you drunk coffee yet?", "highlight": "druckit", "note": "i – a – u pattern." },
+      { "sv": "Vi flög till Island i somras.", "en": "We flew to Iceland last summer.", "highlight": "flög", "note": "y – ö – u pattern." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Forgetting 'gick' and 'varit'",
+        "wrong": "Jag gådde hem. / Jag har var där.",
+        "right": "Jag gick hem. / Jag har varit där.",
+        "explanation": "'Gå' and 'vara' are among the most common verbs in Swedish—learn their full themes early."
+      },
+      {
+        "title": "Silent 'd' and 'g' in gjorde/sagt",
+        "explanation": "In 'gjorde' and 'gjort', the initial 'g' is silent (pronounced 'jorde/jort'). In 'säger', the 'g' is pronounced like 'j'."
+      },
+      {
+        "title": "Forgetting the full verb tema for 'vara' and 'ha'",
+        "explanation": "Learn 'vara – är – var – varit' and 'ha – har – hade – haft' as automatic reflexes, since they power almost every compound tense."
+      }
+    ],
+    "connections": [
+      { "targetId": "verb-past", "type": "builds_on", "reason": "Strong verbs replace -ade/-de/-te with a vowel change." },
+      { "targetId": "verb-perfect", "type": "builds_on", "reason": "Strong supines end in -it (skrivit, druckit, tagit)." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Write the past tense (preteritum) of 'att gå': 'Vi ___ hem.'",
+        "acceptedAnswers": ["gick"],
+        "hint": "Completely irregular.",
+        "explanation": "gå → gick → gått."
+      },
+      {
+        "type": "fill",
+        "prompt": "Write the supine of 'att dricka': 'Hon har ___ allt vatten.'",
+        "acceptedAnswers": ["druckit"],
+        "hint": "i – a – u pattern.",
+        "explanation": "dricka → drack → druckit."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which verb theme is correct for 'att ta'?",
+        "options": ["ta – tar – tade – tat", "ta – tar – tog – tagit", "ta – tar – tog – togit", "ta – ter – tag – tagit"],
+        "answerIndex": 1,
+        "explanation": "ta – tar – tog – tagit."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the past tense of 'att se'?",
+        "options": ["sede", "sedde", "såg", "sett"],
+        "answerIndex": 2,
+        "explanation": "se – ser – såg – sett."
+      }
+    ],
+    "masteryCriteria": [
+      "I know the full tema for vara, ha, göra, gå, komma, se, säga, ta, and ge.",
+      "I recognize the i–e–i, i–a–u, and y/u–ö–u vowel families.",
+      "I use the right supine ending (-it or -tt) after 'har' and 'hade'."
+    ]
+  },
+  {
+    "id": "verb-particles",
+    "categoryId": "cat-verbs",
+    "order": 9,
+    "title": "Particle verbs (overview)",
+    "tagline": "Verb + stressed particle = new meaning",
+    "shortSummary": "A Swedish particle verb combines a simple verb with a stressed adverb or preposition (like upp, ut, ner, på, av, om) to create a brand-new meaning—just like English 'look up', 'turn off', or 'give up'.",
+    "fullExplanation": [
+      "Pronunciation is the key clue: in a particle verb, the STRESS falls on the particle, NOT on the verb ('stänga AV' = turn off, 'hälsa PÅ' = visit, 'tycka OM' = like). By contrast, when the word is just a normal preposition, the verb carries the stress ('hälsa på någon' vs 'titta på en film').",
+      "Unlike German or Dutch, Swedish keeps the verb and particle together in active sentences—even with 'inte' and adverbs! Only pronouns or nouns? Wait: NO! Unlike English ('turn it off'), Swedish puts the object AFTER the particle: 'Stäng av den!' (NOT 'Stäng den av!'). For a full deep dive into word order and particle families, see the dedicated Particles & Separable Verbs section."
+    ],
+    "rules": [
+      {
+        "heading": "Everyday particle verbs",
+        "table": {
+          "headers": ["Particle verb", "Literal parts", "Actual meaning"],
+          "rows": [
+            ["tycka om", "think + about", "to like"],
+            ["hälsa på", "greet + on", "to visit (a person)"],
+            ["stänga av", "close + off", "to turn off"],
+            ["sätta på", "set + on", "to turn on"],
+            ["ta av (sig)", "take + off", "to take off (clothes)"],
+            ["hålla med", "hold + with", "to agree"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Jag tycker OM den här låten.", "en": "I like this song.", "highlight": "tycker OM", "note": "Stress on 'om'." },
+      { "sv": "Kan du stänga AV teven?", "en": "Can you turn off the TV?", "highlight": "stänga AV", "note": "Object stays AFTER the particle." },
+      { "sv": "Vi ska hälsa PÅ mormor i helgen.", "en": "We're going to visit grandma this weekend.", "highlight": "hälsa PÅ", "note": "Stress on 'på'." },
+      { "sv": "Jag håller MED dig.", "en": "I agree with you.", "highlight": "håller MED", "note": "Particle before pronoun object." },
+      { "sv": "Ta AV dig skorna i hallen.", "en": "Take off your shoes in the hallway.", "highlight": "Ta AV dig", "note": "Reflexive 'dig' goes after 'av'." },
+      { "sv": "Hon slog UPP ordet i ordboken.", "en": "She looked up the word in the dictionary.", "highlight": "slog UPP", "note": "Literally 'hit up'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Splitting verb and particle around a pronoun",
+        "wrong": "Stäng den av! / Jag håller dig med.",
+        "right": "Stäng av den! / Jag håller med dig.",
+        "explanation": "Swedish keeps the particle directly after the verb; the object always follows the particle."
+      },
+      {
+        "title": "Stressing the verb instead of the particle",
+        "explanation": "Putting stress on the verb turns a particle verb into a literal verb + preposition. Compare 'HÄLSA på' (greet someone) vs 'hälsa PÅ' (visit someone)."
+      }
+    ],
+    "connections": [
+      { "targetId": "part-common", "type": "related", "reason": "Full catalog of high-frequency particle verbs." },
+      { "targetId": "part-word-order", "type": "related", "reason": "Covers word order with 'inte', adverbs, and prefixed participles." },
+      { "targetId": "prep-fixed", "type": "related", "reason": "Explains stress differences between prepositions and particles." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'Turn it off!' in Swedish?",
+        "options": ["Stäng den av!", "Stäng av den!", "Av stäng den!", "Stäng den!"],
+        "answerIndex": 1,
+        "explanation": "The object pronoun ALWAYS comes after the particle in Swedish."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does 'hälsa PÅ' mean when 'på' is stressed?",
+        "options": ["to wave to", "to visit", "to say hello", "to thank"],
+        "answerIndex": 1,
+        "explanation": "Stressed 'hälsa PÅ' means 'to visit someone'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Jag ___ med dig.' (I agree with you)",
+        "acceptedAnswers": ["håller"],
+        "hint": "hålla med = agree.",
+        "explanation": "Jag håller med dig."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which word carries the stress in a Swedish particle verb?",
+        "options": ["The verb", "The particle", "The subject", "Neither"],
+        "answerIndex": 1,
+        "explanation": "Stressing the particle signals the idiomatic particle-verb meaning."
+      }
+    ],
+    "masteryCriteria": [
+      "I place stress on the particle in particle verbs.",
+      "I keep objects (including pronouns) AFTER the particle.",
+      "I know common pairs like tycka om, hälsa på, stänga av, and hålla med."
+    ]
+  },
+  {
+    "id": "verb-passive",
+    "categoryId": "cat-verbs",
+    "order": 10,
+    "title": "Passive voice",
+    "tagline": "s-passive and bli-passive",
+    "shortSummary": "Swedish uses passive voice to focus on the action or result rather than who did it. The most common form simply attaches -s to the verb (s-passive), while 'bli + past participle' highlights a specific change or event.",
+    "fullExplanation": [
+      "The s-passive is wonderfully compact—no auxiliary verb needed! Add '-s' to the infinitive, past, or supine (dörren öppnas, huset byggdes, brevet har skickats). In the present tense, Group 1 drops '-r' (öppnar → öppnas) and Group 2 drops '-er' (stänger → stängs, köper → köps). Use 'av' to mention the agent ('Boken skrevs av Astrid Lindgren').",
+      "The bli-passive uses 'bli + past participle' (which agrees like an adjective: en/ett/plural): 'Huset blev sålt', 'Bilarna blev tvättade'. It is especially common in spoken Swedish for single, noticeable events. A tiny bonus: a few verbs end in -s even though they are active in meaning—called deponent verbs (hoppas, minnas, trivs, finns, lyckas)."
+    ],
+    "rules": [
+      {
+        "heading": "s-passive vs bli-passive",
+        "table": {
+          "headers": ["Tense", "s-passive (Group 1: öppna)", "s-passive (Group 2: stänga)", "bli-passive"],
+          "rows": [
+            ["Infinitive", "öppnas", "stängas", "bli stängd/stängt/stängda"],
+            ["Present", "öppnas", "stängs", "blir stängd/stängt/stängda"],
+            ["Past", "öppnades", "stängdes", "blev stängd/stängt/stängda"],
+            ["Supine", "har öppnats", "har stängts", "har blivit stängd/stängt/stängda"]
+          ]
+        }
+      },
+      {
+        "heading": "Common deponent verbs (look passive, act active)",
+        "bullets": [
+          "hoppas (hope), minnas (remember), trivas (enjoy living/being somewhere), finnas (exist / there is), lyckas (succeed), låtsas (pretend)."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Butiken öppnas klockan nio.", "en": "The shop opens / is opened at nine.", "highlight": "öppnas", "note": "Compact s-passive." },
+      { "sv": "Middagen serveras nu.", "en": "Dinner is served now.", "highlight": "serveras", "note": "General announcement." },
+      { "sv": "Huset byggdes 1924.", "en": "The house was built in 1924.", "highlight": "byggdes", "note": "Past s-passive." },
+      { "sv": "Min cykel blev stulen i går.", "en": "My bike was stolen yesterday.", "highlight": "blev stulen", "note": "Bli-passive for a specific event." },
+      { "sv": "Paketet har skickats.", "en": "The parcel has been sent.", "highlight": "har skickats", "note": "Supine s-passive." },
+      { "sv": "Jag hoppas att vi ses snart.", "en": "I hope that we see each other soon.", "highlight": "hoppas ... ses", "note": "Deponent 'hoppas' + reciprocal 'ses' (see each other)." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Forgetting adjective agreement in bli-passive",
+        "wrong": "Bilarna blev tvättad.",
+        "right": "Bilarna blev tvättade.",
+        "explanation": "With 'bli-passive', the past participle must agree with the subject (en/ett/plural)."
+      },
+      {
+        "title": "Keeping '-er' in Group 2 present s-passive",
+        "wrong": "Dörren stängers.",
+        "right": "Dörren stängs.",
+        "explanation": "Remove the '-er' before adding '-s' in Group 2 present tense."
+      }
+    ],
+    "connections": [
+      { "targetId": "verb-present", "type": "builds_on", "reason": "s-passive trims -r/-er from present forms." },
+      { "targetId": "adj-agreement", "type": "related", "reason": "bli-passive participles inflect like adjectives." },
+      { "targetId": "adv-style", "type": "related", "reason": "s-passive is very frequent in formal/written Swedish." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Write the present s-passive of 'att stänga' (Group 2): 'Biblioteket ___ kl. 20.'",
+        "acceptedAnswers": ["stängs"],
+        "hint": "Drop -er before adding -s.",
+        "explanation": "stänger → stängs."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sentence uses the bli-passive correctly?",
+        "options": ["Huset blev byggd.", "Huset blev byggt.", "Huset blev byggda.", "Huset blev bygger."],
+        "answerIndex": 1,
+        "explanation": "'Huset' is an ett-word, so the participle takes neuter '-t': byggt."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which verb is a deponent verb (ends in -s, active meaning)?",
+        "options": ["öppnas", "byggdes", "hoppas", "serveras"],
+        "answerIndex": 2,
+        "explanation": "'Hoppas' means 'to hope'—it has no non-s form."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in the agent preposition: 'Boken skrevs ___ Selma Lagerlöf.'",
+        "acceptedAnswers": ["av"],
+        "hint": "English 'by'.",
+        "explanation": "Swedish passive sentences mark the agent with 'av'."
+      }
+    ],
+    "masteryCriteria": [
+      "I can form present, past, and supine s-passives.",
+      "I make bli-passive participles agree with the subject.",
+      "I recognize common deponent verbs like hoppas, minnas, trivs, and finns."
+    ]
+  },
+  {
+    "id": "verb-subjunctive",
+    "categoryId": "cat-verbs",
+    "order": 11,
+    "title": "Subjunctive (konjunktiv)",
+    "tagline": "Rare wishes and 'om jag vore'",
+    "shortSummary": "Swedish no longer has a full productive subjunctive mood, but one classic form survives in everyday use—'vore' (were)—along with a few fossilized wish expressions like 'Leve kungen!' and 'Tack vare'.",
+    "fullExplanation": [
+      "For hypothetical wishes and unreal conditions, modern Swedish normally just uses the past tense (preteritum): 'Om jag hade mer tid, skulle jag resa mer' (If I had more time, I would travel more). The lone active survivor of the old subjunctive is 'vore' (from 'vara'), used in phrases like 'Om jag vore du' (If I were you) and 'Det vore snällt' (That would be kind).",
+      "In formal, ceremonial, or literary Swedish you will also spot the '-e' wish subjunctive: 'Leve brudparet!' (Long live the bride and groom!), 'Gud välsigne dig!' (God bless you!), and 'Vare sig ... eller' (Whether ... or)."
+    ],
+    "rules": [
+      {
+        "heading": "Subjunctive survivors worth recognizing",
+        "table": {
+          "headers": ["Swedish form", "Base verb", "Meaning / Use", "Example"],
+          "rows": [
+            ["vore", "vara", "were / would be (unreal condition)", "Om jag vore du, skulle jag vänta."],
+            ["leve", "leva", "long live! (toast/wish)", "Leve friheten!"],
+            ["vare sig ... eller", "vara", "whether ... or", "Vare sig du vill eller inte."],
+            ["skulle + inf.", "(modern replacement)", "would do", "Det skulle vara kul."]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Om jag vore du skulle jag vila.", "en": "If I were you, I would rest.", "highlight": "vore", "note": "The most common subjunctive form today." },
+      { "sv": "Det vore jättesnällt av dig.", "en": "That would be really kind of you.", "highlight": "vore", "note": "Polite synonym for 'skulle vara'." },
+      { "sv": "Om vi hade mer pengar skulle vi köpa huset.", "en": "If we had more money, we would buy the house.", "highlight": "hade ... skulle vi köpa", "note": "Modern Swedish uses regular preteritum 'hade'." },
+      { "sv": "Leve brudparet!", "en": "Long live the bride and groom!", "highlight": "Leve", "note": "Fixed ceremonial wish." },
+      { "sv": "Vare sig det regnar eller skiner sol går vi ut.", "en": "Whether it rains or shines, we're going out.", "highlight": "Vare sig", "note": "Fixed idiomatic expression." },
+      { "sv": "Det vore kul om du kom!", "en": "It would be fun if you came!", "highlight": "vore ... kom", "note": "Pairs 'vore' with preteritum 'kom'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Overusing 'vore' where 'skulle vara' is simpler",
+        "explanation": "'Vore' sounds slightly polished and is always great in 'Det vore kul/snällt', though 'Det skulle vara kul' is equally natural in everyday speech."
+      },
+      {
+        "title": "Saying 'Om jag skulle vara' instead of 'Om jag vore / var'",
+        "wrong": "Om jag skulle ha tid...",
+        "right": "Om jag hade tid...",
+        "explanation": "In the 'om'-clause itself, Swedish prefers preteritum ('hade', 'var', or 'vore'), saving 'skulle' for the main result clause."
+      }
+    ],
+    "connections": [
+      { "targetId": "verb-past", "type": "builds_on", "reason": "Modern Swedish uses preteritum to express hypothetical 'if' clauses." },
+      { "targetId": "adv-fixed-expressions", "type": "related", "reason": "Most old subjunctive forms now live on only as fixed expressions." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "What does 'Det vore bra' mean?",
+        "options": ["That was good.", "That is good.", "That would be good.", "That has been good."],
+        "answerIndex": 2,
+        "explanation": "'Vore' is the surviving subjunctive of 'vara' meaning 'would be / were'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete the classic phrase: 'Om jag ___ du skulle jag tacka ja.'",
+        "acceptedAnswers": ["vore", "var"],
+        "hint": "Subjunctive of 'vara'.",
+        "explanation": "Both 'vore' (subjunctive) and 'var' (spoken) are natural here."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sentence sounds most natural in Swedish?",
+        "options": ["Om jag skulle ha tid, reser jag.", "Om jag hade tid, skulle jag resa.", "Om jag har tid, skulle jag rest.", "Om jag hade tid, reser jag."],
+        "answerIndex": 1,
+        "explanation": "Use preteritum ('hade') in the om-clause and 'skulle + inf.' in the main clause."
+      }
+    ],
+    "masteryCriteria": [
+      "I recognize and can use 'vore' naturally in polite wishes and 'om jag vore du'.",
+      "I recognize fossilized subjunctive phrases like 'Leve' and 'Vare sig'.",
+      "I form unreal 'if' sentences with preteritum + 'skulle + infinitive'."
+    ]
+  }
+]

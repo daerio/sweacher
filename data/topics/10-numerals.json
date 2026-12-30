@@ -1,0 +1,186 @@
+[
+  {
+    "id": "num-cardinal-ordinal",
+    "categoryId": "cat-numerals",
+    "order": 1,
+    "title": "Cardinal & ordinal numbers",
+    "tagline": "Counting (en/ett, tjugo) & ranking (första)",
+    "shortSummary": "Cardinal numbers count quantities (en/ett, två, tre…) and only number 1 changes for gender. Ordinal numbers rank order (första, andra, tredje…) and stay invariable, usually with a definite noun.",
+    "fullExplanation": [
+      "Good news: Swedish numbers are very logical. Only '1' agrees with the noun's gender—'en bil' (one car) vs 'ett hus' (one house), and 'ett' is used when simply counting (ett, två, tre…). From 20 onward, tens and ones combine straight across with no 'and': tjugoen (21), trettiofyra (34), femtiosex (56).",
+      "Ordinal numbers (first, second, third…) are formed by adding '-de', '-te', or '-nde' for 7–20+. In writing, ordinals can be abbreviated with a colon plus final letter: 1:a (första), 2:a (andra), 3:e (tredje), 15:e (femtonde). Swedish uses a SPACE (not a comma) as the thousands separator: 10 000."
+    ],
+    "rules": [
+      {
+        "heading": "Key cardinal & ordinal numbers",
+        "table": {
+          "headers": ["#", "Cardinal (grundtal)", "Ordinal (ordningstal)", "Short form"],
+          "rows": [
+            ["1", "en / ett", "första", "1:a"],
+            ["2", "två", "andra", "2:a"],
+            ["3", "tre", "tredje", "3:e"],
+            ["4", "fyra", "fjärde", "4:e"],
+            ["5", "fem", "femte", "5:e"],
+            ["6", "sex", "sjätte", "6:e"],
+            ["7", "sju", "sjunde", "7:e"],
+            ["8", "åtta", "åttonde", "8:e"],
+            ["9", "nio", "nionde", "9:e"],
+            ["10", "tio", "tionde", "10:e"],
+            ["12", "tolv", "tolfte", "12:e"],
+            ["20", "tjugo", "tjugonde", "20:e"]
+          ]
+        }
+      },
+      {
+        "heading": "Tens & big numbers",
+        "bullets": [
+          "20 tjugo · 30 trettio · 40 fyrtio (pronounced förti) · 50 femtio · 60 sextio · 70 sjuttio · 80 åttio · 90 nittio.",
+          "100 (ett) hundra · 1 000 (ett) tusen · 1 000 000 en miljon."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Jag har en bror och ett syskonbarn.", "en": "I have one brother and one niece/nephew.", "highlight": "en ... ett", "note": "Only '1' matches gender." },
+      { "sv": "Hon bor på tredje våningen.", "en": "She lives on the third floor.", "highlight": "tredje våningen", "note": "Ordinal + definite noun (often no front 'den')." },
+      { "sv": "Det är min första dag på nya jobbet.", "en": "It is my first day at the new job.", "highlight": "första dag", "note": "Indefinite noun after possessive." },
+      { "sv": "De kom på andra plats.", "en": "They came in second place.", "highlight": "andra plats", "note": "Fixed expression." },
+      { "sv": "Vi har femtiofyra böcker i hyllan.", "en": "We have fifty-four books on the shelf.", "highlight": "femtiofyra", "note": "Written as one word, no 'och'." },
+      { "sv": "Konserten kostade 1 200 kronor.", "en": "The concert cost 1,200 kronor.", "highlight": "1 200", "note": "Space as thousands separator." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Pronouncing 'fyrtio' and 'tjugo'",
+        "explanation": "'Fyrtio' is pronounced like 'förti'. In everyday speech, the final '-o' in tjugo/trettio/etc. often sounds like '-i' (tjugi, tretti, femti)."
+      },
+      {
+        "title": "Using a comma for thousands",
+        "wrong": "10,000 kronor (means 10.000 in Swedish!)",
+        "right": "10 000 kronor",
+        "explanation": "Swedish uses a comma for DECIMALS (3,5 = three point five) and a space for thousands (10 000)."
+      }
+    ],
+    "connections": [
+      { "targetId": "num-dates-times-ages", "type": "related", "reason": "Ordinals power dates; cardinals power clock times and ages." },
+      { "targetId": "noun-gender", "type": "builds_on", "reason": "Number 1 matches en/ett." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Write the ordinal number for '6th' (sjätte / 6:e):",
+        "acceptedAnswers": ["sjätte", "6:e"],
+        "hint": "6 = sex, 6th = ?",
+        "explanation": "6th in Swedish is 'sjätte' (short: 6:e)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How is '10,500.25' written in Swedish style?",
+        "options": ["10,500.25", "10 500,25", "10.500,25", "10500.25"],
+        "answerIndex": 1,
+        "explanation": "Space for thousands, comma for decimals."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How do you write '23' in Swedish?",
+        "options": ["tre och tjugo", "tjugotre", "tjugo och tre", "tvåtre"],
+        "answerIndex": 1,
+        "explanation": "Tens then ones, written as one word: tjugotre."
+      }
+    ],
+    "masteryCriteria": [
+      "I count fluently with en/ett, tens, hundreds, and thousands.",
+      "I know ordinals 1st–20th and the 1:a / 2:a / 3:e abbreviation style.",
+      "I use space for thousands and comma for decimals."
+    ]
+  },
+  {
+    "id": "num-dates-times-ages",
+    "categoryId": "cat-numerals",
+    "order": 2,
+    "title": "Dates, times & ages",
+    "tagline": "Telling time (halv tre!) & writing dates",
+    "shortSummary": "Swedish dates use 'den + ordinal + month' (den femte maj), ages use 'fylla/vara + number + år', and telling time has one famous surprise: 'halv tre' means 2:30 (halfway TO three), NOT 3:30!",
+    "fullExplanation": [
+      "The Swedish clock reads relative to the UPCOMING hour around the half mark. 'Halv tre' = 2:30 (halfway to 3). From :20 to :40, people often relate to the half-hour too: 2:25 = 'fem i halv tre', 2:35 = 'fem över halv tre'. Official/written time uses the 24-hour clock with a period or colon: kl. 14.30 (14:30).",
+      "For dates, Swedish follows day–month–year in speech ('den tolfte juni tjugohundratjugosex') and ISO YYYY-MM-DD in official forms (2026-06-12). Months and weekdays are NEVER capitalized in Swedish (måndag, juli)."
+    ],
+    "rules": [
+      {
+        "heading": "Swedish clock time guide",
+        "table": {
+          "headers": ["Digital", "Spoken Swedish", "Literal idea"],
+          "rows": [
+            ["14:00", "klockan två (fjorton)", "two o'clock"],
+            ["14:10", "tio över två", "ten past two"],
+            ["14:15", "kvart över två", "quarter past two"],
+            ["14:25", "fem i halv tre", "five to half-three"],
+            ["14:30", "halv tre", "half (to) three"],
+            ["14:35", "fem över halv tre", "five past half-three"],
+            ["14:45", "kvart i tre", "quarter to three"],
+            ["14:50", "tio i tre", "ten to three"]
+          ]
+        }
+      },
+      {
+        "heading": "Dates & ages",
+        "bullets": [
+          "Date: den 1:a maj (den första maj), på måndag (lowercase!).",
+          "Age: Jag är trettio år (gammal). Han fyller tjugo i juni (turns 20). Ett femårigt barn (a five-year-old child)."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Vi ses halv fyra vid stationen.", "en": "See you at 3:30 at the station.", "highlight": "halv fyra", "note": "Halfway to 4 = 3:30." },
+      { "sv": "Mötet börjar kvart i tio.", "en": "The meeting starts at 9:45.", "highlight": "kvart i tio", "note": "'i' = to (before the hour)." },
+      { "sv": "Min födelsedag är den åttonde augusti.", "en": "My birthday is August 8th.", "highlight": "den åttonde augusti", "note": "Lowercase month name." },
+      { "sv": "Vi åker på semester på tisdag.", "en": "We're going on vacation on Tuesday.", "highlight": "på tisdag", "note": "Lowercase weekday." },
+      { "sv": "Hur gammal är du? Jag är tjugosju år.", "en": "How old are you? I'm twenty-seven.", "highlight": "är tjugosju år", "note": "Uses 'vara' (be), never 'ha' (have)." },
+      { "sv": "Hon fyller fyrtio nästa vecka.", "en": "She turns forty next week.", "highlight": "fyller fyrtio", "note": "'fylla år' = turn (an age) / have a birthday." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Reading 'halv tre' as 3:30",
+        "wrong": "halv tre = 3:30",
+        "right": "halv tre = 2:30",
+        "explanation": "In Swedish, 'halv + X' always means 30 minutes BEFORE X (halfway to X)."
+      },
+      {
+        "title": "Capitalizing weekdays and months",
+        "wrong": "på Måndag i Juli",
+        "right": "på måndag i juli",
+        "explanation": "Weekdays and months always begin with a lowercase letter in Swedish."
+      }
+    ],
+    "connections": [
+      { "targetId": "num-cardinal-ordinal", "type": "builds_on", "reason": "Uses ordinals for dates and cardinals for times/ages." },
+      { "targetId": "prep-time", "type": "related", "reason": "Combines with 'på måndag', 'i juli', and 'kl. 15'." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "What time is 'halv åtta'?",
+        "options": ["8:30", "7:30", "8:15", "7:45"],
+        "answerIndex": 1,
+        "explanation": "'halv åtta' means halfway to 8 = 7:30."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How do you write 'on Monday in May'?",
+        "options": ["på Måndag i Maj", "på måndag i Maj", "på måndag i maj", "i måndag på maj"],
+        "answerIndex": 2,
+        "explanation": "Lowercase weekday ('på måndag') and lowercase month ('i maj')."
+      },
+      {
+        "type": "fill",
+        "prompt": "Write '9:45' in Swedish clock words: 'kvart ___ tio'",
+        "acceptedAnswers": ["i"],
+        "hint": "'i' = to; 'över' = past.",
+        "explanation": "kvart i tio = quarter to ten (9:45)."
+      }
+    ],
+    "masteryCriteria": [
+      "I interpret 'halv X', 'fem i halv X', and 'kvart i/över' correctly.",
+      "I keep weekdays and months lowercase.",
+      "I express age with 'är X år' and 'fyller X år'."
+    ]
+  }
+]

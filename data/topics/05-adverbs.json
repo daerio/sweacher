@@ -1,0 +1,361 @@
+[
+  {
+    "id": "adv-types",
+    "categoryId": "cat-adverbs",
+    "order": 1,
+    "title": "Types of adverbs",
+    "tagline": "Manner, place, time, and degree",
+    "shortSummary": "Adverbs add context about how (manner), where (place), when (time), or how much (degree) something happens. A classic Swedish detail is that place adverbs split into static location vs movement direction.",
+    "fullExplanation": [
+      "Swedish adverbs neatly fall into four practical questions: Hur? (manner: snabbt, lugnt, bra), Var/Vart/Varifrån? (place: här/hit/härifrån), När? (time: nu, i går, snart, ofta), and Hur mycket? (degree: mycket, ganska, väldigt, lite).",
+      "Pay special attention to the three-way place adverbs! Swedish cares whether you are STAYING somewhere, MOVING TO somewhere, or COMING FROM somewhere: här (here) / hit (to here) / härifrån (from here); där (there) / dit (to there) / därifrån (from there); hemma (at home) / hem (homeward) / hemifrån (from home)."
+    ],
+    "rules": [
+      {
+        "heading": "Static location vs direction (place adverbs)",
+        "table": {
+          "headers": ["Location (befintlighet)", "Movement TO (riktning)", "Movement FROM", "English"],
+          "rows": [
+            ["här", "hit", "härifrån", "here / to here / from here"],
+            ["där", "dit", "därifrån", "there / to there / from there"],
+            ["hemma", "hem", "hemifrån", "at home / home / from home"],
+            ["inne", "in", "inifrån", "inside / in / from inside"],
+            ["ute", "ut", "utifrån", "outside / out / from outside"],
+            ["uppe", "upp", "uppifrån", "up / upward / from above"],
+            ["nere", "ner", "nerifrån", "down / downward / from below"],
+            ["var?", "vart?", "varifrån?", "where? / where to? / from where?"]
+          ]
+        }
+      },
+      {
+        "heading": "Four adverb families",
+        "bullets": [
+          "Manner: snabbt (quickly), långsamt (slowly), noga (carefully), gärna (gladly).",
+          "Time: nu (now), snart (soon), nyss (just now), redan (already), fortfarande (still).",
+          "Degree: väldigt (very), ganska (quite), rätt (fairly), lite (a little), helt (completely)."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Jag är hemma nu, men jag går hemifrån kl. 18.", "en": "I am at home now, but I leave home at 6 pm.", "highlight": "hemma ... hemifrån", "note": "Static vs departure." },
+      { "sv": "Kom hit och sätt dig!", "en": "Come here and sit down!", "highlight": "hit", "note": "Movement toward the speaker." },
+      { "sv": "Vart ska ni resa i sommar?", "en": "Where are you traveling to this summer?", "highlight": "Vart", "note": "Use 'vart' for destination." },
+      { "sv": "Hon kör försiktigt i snön.", "en": "She drives carefully in the snow.", "highlight": "försiktigt", "note": "Manner adverb (-t form)." },
+      { "sv": "Det var ganska kallt i morse.", "en": "It was quite cold this morning.", "highlight": "ganska", "note": "Degree adverb modifying 'kallt'." },
+      { "sv": "Katten sitter ute, men den vill gå in.", "en": "The cat is sitting outside, but it wants to go in.", "highlight": "ute ... in", "note": "Short form = motion; -e form = static." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Using 'var' instead of 'vart', or 'här' instead of 'hit'",
+        "wrong": "Kom här! / Var går du?",
+        "right": "Kom hit! / Vart går du?",
+        "explanation": "With motion verbs like komma, gå, åka, and resa, switch to the directional form (hit, dit, hem, ut, vart)."
+      },
+      {
+        "title": "Confusing 'hemma' and 'hem'",
+        "explanation": "'Jag är hemma' (no motion). 'Jag går hem' (moving toward home)."
+      }
+    ],
+    "connections": [
+      { "targetId": "adv-vs-adj", "type": "related", "reason": "Manner adverbs are formed by adding -t to adjectives." },
+      { "targetId": "wo-adverbs", "type": "related", "reason": "Place and time adverbs normally sit at the end of a clause (or position 1 for emphasis)." },
+      { "targetId": "pron-relative", "type": "related", "reason": "Mirrors the relative pair 'där' (static) vs 'dit' (direction)." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Complete: 'Jag ska gå ___ nu.' (home, movement)",
+        "options": ["hemma", "hem", "hemifrån", "här"],
+        "answerIndex": 1,
+        "explanation": "'Gå' expresses movement toward home, so use 'hem'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in 'where to?': '___ åker bussen?'",
+        "acceptedAnswers": ["vart"],
+        "hint": "Directional version of 'var'.",
+        "explanation": "Use 'vart' with motion verbs."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which word means 'from outside'?",
+        "options": ["ute", "ut", "utifrån", "inne"],
+        "answerIndex": 2,
+        "explanation": "The '-ifrån' suffix always means 'from'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Kom ___!' (to here)",
+        "acceptedAnswers": ["hit"],
+        "hint": "Directional version of 'här'.",
+        "explanation": "Kom hit!"
+      }
+    ],
+    "masteryCriteria": [
+      "I consistently distinguish static (-e / här / hemma / var) from directional (in / hit / hem / vart).",
+      "I can sort adverbs into manner, place, time, and degree.",
+      "I form origin adverbs cleanly with -ifrån (härifrån, därifrån, hemifrån)."
+    ]
+  },
+  {
+    "id": "adv-vs-adj",
+    "categoryId": "cat-adverbs",
+    "order": 2,
+    "title": "Adverb vs adjective",
+    "tagline": "Describing nouns vs describing actions",
+    "shortSummary": "Adjectives describe nouns (en snabb bil) and agree with gender and number. Manner adverbs describe verbs or adjectives (hon kör snabbt) and almost always take the invariable -t ending.",
+    "fullExplanation": [
+      "In English, you add '-ly' to turn an adjective into an adverb (quick → quickly, careful → carefully). In Swedish, you add '-t'—the exact same ending as the ett-word adjective! Because the adverb modifies the verb (not a noun), it stays '-t' regardless of whether the subject is en, ett, or plural: 'Hon sjunger vackert', 'Barnen sjunger vackert'.",
+      "Watch out for two natural exceptions: the adjective 'bra' (good) is also the adverb 'bra' (well)—'Hon spelar bra'. And some degree adverbs end in '-t' before adjectives: 'mycket bra', 'helt ny', 'ganska kall'."
+    ],
+    "rules": [
+      {
+        "heading": "Adjective vs adverb side by side",
+        "table": {
+          "headers": ["Adjective (describes noun)", "Adverb (describes verb/adj.)", "English contrast"],
+          "rows": [
+            ["en snabb bil / bilarna är snabba", "Hon springer snabbt.", "quick vs quickly"],
+            ["ett vackert hus / en vacker sång", "Han sjunger vackert.", "beautiful vs beautifully"],
+            ["en tydlig röst", "Läraren pratar tydligt.", "clear vs clearly"],
+            ["en lugn kväll", "Andas lugnt!", "calm vs calmly"],
+            ["en bra idé", "Hon dansar bra.", "good vs well"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "En snabb löpare springer snabbt.", "en": "A fast runner runs fast.", "highlight": "snabb ... snabbt", "note": "Adjective matches 'en löpare'; adverb takes -t." },
+      { "sv": "Han skriver mycket tydligt.", "en": "He writes very clearly.", "highlight": "tydligt", "note": "Modifies the verb 'skriver'." },
+      { "sv": "De talade tyst i biblioteket.", "en": "They spoke quietly in the library.", "highlight": "tyst", "note": "Modifies 'talade' (never plural 'tysta')." },
+      { "sv": "Barnen lekte glatt i snön.", "en": "The children played happily in the snow.", "highlight": "glatt", "note": "From 'glad' (-d → -tt)." },
+      { "sv": "Filmen är verkligen bra.", "en": "The movie is really good.", "highlight": "verkligen", "note": "Modifies the adjective 'bra'." },
+      { "sv": "Kaffet smakar gott.", "en": "The coffee tastes good.", "highlight": "gott", "note": "Here 'kaffet' is also an ett-word." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Making an adverb plural to match the subject",
+        "wrong": "De springer snabba.",
+        "right": "De springer snabbt.",
+        "explanation": "If the word explains HOW they run, it is an adverb—always '-t', never '-a'."
+      },
+      {
+        "title": "Using 'gott' vs 'bra' for 'well'",
+        "wrong": "Hon talar svenska gott.",
+        "right": "Hon talar svenska bra.",
+        "explanation": "Use 'bra' for 'well'. 'Gott' means 'tasty / pleasant' (Maten smakar gott, Sov gott!)."
+      }
+    ],
+    "connections": [
+      { "targetId": "adj-agreement", "type": "builds_on", "reason": "The adverb ending mirrors the neuter -t adjective form." },
+      { "targetId": "adv-types", "type": "related", "reason": "Explains how manner adverbs are created." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Fill in the adverb form of 'tydlig' (clear): 'Prata ___, tack!'",
+        "acceptedAnswers": ["tydligt"],
+        "hint": "Add -t to describe the verb 'prata'.",
+        "explanation": "tydlig → tydligt."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the right sentence:",
+        "options": ["De sjunger vackra.", "De sjunger vackert.", "De sjunger vacker.", "De sjunger vackertt."],
+        "answerIndex": 1,
+        "explanation": "Describing the verb 'sjunger' requires the adverb 'vackert'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'She cooks well'?",
+        "options": ["Hon lagar mat brat.", "Hon lagar mat gott.", "Hon lagar mat bra.", "Hon lagar mat god."],
+        "answerIndex": 2,
+        "explanation": "'Bra' is both the adjective 'good' and the adverb 'well'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in the adverb form of 'glad' (happy): 'Hunden viftade ___ på svansen.'",
+        "acceptedAnswers": ["glatt"],
+        "hint": "-d after long vowel becomes -tt.",
+        "explanation": "glad → glatt."
+      }
+    ],
+    "masteryCriteria": [
+      "I add '-t' to form manner adverbs from adjectives.",
+      "I never pluralize an adverb even when the subject is plural.",
+      "I use 'bra' for 'well' and 'gott' for 'tasty/well (in Sov gott)'."
+    ]
+  },
+  {
+    "id": "adv-common",
+    "categoryId": "cat-adverbs",
+    "order": 3,
+    "title": "Common everyday adverbs",
+    "tagline": "Frequency, time, and 'gärna / ju / nog'",
+    "shortSummary": "A compact set of everyday adverbs—inte, alltid, aldrig, ofta, sällan, redan, fortfarande, plus Swedish flavor words like ju, nog, väl, and gärna—appear in nearly every conversation.",
+    "fullExplanation": [
+      "Frequency adverbs sit along a clear ladder from 100% to 0%: alltid (always), oftast (usually), ofta (often), ibland (sometimes), sällan (rarely), aldrig (never). Like 'inte', these act as sentence adverbs—so they sit after the verb in main clauses and before the verb in subordinate clauses.",
+      "Swedish also loves small modal particles (attitydadverb) that soften or color your tone: 'ju' (as we both know), 'nog' (probably / I think), 'väl' (right? / surely), and 'gärna' (gladly / would love to). They sound tiny, but mastering them makes your Swedish feel remarkably natural."
+    ],
+    "rules": [
+      {
+        "heading": "High-frequency adverbs & flavor words",
+        "table": {
+          "headers": ["Swedish", "Meaning", "Natural example"],
+          "rows": [
+            ["alltid / aldrig", "always / never", "Han kommer alltid i tid."],
+            ["ofta / sällan / ibland", "often / rarely / sometimes", "Vi äter ibland ute."],
+            ["redan / än (ännu)", "already / yet", "Har du ätit än? Jag har redan ätit."],
+            ["fortfarande", "still (continuing)", "Bor hon fortfarande i Malmö?"],
+            ["gärna", "gladly / like to", "Jag tar gärna en kopp kaffe."],
+            ["ju", "as we both know / obviously", "Det är ju fredag i dag!"],
+            ["nog", "probably / I suppose", "Det blir nog bra."],
+            ["väl", "surely / isn't it?", "Du kommer väl i kväll?"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Jag dricker alltid kaffe på morgonen.", "en": "I always drink coffee in the morning.", "highlight": "alltid", "note": "After finite verb 'dricker'." },
+      { "sv": "Hon har aldrig varit i Umeå.", "en": "She has never been to Umeå.", "highlight": "aldrig", "note": "Between 'har' and supine." },
+      { "sv": "Vi tar gärna ett glas vatten.", "en": "We would gladly have a glass of water.", "highlight": "gärna", "note": "Polite, natural equivalent of 'would like to'." },
+      { "sv": "Det regnar fortfarande.", "en": "It is still raining.", "highlight": "fortfarande", "note": "Continuing state." },
+      { "sv": "Vi hinner nog med bussen.", "en": "We'll probably catch the bus.", "highlight": "nog", "note": "Softens into 'probably / I think'." },
+      { "sv": "Du vet ju var jag bor.", "en": "You know where I live, after all.", "highlight": "ju", "note": "Appeals to shared knowledge." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Using 'än' vs 'fortfarande'",
+        "explanation": "'Fortfarande' means 'still' (positive continuation: 'Jag jobbar fortfarande'). 'Än/ännu' means 'yet' (questions & negatives: 'Jag är inte klar än')."
+      },
+      {
+        "title": "Forgetting 'gärna' for polite requests",
+        "explanation": "In Swedish, 'Jag vill ha kaffe' sounds a bit direct. 'Jag tar gärna kaffe' sounds warm and natural."
+      }
+    ],
+    "connections": [
+      { "targetId": "adv-sentence", "type": "related", "reason": "Most of these adverbs behave as sentence adverbs (satsadverbial)." },
+      { "targetId": "wo-adverbs", "type": "related", "reason": "Controls exact placement in main vs subordinate clauses." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Which word appeals to shared knowledge ('as we both know')?",
+        "options": ["nog", "ju", "gärna", "sällan"],
+        "answerIndex": 1,
+        "explanation": "'Ju' marks something both speaker and listener already know."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Är du ___ vaken?' (still)",
+        "acceptedAnswers": ["fortfarande"],
+        "hint": "Continuing state.",
+        "explanation": "'Fortfarande' means 'still'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which response politely means 'Yes, I'd love to!'?",
+        "options": ["Ja, nog!", "Ja, gärna!", "Ja, ju!", "Ja, redan!"],
+        "answerIndex": 1,
+        "explanation": "'Ja, gärna!' is the standard warm Swedish acceptance."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Jag är inte färdig ___.' (yet)",
+        "acceptedAnswers": ["än", "ännu"],
+        "hint": "Negative sentence = 'yet'.",
+        "explanation": "Use 'än' or 'ännu' in negative sentences for 'yet'."
+      }
+    ],
+    "masteryCriteria": [
+      "I use frequency adverbs (alltid, ofta, ibland, sällan, aldrig) accurately.",
+      "I distinguish 'fortfarande' (still) from 'än/ännu' (yet).",
+      "I recognize and use 'gärna', 'ju', 'nog', and 'väl'."
+    ]
+  },
+  {
+    "id": "adv-sentence",
+    "categoryId": "cat-adverbs",
+    "order": 4,
+    "title": "Sentence adverbs",
+    "tagline": "Satsadverbial & the BIFF rule",
+    "shortSummary": "Sentence adverbs (inte, aldrig, ofta, alltid, kanske, ju, nog, redan, tyvärr) modify the truth or tone of the whole sentence. They sit AFTER the first verb in main clauses and BEFORE the first verb in subordinate clauses.",
+    "fullExplanation": [
+      "Recognizing which adverbs are sentence adverbs (satsadverbial) unlocks Swedish word order completely. Unlike time/place adverbs (i går, hemma), sentence adverbs sit right in the middle of the clause—specifically in the 'Satsadverbial' slot.",
+      "In a main clause (huvudsats), the sentence adverb follows the finite verb (and subject, if inverted): 'Hon kommer INTE i dag.' In a subordinate clause (bisats), it jumps in front of the finite verb—the famous BIFF rule (i Bisats kommer Inte Före Finita verbet): '…att hon INTE kommer i dag.'"
+    ],
+    "rules": [
+      {
+        "heading": "Sentence adverb placement",
+        "table": {
+          "headers": ["Clause type", "Formula", "Example"],
+          "rows": [
+            ["Main clause (straight)", "Subject + Verb + Satsadv.", "Han läser alltid på kvällen."],
+            ["Main clause (inverted)", "Time/Place + Verb + Subject + Satsadv.", "På kvällen läser han alltid."],
+            ["Subordinate clause (BIFF)", "Subj.conj. + Subject + Satsadv. + Verb", "…eftersom han alltid läser på kvällen."]
+          ]
+        }
+      },
+      {
+        "heading": "Special quirk: 'kanske'",
+        "bullets": [
+          "'Kanske' (maybe) can sit in position 1 and optionally skip inversion: 'Kanske kommer han' OR 'Kanske han kommer' (both accepted)."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Hon dricker inte te.", "en": "She doesn't drink tea.", "highlight": "dricker inte", "note": "Main clause: after verb." },
+      { "sv": "Jag vet att hon inte dricker te.", "en": "I know that she doesn't drink tea.", "highlight": "inte dricker", "note": "BIFF rule: before verb." },
+      { "sv": "I dag kan han tyvärr inte komma.", "en": "Today he unfortunately can't come.", "highlight": "tyvärr inte", "note": "Two sentence adverbs stack neatly after subject." },
+      { "sv": "Eftersom vi ofta cyklar har vi ingen bil.", "en": "Since we often cycle, we have no car.", "highlight": "ofta cyklar", "note": "Sentence adverb 'ofta' moves before 'cyklar'." },
+      { "sv": "De har redan ätit frukost.", "en": "They have already eaten breakfast.", "highlight": "har redan ätit", "note": "Between finite verb 'har' and supine." },
+      { "sv": "Kanske regnar det i kväll.", "en": "Maybe it will rain tonight.", "highlight": "Kanske regnar det", "note": "Fronted 'kanske' with V2." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Putting 'ofta' or 'alltid' before the verb in a main clause",
+        "wrong": "Jag alltid dricker kaffe.",
+        "right": "Jag dricker alltid kaffe.",
+        "explanation": "Unlike English ('I always drink'), Swedish main clauses put the verb in position 2 and the sentence adverb right after it."
+      },
+      {
+        "title": "Forgetting BIFF for adverbs other than 'inte'",
+        "wrong": "Jag vet att hon kommer alltid i tid.",
+        "right": "Jag vet att hon alltid kommer i tid.",
+        "explanation": "The BIFF rule applies to ALL sentence adverbs (alltid, aldrig, ofta, redan, tyvärr, nog)—not just 'inte'."
+      }
+    ],
+    "connections": [
+      { "targetId": "wo-v2", "type": "related", "reason": "V2 anchors the finite verb that sentence adverbs orbit around." },
+      { "targetId": "wo-subordinate", "type": "related", "reason": "BIFF moves sentence adverbs before the verb in bisats." },
+      { "targetId": "wo-inte", "type": "related", "reason": "'inte' is the flagship sentence adverb." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct main clause word order:",
+        "options": ["Hon ofta går på gym.", "Hon går ofta på gym.", "Ofta hon går på gym.", "Hon går på gym ofta (only emphasis)."],
+        "answerIndex": 1,
+        "explanation": "Sentence adverb 'ofta' goes after the finite verb 'går' in a main clause."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct subordinate clause:",
+        "options": ["Jag vet att han kommer alltid i tid.", "Jag vet att han alltid kommer i tid.", "Jag vet att alltid han kommer i tid.", "Jag vet att kommer han alltid i tid."],
+        "answerIndex": 1,
+        "explanation": "BIFF rule: in a bisats, 'alltid' goes before the finite verb 'kommer'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Rewrite using the exact BIFF order (no punctuation): 'Jag tror att hon [inte / gillar] kaffe.'",
+        "acceptedAnswers": ["inte gillar"],
+        "hint": "Adverb BEFORE verb.",
+        "explanation": "…att hon inte gillar kaffe."
+      }
+    ],
+    "masteryCriteria": [
+      "I place sentence adverbs (alltid, ofta, aldrig, inte, redan, tyvärr) after the verb in main clauses.",
+      "I move them before the finite verb in subordinate clauses (BIFF rule).",
+      "I never translate English 'I always drink' literally as 'Jag alltid dricker'."
+    ]
+  }
+]

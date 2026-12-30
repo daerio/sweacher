@@ -1,0 +1,703 @@
+[
+  {
+    "id": "pron-personal",
+    "categoryId": "cat-pronouns",
+    "order": 1,
+    "title": "Personal pronouns",
+    "tagline": "Subject and object forms",
+    "shortSummary": "Personal pronouns replace nouns that name people or things. Just like English (I/me, they/them), Swedish changes their form depending on whether the pronoun is doing the action (subject) or receiving it (object).",
+    "fullExplanation": [
+      "Swedish has two core forms for each personal pronoun: the subject form (used before or right after the verb for whoever performs the action) and the object form (used after verbs and prepositions). Notice that Swedish distinguishes singular 'du' (you, one person) from plural 'ni' (you, several people), and has a gender-neutral third-person singular pronoun 'hen' alongside 'han' (he) and 'hon' (she).",
+      "For inanimate things and animals, Swedish chooses 'den' for en-words (common gender) and 'det' for ett-words (neuter gender). The pronoun 'det' also doubles as the dummy subject in weather and existence sentences like 'Det regnar' (It is raining) and 'Det finns kaffe' (There is coffee). In spoken Swedish, 'de' (they) and 'dem' (them) are both pronounced 'dom', though formal writing keeps them separate."
+    ],
+    "rules": [
+      {
+        "heading": "Subject and object pronoun table",
+        "table": {
+          "headers": ["Person", "Subject", "Object", "English"],
+          "rows": [
+            ["1st sg.", "jag", "mig (pronounced mej)", "I / me"],
+            ["2nd sg.", "du", "dig (pronounced dej)", "you"],
+            ["3rd sg. (masc.)", "han", "honom", "he / him"],
+            ["3rd sg. (fem.)", "hon", "henne", "she / her"],
+            ["3rd sg. (neutral)", "hen", "hen", "they / them (sg.)"],
+            ["3rd sg. (en-word)", "den", "den", "it"],
+            ["3rd sg. (ett-word)", "det", "det", "it"],
+            ["1st pl.", "vi", "oss", "we / us"],
+            ["2nd pl.", "ni", "er", "you (pl.)"],
+            ["3rd pl.", "de (spoken: dom)", "dem (spoken: dom)", "they / them"]
+          ]
+        }
+      },
+      {
+        "heading": "Choosing den, det, or dom",
+        "bullets": [
+          "Match singular things to their noun gender: en bok → den, ett hus → det.",
+          "Use de/dem for all plural nouns, whether people, en-words, or ett-words.",
+          "After any preposition (med, till, på, för, om), always use the object form: med mig, till henne, för dem."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Jag ringer dig i kväll.", "en": "I will call you tonight.", "highlight": "Jag ... dig", "note": "Subject 'jag', object 'dig'." },
+      { "sv": "Hon känner honom väl.", "en": "She knows him well.", "highlight": "Hon ... honom", "note": "Object form after the verb 'känner'." },
+      { "sv": "Kan du ge oss boken?", "en": "Can you give us the book?", "highlight": "du ... oss", "note": "Inversion puts 'du' after the modal verb." },
+      { "sv": "Var är nyckeln? Den ligger på bordet.", "en": "Where is the key? It is on the table.", "highlight": "Den", "note": "'Nyckel' is an en-word, so use 'den'." },
+      { "sv": "Jag gillar det nya huset. Det är ljust.", "en": "I like the new house. It is bright.", "highlight": "Det", "note": "'Hus' is an ett-word, so use 'det'." },
+      { "sv": "Vi såg dem på stationen i går.", "en": "We saw them at the station yesterday.", "highlight": "Vi ... dem", "note": "Written 'dem' as object; spoken 'dom'." },
+      { "sv": "Hen bor i Göteborg numera.", "en": "They (singular) live in Gothenburg nowadays.", "highlight": "Hen", "note": "Gender-neutral third-person pronoun." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "De vs dem in writing",
+        "wrong": "Jag hjälpte de med läxorna.",
+        "right": "Jag hjälpte dem med läxorna.",
+        "explanation": "Both are pronounced 'dom' in everyday speech. Test by substituting 'vi' (subject → de) or 'oss' (object → dem). Since you would say 'Jag hjälpte oss', the right form is 'dem'."
+      },
+      {
+        "title": "Mixing up den and det",
+        "wrong": "Jag köpte ett äpple och åt den.",
+        "right": "Jag köpte ett äpple och åt det.",
+        "explanation": "The pronoun must match the grammatical gender of the noun it refers to. 'Ett äpple' is neuter, so it requires 'det'."
+      },
+      {
+        "title": "Using 'ni' as polite singular",
+        "explanation": "Modern Swedish uses 'du' with almost everyone—strangers, teachers, bosses, and doctors. Using 'ni' to a single person often sounds stiff or old-fashioned outside narrow customer-service settings."
+      }
+    ],
+    "connections": [
+      { "targetId": "pron-possessive", "type": "related", "reason": "Possessive pronouns build on the same person and number grid." },
+      { "targetId": "pron-reflexive", "type": "related", "reason": "Object pronouns match reflexives except in 3rd person ('sig')." },
+      { "targetId": "noun-gender", "type": "builds_on", "reason": "Choosing 'den' vs 'det' depends directly on en/ett noun gender." },
+      { "targetId": "wo-v2", "type": "related", "reason": "Subject pronouns often occupy position 1 or 3 around the finite verb." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct object pronoun: 'Lisa väntar på ___ vid bussen.' (me)",
+        "options": ["jag", "mig", "min", "mitt"],
+        "answerIndex": 1,
+        "explanation": "After the preposition 'på', Swedish requires the object form 'mig'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which pronoun replaces 'ett problem'?",
+        "options": ["den", "det", "de", "han"],
+        "answerIndex": 1,
+        "explanation": "'Problem' is an ett-word, so the singular pronoun is 'det'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in the written object form for 'them': 'Vi träffade ___ i Malmö.'",
+        "acceptedAnswers": ["dem"],
+        "hint": "Test with 'oss' instead of 'vi'.",
+        "explanation": "'Dem' is the object form of 'de'. In speech it is pronounced 'dom'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Select the correct sentence:",
+        "options": ["Hon ser han varje dag.", "Honom ser hon varje dag.", "Hon ser honom varje dag.", "Henne ser han varje dag."],
+        "answerIndex": 2,
+        "explanation": "'Hon' is the subject (she) and 'honom' is the object (him)."
+      }
+    ],
+    "masteryCriteria": [
+      "I can recall every subject and object personal pronoun from memory.",
+      "I reliably distinguish 'den' (en-words), 'det' (ett-words), and 'de/dem' (plural).",
+      "I can apply the 'vi/oss' test to write 'de' and 'dem' accurately."
+    ]
+  },
+  {
+    "id": "pron-possessive",
+    "categoryId": "cat-pronouns",
+    "order": 2,
+    "title": "Possessive pronouns",
+    "tagline": "min/mitt/mina and sin/sitt/sina",
+    "shortSummary": "Possessive pronouns show who owns something. First- and second-person possessives (min, din, vår, er) agree with the owned noun's gender and number, while third-person possessives distinguish reflexive 'sin/sitt/sina' from non-reflexive 'hans/hennes/deras'.",
+    "fullExplanation": [
+      "In Swedish, the noun after a possessive pronoun is always in the indefinite form—never 'min boken', always 'min bok'. For 'my', 'your', 'our', and 'your (pl.)', the ending matches the noun being owned: no ending for en-words, -t for ett-words, and -a for plurals (min bil, mitt hus, mina böcker).",
+      "The famous Swedish rule is the difference between 'sin/sitt/sina' and 'hans/hennes/deras/dess'. Use 'sin/sitt/sina' when the owner is the subject of the SAME clause (Anna älskar sin katt = Anna loves her own cat). Use 'hans/hennes/deras' when referring to someone else's thing (Anna älskar hennes katt = Anna loves another woman's cat) OR when the possessive itself is part of the subject (Hans bil är röd)."
+    ],
+    "rules": [
+      {
+        "heading": "Possessive agreement table",
+        "table": {
+          "headers": ["Owner", "en-word", "ett-word", "Plural"],
+          "rows": [
+            ["jag (my)", "min", "mitt", "mina"],
+            ["du (your, sg.)", "din", "ditt", "dina"],
+            ["vi (our)", "vår", "vårt", "våra"],
+            ["ni (your, pl.)", "er", "ert", "era"],
+            ["3rd person reflexive (own)", "sin", "sitt", "sina"],
+            ["han (his)", "hans", "hans", "hans"],
+            ["hon (her)", "hennes", "hennes", "hennes"],
+            ["hen (their, sg.)", "hens", "hens", "hens"],
+            ["den / det (its)", "dess", "dess", "dess"],
+            ["de (their)", "deras", "deras", "deras"]
+          ]
+        }
+      },
+      {
+        "heading": "sin/sitt/sina vs hans/hennes/deras",
+        "bullets": [
+          "Sin/sitt/sina can NEVER be inside the subject of its own clause.",
+          "Sin/sitt/sina always points back to the subject of the current clause.",
+          "In a new subordinate clause (bisats) with a new subject, point back to the new subject—or use hans/hennes/deras to refer to the main-clause subject."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Min väska är tung, men ditt paraply är lätt.", "en": "My bag is heavy, but your umbrella is light.", "highlight": "Min ... ditt", "note": "'Väska' is en-word; 'paraply' is ett-word." },
+      { "sv": "Var är våra nycklar?", "en": "Where are our keys?", "highlight": "våra", "note": "Plural noun takes 'våra' and stays indefinite." },
+      { "sv": "Erik tvättar sin bil.", "en": "Erik washes his (own) car.", "highlight": "sin", "note": "'Sin' refers back to the subject Erik." },
+      { "sv": "Erik tvättar hans bil.", "en": "Erik washes his (another man's) car.", "highlight": "hans", "note": "Different owner from the subject Erik." },
+      { "sv": "Maria tog med sitt pass och sina biljetter.", "en": "Maria brought her passport and her tickets.", "highlight": "sitt ... sina", "note": "'Pass' is ett-word; 'biljetter' is plural." },
+      { "sv": "De sa att deras flyg var försenat.", "en": "They said that their flight was delayed.", "highlight": "deras", "note": "Inside the att-clause, 'deras flyg' is the subject, so 'sin' cannot be used." },
+      { "sv": "Hennes bror spelar piano.", "en": "Her brother plays piano.", "highlight": "Hennes", "note": "Possessive is part of the subject, never 'sin'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Adding a definite ending after a possessive",
+        "wrong": "Jag läser min boken.",
+        "right": "Jag läser min bok.",
+        "explanation": "Possessive pronouns already make the noun specific. Keep the noun in its indefinite form."
+      },
+      {
+        "title": "Using 'sin' inside the subject",
+        "wrong": "Sin hund heter Bamse.",
+        "right": "Hans/Hennes hund heter Bamse.",
+        "explanation": "'Sin' needs an earlier subject inside the same clause to refer back to; it can never be the subject itself."
+      },
+      {
+        "title": "Sin vs hennes inside an att-clause",
+        "explanation": "In 'Sara säger att hennes man jobbar i Lund', 'hennes man' is the subject of the att-clause, so 'sin' is ungrammatical even though it means Sara's own husband."
+      }
+    ],
+    "connections": [
+      { "targetId": "pron-personal", "type": "builds_on", "reason": "Maps each personal pronoun to its possessive counterpart." },
+      { "targetId": "pron-reflexive", "type": "related", "reason": "Both 'sig' and 'sin' point back to the clause subject in 3rd person." },
+      { "targetId": "noun-gender", "type": "builds_on", "reason": "Requires knowing en/ett to choose min/mitt, din/ditt, sin/sitt." },
+      { "targetId": "adj-definiteness", "type": "related", "reason": "Adjectives after possessives take the definite -a form (min röda bil)." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Which sentence means 'Peter likes his own dog'?",
+        "options": ["Peter gillar hans hund.", "Peter gillar sin hund.", "Peter gillar sitt hund.", "Peter gillar sina hund."],
+        "answerIndex": 1,
+        "explanation": "'Sin' points back to the subject Peter, and 'hund' is an en-word."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in 'our' before 'hus' (ett-word): 'Vi målar ___ hus.'",
+        "acceptedAnswers": ["vårt"],
+        "hint": "ett-words take the -t ending.",
+        "explanation": "'Hus' is an ett-word, so 'vår' becomes 'vårt'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Complete: 'Anna tror att ___ bror kommer snart.' (her own brother)",
+        "options": ["sin", "sitt", "hennes", "hans"],
+        "answerIndex": 2,
+        "explanation": "Inside the att-clause, '___ bror' is the subject, so you must use 'hennes', never 'sin'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in 'his own' before 'nycklar' (plural): 'Han letar efter ___ nycklar.'",
+        "acceptedAnswers": ["sina"],
+        "hint": "Plural form of sin.",
+        "explanation": "Reflexive possessive for a plural noun is 'sina'."
+      }
+    ],
+    "masteryCriteria": [
+      "I can decline min/din/vår/er/sin accurately across en-, ett-, and plural nouns.",
+      "I always keep the noun indefinite after a possessive pronoun.",
+      "I can correctly choose between sin/sitt/sina and hans/hennes/deras, including in subordinate clauses."
+    ]
+  },
+  {
+    "id": "pron-reflexive",
+    "categoryId": "cat-pronouns",
+    "order": 3,
+    "title": "Reflexive pronouns",
+    "tagline": "When subject and object match",
+    "shortSummary": "Reflexive pronouns are used when someone performs an action on themselves (I wash myself, she dresses herself). Swedish uses the regular object forms for 1st and 2nd person, and the special pronoun 'sig' for all 3rd-person subjects.",
+    "fullExplanation": [
+      "Unlike English, where you often leave out 'myself' (I shave, we hurry, they sit down), Swedish requires the reflexive pronoun for many everyday verbs: 'tvätta sig' (wash), 'känna sig' (feel), 'skynda sig' (hurry up), 'sätta sig' (sit down), 'lära sig' (learn), and 'gifta sig' (get married).",
+      "Notice that the 3rd-person reflexive pronoun 'sig' (pronounced 'sej') covers he, she, they (singular), it, and they (plural) all at once. In spoken Swedish, 'mig', 'dig', and 'sig' are pronounced 'mej', 'dej', and 'sej'."
+    ],
+    "rules": [
+      {
+        "heading": "Reflexive pronoun table",
+        "table": {
+          "headers": ["Subject", "Reflexive", "Example"],
+          "rows": [
+            ["jag", "mig", "Jag känner mig trött."],
+            ["du", "dig", "Skynda dig!"],
+            ["han / hon / hen / den / det", "sig", "Hon sätter sig ner."],
+            ["vi", "oss", "Vi lär oss svenska."],
+            ["ni", "er", "Känner ni er hemma?"],
+            ["de", "sig", "De gifter sig i juni."]
+          ]
+        }
+      },
+      {
+        "heading": "Essential reflexive verbs",
+        "bullets": [
+          "känna sig — to feel (emotionally or physically): Jag känner mig glad.",
+          "lära sig — to learn: Hon lär sig spela gitarr.",
+          "sätta sig / lägga sig — to sit down / to lie down (action).",
+          "skynda sig — to hurry up; klä på sig — to get dressed; gifta sig — to get married."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Jag måste skynda mig till tåget.", "en": "I have to hurry to the train.", "highlight": "mig", "note": "Reflexive required with 'skynda'." },
+      { "sv": "Hur känner du dig i dag?", "en": "How do you feel today?", "highlight": "dig", "note": "'Känna' without 'sig' means 'to know someone'." },
+      { "sv": "Han rakar sig varje morgon.", "en": "He shaves every morning.", "highlight": "sig", "note": "He shaves himself." },
+      { "sv": "Vi trivs bra och känner oss hemma.", "en": "We feel comfortable and feel at home.", "highlight": "oss", "note": "1st-person plural reflexive." },
+      { "sv": "Barnen klär på sig själva.", "en": "The children dress themselves.", "highlight": "sig", "note": "Same 'sig' for plural 3rd person." },
+      { "sv": "Vill ni sätta er i soffan?", "en": "Would you (pl.) like to sit down on the sofa?", "highlight": "er", "note": "Action of sitting down." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Forgetting 'sig' changes the verb's meaning",
+        "wrong": "Hon känner trött.",
+        "right": "Hon känner sig trött.",
+        "explanation": "'Känna' alone means 'to know (a person)' or 'to touch'. To mean 'feel (a state)', you must include the reflexive pronoun."
+      },
+      {
+        "title": "Using 'honom/henne/dem' instead of 'sig'",
+        "wrong": "Han tvättar honom.",
+        "right": "Han tvättar sig.",
+        "explanation": "'Han tvättar honom' means he is washing a different man. When he washes himself, use 'sig'."
+      }
+    ],
+    "connections": [
+      { "targetId": "pron-personal", "type": "builds_on", "reason": "1st and 2nd person reflexives are identical to object pronouns." },
+      { "targetId": "pron-possessive", "type": "related", "reason": "'Sig' pairs with 'sin/sitt/sina' for 3rd-person self-reference." },
+      { "targetId": "verb-particles", "type": "related", "reason": "Many reflexive verbs also take particles, e.g., 'klä på sig' and 'sätta sig ner'." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Han lär ___ svenska.' (himself / learns Swedish)",
+        "acceptedAnswers": ["sig"],
+        "hint": "3rd-person reflexive pronoun.",
+        "explanation": "'Lära sig' takes 'sig' for han, hon, hen, and de."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sentence means 'She feels happy'?",
+        "options": ["Hon känner glad.", "Hon känner henne glad.", "Hon känner sig glad.", "Hon känner sin glad."],
+        "answerIndex": 2,
+        "explanation": "'Känna sig' is reflexive and requires 'sig' with the subject 'hon'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Vi måste skynda ___.' (we must hurry)",
+        "acceptedAnswers": ["oss"],
+        "hint": "Same as the object form of 'vi'.",
+        "explanation": "1st-person plural reflexive is 'oss'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does 'De klär på dem' mean?",
+        "options": ["They dress themselves.", "They dress some other people.", "They undress.", "It is ungrammatical."],
+        "answerIndex": 1,
+        "explanation": "Using 'dem' instead of 'sig' means the action targets a different group of people."
+      }
+    ],
+    "masteryCriteria": [
+      "I know all six reflexive pronouns and use 'sig' for all 3rd-person subjects.",
+      "I remember to include the reflexive with common verbs like 'känna sig', 'lära sig', and 'skynda sig'.",
+      "I understand the meaning difference between 'sig' and 'honom/henne/dem'."
+    ]
+  },
+  {
+    "id": "pron-relative",
+    "categoryId": "cat-pronouns",
+    "order": 4,
+    "title": "Relative pronouns",
+    "tagline": "som, vars, där, dit, vilken",
+    "shortSummary": "Relative pronouns link a descriptive subordinate clause (relativbisats) to a noun in the main clause. The workhorse word 'som' replaces who, whom, which, and that, while 'vars', 'där', 'dit', and 'vilken' cover possession, place, and formal emphasis.",
+    "fullExplanation": [
+      "Good news: in almost every everyday sentence, Swedish uses just one word—'som'—regardless of whether you are talking about a person, an en-word, an ett-word, or a plural noun. When 'som' is the object of the relative clause (the thing being talked about, not the doer), you can even omit it, just like 'that' in English: 'Boken (som) jag köpte var bra.'",
+      "When you need possession ('whose'), use 'vars' (invariable for all genders and numbers). When referring back to a place, use 'där' (location, no movement) or 'dit' (direction toward a place). For formal writing or when referring to an entire previous clause ('which surprised us'), Swedish uses 'vilket' (for a whole clause) or 'vilken/vilket/vilka'."
+    ],
+    "rules": [
+      {
+        "heading": "Relative pronoun guide",
+        "table": {
+          "headers": ["Word", "English equivalent", "When to use it", "Example"],
+          "rows": [
+            ["som", "who, which, that", "Default for people and things", "Mannen som bor här"],
+            ["vars", "whose", "Possession (never changes form)", "Kvinnan vars bil blev stulen"],
+            ["där", "where (at/in)", "Static location", "Staden där jag växte upp"],
+            ["dit", "where (to)", "Movement toward a place", "Restaurangen dit vi ska gå"],
+            ["vilken / vilket / vilka", "which", "Formal or after preposition; 'vilket' for whole clause", "Han kom tidigt, vilket förvånade oss"]
+          ]
+        }
+      },
+      {
+        "heading": "Can you omit 'som'?",
+        "bullets": [
+          "YES when 'som' is the object: 'Filmen (som) vi såg var spännande.'",
+          "NO when 'som' is the subject: 'Filmen som vann var spännande.' ('som' is mandatory here).",
+          "Prepositions stay at the end of the clause with 'som': 'Stolen som jag sitter på.'"
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Hunden som skäller heter Rocky.", "en": "The dog that is barking is named Rocky.", "highlight": "som", "note": "'Som' is the subject, so it cannot be dropped." },
+      { "sv": "Boken jag läser nu är fantastisk.", "en": "The book (that) I am reading now is fantastic.", "highlight": "Boken jag läser", "note": "Object 'som' is optional and omitted here." },
+      { "sv": "Jag har en vän vars syster är läkare.", "en": "I have a friend whose sister is a doctor.", "highlight": "vars", "note": "'Vars' means 'whose'." },
+      { "sv": "Det är kaféet där vi träffades.", "en": "That is the café where we met.", "highlight": "där", "note": "Static location." },
+      { "sv": "Ön dit vi åker varje sommar ligger i skärgården.", "en": "The island where we go every summer is in the archipelago.", "highlight": "dit", "note": "Movement toward the island." },
+      { "sv": "Det regnade hela dagen, vilket var tråkigt.", "en": "It rained all day, which was boring.", "highlight": "vilket", "note": "Refers to the entire previous clause." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Using 'vem' or 'vad' instead of 'som'",
+        "wrong": "Mannen vem bor där är snäll.",
+        "right": "Mannen som bor där är snäll.",
+        "explanation": "'Vem' and 'vad' are question words, not relative pronouns. Use 'som' to connect a relative clause to a noun."
+      },
+      {
+        "title": "Confusing 'där' and 'dit'",
+        "explanation": "Use 'där' when something happens AT the place ('staden där jag bor'). Use 'dit' when something moves TO the place ('staden dit jag flyttar')."
+      }
+    ],
+    "connections": [
+      { "targetId": "adv-relative-clauses", "type": "related", "reason": "Expands into restrictive vs non-restrictive clauses and preposition placement." },
+      { "targetId": "wo-subordinate", "type": "related", "reason": "Relative clauses are subordinate clauses, so sentence adverbs like 'inte' go before the verb." },
+      { "targetId": "pron-interrogative", "type": "related", "reason": "Helps avoid mixing up question words (vem/vad) with 'som'." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Complete: 'Kvinnan ___ väska ligger här är min chef.' (whose)",
+        "options": ["som", "vars", "vilken", "där"],
+        "answerIndex": 1,
+        "explanation": "'Vars' is the relative possessive pronoun meaning 'whose'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete with the relative pronoun for movement: 'Staden ___ vi ska resa i morgon heter Umeå.'",
+        "acceptedAnswers": ["dit"],
+        "hint": "Movement TO a place.",
+        "explanation": "Because 'resa' expresses motion toward the city, Swedish uses 'dit'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Complete: 'Alla kom i tid, ___ gjorde mig glad.' (which, referring to the whole clause)",
+        "options": ["som", "vad", "vilket", "där"],
+        "answerIndex": 2,
+        "explanation": "When referring back to an entire preceding clause, use 'vilket'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "In which sentence can 'som' be omitted?",
+        "options": ["Pojken som springer är snabb.", "Bilen som jag köpte är blå.", "Läraren som hjälpte mig var snäll.", "Katten som sover är gammal."],
+        "answerIndex": 1,
+        "explanation": "In 'Bilen som jag köpte', 'som' is the object of 'köpte', so it can be dropped."
+      }
+    ],
+    "masteryCriteria": [
+      "I use 'som' instead of 'vem/vad' for relative clauses and know when it can be omitted.",
+      "I can choose 'vars' for possession and 'där' vs 'dit' for location vs direction.",
+      "I use 'vilket' to comment on an entire previous clause."
+    ]
+  },
+  {
+    "id": "pron-demonstrative",
+    "categoryId": "cat-pronouns",
+    "order": 5,
+    "title": "Demonstrative pronouns",
+    "tagline": "den här, den där, denna",
+    "shortSummary": "Demonstrative pronouns point to specific things: 'this/these' and 'that/those'. In everyday Swedish, 'den här / det här / de här' and 'den där / det där / de där' are paired with the definite form of the noun.",
+    "fullExplanation": [
+      "Everyday Swedish splits demonstratives into two clear pairs: 'här' for things close by (this/these) and 'där' for things further away (that/those). They agree with the noun's gender and number—and crucially, the noun takes its DEFINITE ending: 'den här boken' (this book), 'det här huset' (this house), 'de här böckerna' (these books).",
+      "In formal written Swedish, you will also encounter 'denna / detta / dessa'. Unlike 'den här', formal 'denna/detta/dessa' is followed by the INDEFINITE form of the noun: 'denna bok', 'detta hus', 'dessa böcker'."
+    ],
+    "rules": [
+      {
+        "heading": "Everyday vs formal demonstratives",
+        "table": {
+          "headers": ["Meaning", "en-word", "ett-word", "Plural", "Noun form"],
+          "rows": [
+            ["this / these (everyday)", "den här", "det här", "de här (dom här)", "Definite (boken, huset, böckerna)"],
+            ["that / those (everyday)", "den där", "det där", "de där (dom där)", "Definite (boken, huset, böckerna)"],
+            ["this / these (formal)", "denna", "detta", "dessa", "Indefinite (bok, hus, böcker)"]
+          ]
+        }
+      },
+      {
+        "heading": "With adjectives",
+        "bullets": [
+          "Put the adjective in the definite -a form between the demonstrative and the noun: den här stora boken, det där röda huset, de här nya skorna."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Den här kaffekoppen är min.", "en": "This coffee cup is mine.", "highlight": "Den här", "note": "en-word takes definite ending '-en'." },
+      { "sv": "Gillar du det där bordet?", "en": "Do you like that table?", "highlight": "det där", "note": "ett-word takes definite ending '-et'." },
+      { "sv": "De här skorna är bekväma.", "en": "These shoes are comfortable.", "highlight": "De här", "note": "Plural definite '-na'." },
+      { "sv": "Jag vill ha den här svarta jackan.", "en": "I want this black jacket.", "highlight": "den här svarta jackan", "note": "Definite adjective '-a' + definite noun." },
+      { "sv": "Detta problem måste lösas snabbt.", "en": "This problem must be solved quickly.", "highlight": "Detta problem", "note": "Formal 'detta' keeps noun indefinite." },
+      { "sv": "Dessa regler gäller alla.", "en": "These rules apply to everyone.", "highlight": "Dessa regler", "note": "Formal plural keeps noun indefinite." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Mixing definite endings with 'denna/detta/dessa'",
+        "wrong": "denna boken / detta huset",
+        "right": "denna bok / detta hus (or: den här boken / det här huset)",
+        "explanation": "Pick one system per phrase: everyday 'den här' takes a definite noun; formal 'denna' takes an indefinite noun."
+      },
+      {
+        "title": "Forgetting the definite ending after 'den här'",
+        "wrong": "den här bil",
+        "right": "den här bilen",
+        "explanation": "Standard Swedish requires the definite suffix on the noun after den/det/de här/där."
+      }
+    ],
+    "connections": [
+      { "targetId": "det-demonstratives", "type": "related", "reason": "Explores demonstratives as determiners alongside articles." },
+      { "targetId": "noun-definite-articles", "type": "builds_on", "reason": "Uses the same double-definiteness pattern (den + noun-en)." },
+      { "targetId": "adj-definiteness", "type": "related", "reason": "Adjectives take -a after demonstratives." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'this house' (ett hus) in everyday Swedish?",
+        "options": ["den här hus", "det här hus", "det här huset", "detta huset"],
+        "answerIndex": 2,
+        "explanation": "Everyday 'det här' pairs with the definite neuter noun 'huset'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in the formal demonstrative: '___ bok är mycket viktig.' (en bok)",
+        "acceptedAnswers": ["denna"],
+        "hint": "Formal equivalent of 'den här'.",
+        "explanation": "'Denna' is used with singular en-words in the indefinite form."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which phrase is correct?",
+        "options": ["de där äpple", "de där äpplena", "det där äpplena", "dessa äpplena"],
+        "answerIndex": 1,
+        "explanation": "Plural everyday demonstrative is 'de där' + plural definite 'äpplena'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Jag köper ___ här tröjan.' (en tröja)",
+        "acceptedAnswers": ["den"],
+        "hint": "Match 'en tröja'.",
+        "explanation": "'Tröja' is an en-word, so use 'den här tröjan'."
+      }
+    ],
+    "masteryCriteria": [
+      "I can form 'this/that/these/those' accurately for en-, ett-, and plural nouns.",
+      "I consistently use definite nouns after den/det/de här/där.",
+      "I recognize formal denna/detta/dessa and keep the following noun indefinite."
+    ]
+  },
+  {
+    "id": "pron-interrogative",
+    "categoryId": "cat-pronouns",
+    "order": 6,
+    "title": "Interrogative pronouns",
+    "tagline": "vem, vad, vilken, vems",
+    "shortSummary": "Interrogative pronouns are question words used to ask about people, things, choices, and owners. Some never change form (vem, vad, vems), while 'vilken/vilket/vilka' agrees with the noun it asks about.",
+    "fullExplanation": [
+      "The core Swedish question words are straightforward: 'vem' asks who (and 'vems' asks whose), 'vad' asks what, and 'vilken/vilket/vilka' asks which (or 'what kind of' in exclamations like 'Vilket fint väder!'). Unlike 'vem' and 'vad', 'vilken' changes for gender and number just like an adjective.",
+      "When a question word introduces an indirect question inside a subordinate clause (e.g., 'Jag vet inte vem som ringde'), Swedish adds 'som' immediately after the question word whenever it acts as the subject of the embedded clause."
+    ],
+    "rules": [
+      {
+        "heading": "Interrogative pronouns table",
+        "table": {
+          "headers": ["Swedish", "English", "Agreement", "Example"],
+          "rows": [
+            ["vem", "who / whom", "Invariable", "Vem kommer i kväll?"],
+            ["vems", "whose", "Invariable", "Vems jacka är det här?"],
+            ["vad", "what", "Invariable", "Vad gör du?"],
+            ["vad ... för (en)", "what kind of", "Follows noun", "Vad läser du för bok?"],
+            ["vilken", "which (en-word)", "Singular en", "Vilken buss går dit?"],
+            ["vilket", "which (ett-word)", "Singular ett", "Vilket tåg tar vi?"],
+            ["vilka", "which (plural)", "Plural", "Vilka skor vill du ha?"]
+          ]
+        }
+      },
+      {
+        "heading": "Indirect questions with 'som'",
+        "bullets": [
+          "Subject question word inside a bisats requires 'som': Jag vet inte vem som vann / vad som hände.",
+          "Object question word does NOT take 'som': Jag vet inte vem hon träffade."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Vem lagade middagen i går?", "en": "Who cooked dinner yesterday?", "highlight": "Vem", "note": "Asks about a person." },
+      { "sv": "Vems mobil ringer?", "en": "Whose phone is ringing?", "highlight": "Vems", "note": "Possessive question word." },
+      { "sv": "Vad betyder det här ordet?", "en": "What does this word mean?", "highlight": "Vad", "note": "Invariable." },
+      { "sv": "Vilken dag passar dig bäst?", "en": "Which day suits you best?", "highlight": "Vilken", "note": "'Dag' is an en-word." },
+      { "sv": "Vilket språk talar ni hemma?", "en": "Which language do you speak at home?", "highlight": "Vilket", "note": "'Språk' is an ett-word." },
+      { "sv": "Vet du vad som hände?", "en": "Do you know what happened?", "highlight": "vad som", "note": "'som' is mandatory in the indirect subject question." },
+      { "sv": "Vilken fin lägenhet du har!", "en": "What a nice apartment you have!", "highlight": "Vilken", "note": "Exclamation use of 'vilken'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Forgetting 'som' in indirect subject questions",
+        "wrong": "Jag vet inte vem kom.",
+        "right": "Jag vet inte vem som kom.",
+        "explanation": "When 'vem', 'vad', or 'vilken' is the subject of an embedded clause, Swedish requires 'som' immediately after it."
+      },
+      {
+        "title": "Not matching 'vilken' to gender",
+        "wrong": "Vilken hus bor du i?",
+        "right": "Vilket hus bor du i?",
+        "explanation": "'Hus' is an ett-word, so 'vilken' must become 'vilket'."
+      }
+    ],
+    "connections": [
+      { "targetId": "wo-inversion", "type": "related", "reason": "Direct questions place the verb right after the question word (V2)." },
+      { "targetId": "adv-indirect-speech", "type": "related", "reason": "Indirect questions follow subordinate clause order." },
+      { "targetId": "pron-relative", "type": "related", "reason": "Contrasts question words with relative 'som'." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Fill in 'which' for an ett-word: '___ bord ska vi välja?'",
+        "acceptedAnswers": ["vilket"],
+        "hint": "ett bord → ?",
+        "explanation": "'Bord' is an ett-word, so use 'vilket'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Complete: 'Jag vet inte ___ som tog min penna.' (who)",
+        "options": ["vem", "som", "vems", "vad"],
+        "answerIndex": 0,
+        "explanation": "'Vem' asks who, and 'som' marks it as the subject of the indirect question."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which question asks 'Whose keys are these?'",
+        "options": ["Vem nycklar är det här?", "Vilka nycklar är det här?", "Vems nycklar är det här?", "Vad nycklar är det här?"],
+        "answerIndex": 2,
+        "explanation": "'Vems' means 'whose' and never changes form."
+      },
+      {
+        "type": "fill",
+        "prompt": "Add the missing word in the indirect question: 'Undrar du vad ___ händer?'",
+        "acceptedAnswers": ["som"],
+        "hint": "Mandatory after a subject question word in a bisats.",
+        "explanation": "Use 'som' after 'vad' because 'vad' is the subject of 'händer'."
+      }
+    ],
+    "masteryCriteria": [
+      "I can choose vem, vems, vad, and vilken/vilket/vilka correctly.",
+      "I remember to add 'som' in indirect subject questions.",
+      "I can use 'vilken/vilket/vilka' in both questions and exclamations."
+    ]
+  },
+  {
+    "id": "pron-indefinite",
+    "categoryId": "cat-pronouns",
+    "order": 7,
+    "title": "Indefinite pronouns",
+    "tagline": "någon, ingen, man, alla",
+    "shortSummary": "Indefinite pronouns refer to unspecified people, things, or amounts: someone, no one, one/people in general, everything, or each. Many decline for en/ett/plural just like adjectives.",
+    "fullExplanation": [
+      "Swedish 'någon/något/några' means 'some/any' (someone, something, some/a few). Its negative counterpart 'ingen/inget/inga' means 'no/none' (no one, nothing, no plural items). Note an important word-order rule: 'ingen' can only be used cleanly in main clauses with a single verb; in subordinate clauses or with two verbs (modal + infinitive), Swedish uses 'inte någon/något/några' instead.",
+      "The pronoun 'man' is uniquely common in Swedish and means 'one / you / people in general' (Man ska tvätta händerna). Its object form is 'en' and its possessive form is 'ens' (Det får en att tänka på ens barndom). Other high-frequency indefinites include 'all/allt/alla' (all/everything/everyone), 'varje' (every), 'båda' (both), and 'annan/annat/andra' (other)."
+    ],
+    "rules": [
+      {
+        "heading": "Core indefinite pronouns",
+        "table": {
+          "headers": ["Meaning", "en-word / person", "ett-word / thing", "Plural"],
+          "rows": [
+            ["some / any", "någon (nån)", "något (nåt)", "några"],
+            ["no / none", "ingen", "inget", "inga"],
+            ["all / every / everyone", "all", "allt", "alla"],
+            ["other / another", "annan", "annat", "andra"],
+            ["each / every", "varje", "varje", "—"],
+            ["one / you (general)", "man (obj: en, poss: ens)", "—", "—"]
+          ]
+        }
+      },
+      {
+        "heading": "ingen vs inte någon",
+        "bullets": [
+          "Single verb in main clause → ingen: Jag har inga pengar.",
+          "Two verbs (modal/perfect) → inte någon: Jag kan inte hitta några nycklar. (NOT 'Jag kan hitta inga nycklar'.)",
+          "Subordinate clause (bisats) → inte någon: Jag vet att hon inte har något jobb."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Är det någon hemma?", "en": "Is anyone home?", "highlight": "någon", "note": "Used for unspecified person." },
+      { "sv": "Jag hörde något konstigt.", "en": "I heard something strange.", "highlight": "något", "note": "Neuter/unspecified thing." },
+      { "sv": "Hon har inga syskon.", "en": "She has no siblings.", "highlight": "inga", "note": "Single verb in main clause allows 'inga'." },
+      { "sv": "Vi har inte köpt några biljetter än.", "en": "We haven't bought any tickets yet.", "highlight": "inte ... några", "note": "Two verbs ('har köpt') require 'inte ... några'." },
+      { "sv": "Man lär sig mycket genom att läsa.", "en": "One learns / you learn a lot by reading.", "highlight": "Man", "note": "General impersonal subject." },
+      { "sv": "Alla var glada efter konserten.", "en": "Everyone was happy after the concert.", "highlight": "Alla", "note": "Plural meaning 'everyone'." },
+      { "sv": "Kan jag få en annan kopp?", "en": "Can I have another cup?", "highlight": "annan", "note": "Matches en-word 'kopp'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Using 'ingen' with two verbs",
+        "wrong": "Jag vill ha ingen kaka.",
+        "right": "Jag vill inte ha någon kaka.",
+        "explanation": "When there is an auxiliary or modal verb, split the negation into 'inte ... någon/något/några'."
+      },
+      {
+        "title": "Object form of 'man'",
+        "wrong": "Regnet gör man trött.",
+        "right": "Regnet gör en trött.",
+        "explanation": "Use 'man' only as the subject. As an object, switch to 'en'; as a possessive, switch to 'ens'."
+      }
+    ],
+    "connections": [
+      { "targetId": "det-quantifiers", "type": "related", "reason": "Quantity words overlap with indefinite pronouns before nouns." },
+      { "targetId": "wo-inte", "type": "related", "reason": "Choosing 'ingen' vs 'inte någon' interacts with sentence negation." },
+      { "targetId": "noun-gender", "type": "builds_on", "reason": "Uses en/ett/plural endings across någon, ingen, all, and annan." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "Choose the natural Swedish sentence with two verbs:",
+        "options": ["Jag har sett ingen.", "Jag har inte sett någon.", "Jag inte har sett ingen.", "Jag har sett inte någon."],
+        "answerIndex": 1,
+        "explanation": "With a two-verb construction ('har sett'), split the negation into 'inte ... någon'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in the object form of 'man': 'Det hjälper ___ att vila.'",
+        "acceptedAnswers": ["en"],
+        "hint": "Not 'man', not 'sig'.",
+        "explanation": "'En' is the object form of impersonal 'man'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Complete: 'Jag vill dricka ___ varmt.' (something)",
+        "options": ["någon", "något", "några", "ingen"],
+        "answerIndex": 1,
+        "explanation": "'Något' means 'something' and pairs with the neuter adjective 'varmt'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in 'no' before 'tid' (en tid): 'Jag har ___ tid i dag.'",
+        "acceptedAnswers": ["ingen"],
+        "hint": "Single verb in a main clause.",
+        "explanation": "'Tid' is an en-word, so use 'ingen'."
+      }
+    ],
+    "masteryCriteria": [
+      "I decline någon, ingen, all, and annan accurately for en, ett, and plural.",
+      "I split negation into 'inte ... någon' with two verbs and in subordinate clauses.",
+      "I can use 'man' as subject and 'en/ens' as object/possessive."
+    ]
+  }
+]

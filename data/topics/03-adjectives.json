@@ -1,0 +1,562 @@
+[
+  {
+    "id": "adj-agreement",
+    "categoryId": "cat-adjectives",
+    "order": 1,
+    "title": "Adjective agreement",
+    "tagline": "Matching en, ett, and plural",
+    "shortSummary": "In Swedish, adjectives change their ending to match the noun they describe. In indefinite and predicative positions, en-words take no ending, ett-words add -t, and plurals add -a.",
+    "fullExplanation": [
+      "Every regular Swedish adjective has three basic forms: the base form (en-word singular), the -t form (ett-word singular), and the -a form (all plurals, regardless of gender). This agreement applies both directly before the noun (en röd bil, ett rött hus, röda bilar) and after verbs like 'vara' or 'bli' (Bilen är röd, Huset är rött, Bilarna är röda).",
+      "A few adjectives follow tidy spelling rules when adding -t or -a: adjectives ending in -d often replace -d with -tt (röd → rött), those ending in unstressed -el/-en/-er drop the 'e' before -a (enkel → enkla, öppen → öppna), and a handful of adjectives never change at all (bra, gratis, kul, lagom, orange, rosa)."
+    ],
+    "rules": [
+      {
+        "heading": "Regular agreement table",
+        "table": {
+          "headers": ["Noun type", "Ending", "Before noun", "After 'är' (predicative)"],
+          "rows": [
+            ["en-word (sg.)", "Ø (base)", "en stor bil", "Bilen är stor."],
+            ["ett-word (sg.)", "-t", "ett stort hus", "Huset är stort."],
+            ["Plural (any gender)", "-a", "stora bilar / hus", "Bilarna är stora."]
+          ]
+        }
+      },
+      {
+        "heading": "Common spelling adjustments",
+        "bullets": [
+          "Single -d after long vowel → -tt: röd → rött, god → gott, bred → brett.",
+          "Ending in vowel → -tt: ny → nytt, fri → fritt, blå → blått.",
+          "Ending in -en/-el/-er → drop 'e' before -a: öppen → öppna, vacker → vackra.",
+          "Indeclinable (never change): bra, kul, lagom, gratis, extra, rosa, lila."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Vi köpte en ny soffa.", "en": "We bought a new sofa.", "highlight": "en ny soffa", "note": "en-word uses base form." },
+      { "sv": "Vi köpte ett nytt bord.", "en": "We bought a new table.", "highlight": "ett nytt bord", "note": "Vowel-final adjective doubles to -tt." },
+      { "sv": "De har nya stolar.", "en": "They have new chairs.", "highlight": "nya stolar", "note": "Plural takes -a." },
+      { "sv": "Vattnet är kallt i dag.", "en": "The water is cold today.", "highlight": "kallt", "note": "Predicative agreement with 'vattnet' (ett)." },
+      { "sv": "Fönstren är öppna.", "en": "The windows are open.", "highlight": "öppna", "note": "Drops 'e' before -a." },
+      { "sv": "Filmen var jättebra och böckerna var bra.", "en": "The movie was really good and the books were good.", "highlight": "bra", "note": "'Bra' never changes form." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Forgetting -t after 'det är ...'",
+        "wrong": "Det är kall i dag.",
+        "right": "Det är kallt i dag.",
+        "explanation": "When 'det' is a general dummy subject ('It is cold / nice / fun'), the adjective takes the neuter -t form."
+      },
+      {
+        "title": "Adding endings to indeclinable adjectives",
+        "wrong": "ett brat svar / två braa böcker",
+        "right": "ett bra svar / två bra böcker",
+        "explanation": "Words like bra, kul, lagom, gratis, and rosa never add -t or -a."
+      }
+    ],
+    "connections": [
+      { "targetId": "noun-gender", "type": "builds_on", "reason": "Requires knowing en vs ett for every noun." },
+      { "targetId": "adj-definiteness", "type": "related", "reason": "Definite nouns always use the -a form, even in singular." },
+      { "targetId": "adv-vs-adj", "type": "related", "reason": "The -t form of an adjective doubles as a manner adverb." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Inflect 'grön' for 'ett äpple': 'ett ___ äpple'",
+        "acceptedAnswers": ["grönt"],
+        "hint": "ett-word takes -t.",
+        "explanation": "ett grönt äpple."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Complete: 'Böckerna är ___.' (interesting / intressant)",
+        "options": ["intressant", "intressanta", "intressantt", "intressanten"],
+        "answerIndex": 1,
+        "explanation": "Plural subjects take the -a form: intressanta."
+      },
+      {
+        "type": "fill",
+        "prompt": "Inflect 'ny' for 'ett jobb': 'Det är ett ___ jobb.'",
+        "acceptedAnswers": ["nytt"],
+        "hint": "Ends in a stressed vowel → double t.",
+        "explanation": "ny → nytt."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sentence is correct?",
+        "options": ["Huset är brat.", "Det är viktig att vila.", "Fönstret är rött.", "Barnen är snäll."],
+        "answerIndex": 2,
+        "explanation": "'Fönster' is an ett-word, and 'röd' becomes 'rött'."
+      }
+    ],
+    "masteryCriteria": [
+      "I add Ø, -t, and -a accurately in both attributive and predicative positions.",
+      "I remember the -t form after dummy 'det är'.",
+      "I know common spelling rules (-d → -tt, -el/-en/-er drop 'e') and indeclinables like bra."
+    ]
+  },
+  {
+    "id": "adj-definiteness",
+    "categoryId": "cat-adjectives",
+    "order": 2,
+    "title": "Indefinite vs definite (-a)",
+    "tagline": "When every adjective takes -a",
+    "shortSummary": "Whenever a noun is definite—after den/det/de, possessives, demonstratives, or genitives—the adjective sitting in front of it takes the definite ending -a, regardless of whether the noun is en, ett, or plural.",
+    "fullExplanation": [
+      "The definite form of an adjective is wonderfully simple: just add '-a' (the same form as plural!). It applies after front articles (den röda bilen, det röda huset), possessives (min röda bil, mitt röda hus), genitives (Annas röda bil), and demonstratives (den här röda bilen, denna röda bil).",
+      "Crucially, this rule only applies when the adjective stands BEFORE the noun (attributive). After 'är' or 'bli' (predicative), the adjective ignores definiteness and still matches gender/number: 'Den röda bilen är snabb' (NOT 'snabba'), 'Det röda huset är stort' (NOT 'storta')."
+    ],
+    "rules": [
+      {
+        "heading": "Indefinite vs definite adjective triggers",
+        "table": {
+          "headers": ["Trigger before adjective", "en-word", "ett-word", "Plural"],
+          "rows": [
+            ["en / ett / Ø (indefinite)", "en stor bil", "ett stort hus", "stora bilar"],
+            ["den / det / de (definite)", "den stora bilen", "det stora huset", "de stora bilarna"],
+            ["possessive (min, din, sin…)", "min stora bil", "mitt stora hus", "mina stora bilar"],
+            ["genitive (Eriks, mammas…)", "Eriks stora bil", "Eriks stora hus", "Eriks stora bilar"],
+            ["den här / denna", "den här stora bilen", "det här stora huset", "de här stora bilarna"]
+          ]
+        }
+      },
+      {
+        "heading": "Masculine -e exception (optional)",
+        "bullets": [
+          "For clearly masculine singular people, you may see '-e' in writing or fixed expressions: 'den gamle mannen', 'kära/käre Erik'. Using '-a' is also widely accepted."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Jag gillar den gula tröjan.", "en": "I like the yellow sweater.", "highlight": "den gula tröjan", "note": "Double definiteness + -a adjective." },
+      { "sv": "Var är mitt nya paraply?", "en": "Where is my new umbrella?", "highlight": "mitt nya paraply", "note": "Possessive triggers -a, noun stays indefinite." },
+      { "sv": "Annas lilla katt sover.", "en": "Anna's little cat is sleeping.", "highlight": "Annas lilla katt", "note": "Genitive triggers definite adjective ('lilla')." },
+      { "sv": "Det gamla huset är kallt.", "en": "The old house is cold.", "highlight": "gamla ... kallt", "note": "Before noun: -a. After 'är': matches 'ett' (-t)." },
+      { "sv": "Den här långa vintern tog aldrig slut.", "en": "This long winter never ended.", "highlight": "långa", "note": "Demonstrative triggers -a." },
+      { "sv": "De goda kakorna försvann snabbt.", "en": "The tasty cookies disappeared quickly.", "highlight": "De goda kakorna", "note": "Plural definite." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Using -t after a possessive or genitive",
+        "wrong": "mitt nytt hus / Eriks stort bord",
+        "right": "mitt nya hus / Eriks stora bord",
+        "explanation": "Possessives and genitives make the noun phrase definite, so the adjective must take '-a'."
+      },
+      {
+        "title": "Using -a after 'är' for a singular noun",
+        "wrong": "Den röda bilen är snabba.",
+        "right": "Den röda bilen är snabb.",
+        "explanation": "Only attributive adjectives (before the noun) switch to definite '-a'."
+      }
+    ],
+    "connections": [
+      { "targetId": "noun-definite-articles", "type": "builds_on", "reason": "Part of Swedish double definiteness." },
+      { "targetId": "pron-possessive", "type": "related", "reason": "Possessives trigger the -a adjective while keeping the noun indefinite." },
+      { "targetId": "adj-position", "type": "related", "reason": "Clarifies attributive vs predicative endings." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Complete with the right form of 'stor': 'Jag älskar mitt ___ rum.'",
+        "acceptedAnswers": ["stora"],
+        "hint": "After a possessive, always use the definite form.",
+        "explanation": "Possessive 'mitt' triggers definite '-a': mitt stora rum."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the right form: 'Det ___ bordet är ___.' (röd / dyr)",
+        "options": ["rött / dyrt", "röda / dyrt", "röda / dyra", "röd / dyr"],
+        "answerIndex": 1,
+        "explanation": "Before noun: definite 'röda'. After 'är': predicative neuter 'dyrt'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete with 'ny': 'Kalles ___ jacka är blå.'",
+        "acceptedAnswers": ["nya"],
+        "hint": "Genitive 'Kalles' makes the phrase definite.",
+        "explanation": "Kalles nya jacka."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which phrase is correct?",
+        "options": ["den ny bilen", "min nytt hus", "den nya bilen", "de nya bil"],
+        "answerIndex": 2,
+        "explanation": "den + nya + bilen (double definiteness)."
+      }
+    ],
+    "masteryCriteria": [
+      "I switch adjectives to '-a' after den/det/de, possessives, genitives, and demonstratives.",
+      "I remember to switch back to Ø/-t/-a in predicative position after 'är/bli'.",
+      "I keep the noun indefinite after possessives and genitives (min nya bil, not min nya bilen)."
+    ]
+  },
+  {
+    "id": "adj-comparison",
+    "categoryId": "cat-adjectives",
+    "order": 3,
+    "title": "Comparison",
+    "tagline": "Comparative & superlative forms",
+    "shortSummary": "Swedish compares adjectives in two ways: most short adjectives add -are / -ast (snabb, snabbare, snabbast), while longer adjectives and participles use 'mer / mest'. The comparative form never changes for gender or number.",
+    "fullExplanation": [
+      "The comparative ending '-are' is completely invariable—you say 'en snabbare bil', 'ett snabbare tåg', and 'snabbare bilar'. Use 'än' (than) when comparing two things: 'Kaffe är varmare än te.'",
+      "The superlative has two forms: predicative ('-ast', invariable: 'Bilen är snabbast') and attributive definite ('-aste', used before a noun with den/det/de: 'den snabbaste bilen'). For long adjectives (3+ syllables, words ending in -isk, -ad, -ande, or indeclinables like 'intresserad'), use 'mer' and 'mest' instead."
+    ],
+    "rules": [
+      {
+        "heading": "Regular comparison patterns",
+        "table": {
+          "headers": ["Type", "Base", "Comparative", "Superlative (pred.)", "Superlative (def.)"],
+          "rows": [
+            ["Regular", "snabb (fast)", "snabbare", "snabbast", "den snabbaste"],
+            ["Drop -e in -el/-er/-en", "vacker (pretty)", "vackrare", "vackrast", "den vackraste"],
+            ["With mer / mest", "intressant", "mer intressant", "mest intressant", "den mest intressanta"],
+            ["Participle (-ad/-ande)", "spännande", "mer spännande", "mest spännande", "den mest spännande"]
+          ]
+        }
+      },
+      {
+        "heading": "Comparing equality",
+        "bullets": [
+          "lika ... som = as ... as: 'Han är lika lång som sin syster.'",
+          "ju ... desto = the ... the: 'Ju mer jag övar, desto lättare blir det.'"
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Tåget är snabbare än bussen.", "en": "The train is faster than the bus.", "highlight": "snabbare än", "note": "Comparative + 'än'." },
+      { "sv": "Det här är den snabbaste vägen.", "en": "This is the fastest way.", "highlight": "den snabbaste", "note": "Definite superlative adds -e." },
+      { "sv": "Hon är bäst i laget.", "en": "She is best on the team.", "highlight": "bäst", "note": "Predicative superlative without noun." },
+      { "sv": "Boken är mer intressant än filmen.", "en": "The book is more interesting than the movie.", "highlight": "mer intressant", "note": "Long adjective uses 'mer'." },
+      { "sv": "Sverige är lika vackert på vintern.", "en": "Sweden is just as pretty in winter.", "highlight": "lika vackert", "note": "Equality comparison." },
+      { "sv": "Han köpte ett större och dyrare hus.", "en": "He bought a bigger and more expensive house.", "highlight": "större ... dyrare", "note": "Comparatives never add -t." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Adding -t to comparatives",
+        "wrong": "ett snabbaret tåg",
+        "right": "ett snabbare tåg",
+        "explanation": "Comparatives ending in -are (or irregular -re) never inflect for gender or number."
+      },
+      {
+        "title": "Using 'som' instead of 'än'",
+        "wrong": "Hon är längre som jag.",
+        "right": "Hon är längre än jag.",
+        "explanation": "Use 'än' for 'than' and 'som' for 'as' (lika lång som)."
+      }
+    ],
+    "connections": [
+      { "targetId": "adj-irregular", "type": "related", "reason": "Covers irregular comparatives like bra/bättre/bäst and stor/större/störst." },
+      { "targetId": "adv-types", "type": "related", "reason": "Adverbs derived from adjectives compare the same way." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Write the comparative of 'billig' (cheap):",
+        "acceptedAnswers": ["billigare"],
+        "hint": "Regular -are ending.",
+        "explanation": "billig → billigare → billigast."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'the most interesting book'?",
+        "options": ["den intressantaste boken", "den mest intressanta boken", "den mer intressant boken", "mest intressant boken"],
+        "answerIndex": 1,
+        "explanation": "Long adjectives like 'intressant' use 'mer/mest' plus definite '-a'."
+      },
+      {
+        "type": "fill",
+        "prompt": "Fill in 'than': 'Kaffe är varmare ___ te.'",
+        "acceptedAnswers": ["än"],
+        "hint": "Not 'som'.",
+        "explanation": "Comparative phrases use 'än'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Complete: 'Det här är ett ___ problem.' (more difficult / svår)",
+        "options": ["svårare", "svåraret", "svårast", "mer svår"],
+        "answerIndex": 0,
+        "explanation": "Comparatives never add -t for ett-words."
+      }
+    ],
+    "masteryCriteria": [
+      "I know when to add -are/-ast versus using mer/mest.",
+      "I use -ast after 'är' and -aste before definite nouns.",
+      "I use 'än' for inequality and 'lika ... som' for equality."
+    ]
+  },
+  {
+    "id": "adj-irregular",
+    "categoryId": "cat-adjectives",
+    "order": 4,
+    "title": "Irregular adjectives",
+    "tagline": "bra, liten, gammal, stor",
+    "shortSummary": "A core handful of everyday Swedish adjectives—bra, dålig, liten, gammal, stor, ung, lång, låg—change their vowel or stem completely in comparison, and 'liten' even has special singular/plural forms.",
+    "fullExplanation": [
+      "The single most important irregular adjective is 'liten' (small): en liten bil, ett litet hus, den lilla bilen (definite singular!), and SMÅ bilar (plural!). Many learners say 'litna', which does not exist—always switch to 'små' in the plural.",
+      "For comparisons, learn the high-frequency irregular triples together as chants: bra – bättre – bäst, dålig – sämre – sämst, stor – större – störst, liten – mindre – minst, gammal – äldre – äldst."
+    ],
+    "rules": [
+      {
+        "heading": "Irregular comparison table",
+        "table": {
+          "headers": ["Base", "Comparative", "Superlative (pred.)", "Superlative (def.)"],
+          "rows": [
+            ["bra (good)", "bättre", "bäst", "den bästa"],
+            ["dålig (bad)", "sämre / värre", "sämst / värst", "den sämsta / värsta"],
+            ["liten (small)", "mindre", "minst", "den minsta"],
+            ["stor (big)", "större", "störst", "den största"],
+            ["gammal (old)", "äldre", "äldst", "den äldsta"],
+            ["ung (young)", "yngre", "yngst", "den yngsta"],
+            ["lång (long/tall)", "längre", "längst", "den längsta"],
+            ["låg (low)", "lägre", "lägst", "den lägsta"],
+            ["tung (heavy)", "tyngre", "tyngst", "den tyngsta"],
+            ["många (many)", "fler", "flest", "de flesta"],
+            ["mycket (much)", "mer", "mest", "det mesta"]
+          ]
+        }
+      },
+      {
+        "heading": "All forms of 'liten'",
+        "bullets": [
+          "Singular indefinite: en liten hund · ett litet barn.",
+          "Singular definite: den lilla hunden · det lilla barnet · min lilla hund.",
+          "Plural (indefinite & definite): små hundar · de små hundarna."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "De har en liten lägenhet och två små katter.", "en": "They have a small apartment and two small cats.", "highlight": "liten ... små", "note": "'Små' is the plural of 'liten'." },
+      { "sv": "Min lilla syster bor i Lund.", "en": "My little sister lives in Lund.", "highlight": "lilla", "note": "Definite singular of 'liten' is 'lilla'." },
+      { "sv": "I dag mår jag mycket bättre.", "en": "Today I feel much better.", "highlight": "bättre", "note": "Irregular comparative of 'bra'." },
+      { "sv": "Han är min äldsta vän.", "en": "He is my oldest friend.", "highlight": "äldsta", "note": "From 'gammal'." },
+      { "sv": "Stockholm är större än Göteborg.", "en": "Stockholm is bigger than Gothenburg.", "highlight": "större", "note": "Vowel shifts o → ö." },
+      { "sv": "Vädret blev värre på kvällen.", "en": "The weather got worse in the evening.", "highlight": "värre", "note": "'Värre' means worse (bad situation getting worse); 'sämre' means lower quality." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Plural of 'liten'",
+        "wrong": "två litna äpplen",
+        "right": "två små äpplen",
+        "explanation": "'Liten' changes completely to 'små' in the plural."
+      },
+      {
+        "title": "'Sämre' vs 'värre'",
+        "explanation": "'Sämre' compares lower quality (kaffet är sämre här). 'Värre' means worse when something bad escalates (det blåser värre nu, en värre förkylning)."
+      }
+    ],
+    "connections": [
+      { "targetId": "adj-comparison", "type": "builds_on", "reason": "Extends regular comparison with high-frequency exceptions." },
+      { "targetId": "adj-agreement", "type": "builds_on", "reason": "'Liten' is the most irregular agreement adjective." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Write the plural form of 'liten': 'Vi köpte tre ___ glas.'",
+        "acceptedAnswers": ["små"],
+        "hint": "Completely different word from 'liten'.",
+        "explanation": "Plural of 'liten' is always 'små'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What are the comparison forms of 'gammal'?",
+        "options": ["gamlare, gamlast", "äldre, äldst", "gammalare, gammast", "yngre, yngst"],
+        "answerIndex": 1,
+        "explanation": "gammal → äldre → äldst."
+      },
+      {
+        "type": "fill",
+        "prompt": "Write the comparative of 'bra': 'Den här filmen är ___.'",
+        "acceptedAnswers": ["bättre"],
+        "hint": "bra → ? → bäst",
+        "explanation": "bra → bättre → bäst."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the right phrase for 'my little brother':",
+        "options": ["min liten bror", "min små bror", "min lilla bror", "min litet bror"],
+        "answerIndex": 2,
+        "explanation": "Definite singular of 'liten' is 'lilla' (or 'lille' for masculine)."
+      }
+    ],
+    "masteryCriteria": [
+      "I use liten/litet/lilla/små accurately.",
+      "I know the irregular comparatives for bra, dålig, stor, liten, gammal, ung, lång, and tung.",
+      "I distinguish 'sämre' (lower quality) from 'värre' (more severe)."
+    ]
+  },
+  {
+    "id": "adj-as-nouns",
+    "categoryId": "cat-adjectives",
+    "order": 5,
+    "title": "Adjectives used as nouns",
+    "tagline": "de unga, det bästa, en äldre",
+    "shortSummary": "Swedish lets adjectives stand alone as nouns—for example 'de unga' (the young), 'det bästa' (the best thing), or 'den röda' (the red one)—without adding an extra word like 'one' or 'people'.",
+    "fullExplanation": [
+      "In English you often have to insert 'one', 'ones', 'people', or 'thing' after an adjective ('the red one', 'the rich', 'the best thing'). In Swedish, you simply keep the article and the definite adjective: 'den röda' (the red one, en-word), 'det röda' (the red one, ett-word), 'de rika' (the rich people).",
+      "Neuter 'det' + definite adjective refers to an abstract idea or 'the ... thing': 'det viktiga' (the important thing), 'det bästa' (the best part), 'det svåra' (the hard part). And with 'något' (something), use the indefinite neuter '-t' form: 'något gott' (something tasty), 'något nytt' (something new)."
+    ],
+    "rules": [
+      {
+        "heading": "Standalone adjective patterns",
+        "table": {
+          "headers": ["Pattern", "Swedish", "English"],
+          "rows": [
+            ["den + adj-a", "den nya", "the new one (en-word)"],
+            ["det + adj-a", "det nya", "the new one (ett-word) / the new thing"],
+            ["de + adj-a", "de unga / de äldre", "young people / the elderly"],
+            ["något + adj-t", "något gott / något nytt", "something tasty / something new"],
+            ["det + superlative-a", "det bästa med sommaren", "the best thing about summer"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Vilken jacka gillar du? Den svarta.", "en": "Which jacket do you like? The black one.", "highlight": "Den svarta", "note": "No word for 'one' needed." },
+      { "sv": "Det viktiga är att vi försöker.", "en": "The important thing is that we try.", "highlight": "Det viktiga", "note": "Abstract idea uses 'det + -a'." },
+      { "sv": "De äldre får sitta först.", "en": "The elderly get to sit first.", "highlight": "De äldre", "note": "Plural group of people." },
+      { "sv": "Jag vill äta något varmt.", "en": "I want to eat something warm.", "highlight": "något varmt", "note": "Indefinite neuter takes -t." },
+      { "sv": "Det bästa med resan var maten.", "en": "The best thing about the trip was the food.", "highlight": "Det bästa", "note": "Superlative as noun." },
+      { "sv": "De gamla minns den här tiden.", "en": "Old people remember this time.", "highlight": "De gamla", "note": "Group of people." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Translating English 'one' literally",
+        "wrong": "Jag tar den röda en.",
+        "right": "Jag tar den röda.",
+        "explanation": "Never add 'en/ett' to mean 'one' after an adjective."
+      },
+      {
+        "title": "Using -a after 'något'",
+        "wrong": "något goda / något nya",
+        "right": "något gott / något nytt",
+        "explanation": "'Något' is indefinite neuter, so the adjective takes '-t', not '-a'."
+      }
+    ],
+    "connections": [
+      { "targetId": "adj-definiteness", "type": "builds_on", "reason": "Uses the exact same den/det/de + -a pattern with the noun omitted." },
+      { "targetId": "pron-indefinite", "type": "related", "reason": "Pairs with 'något' and 'inget' + neuter -t adjectives." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'the blue one' (referring to 'en tröja')?",
+        "options": ["den blåa en", "den blåa", "det blåa", "blå en"],
+        "answerIndex": 1,
+        "explanation": "'Tröja' is an en-word, and Swedish drops 'one': den blåa (or den blå)."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Jag vill ha något ___.' (new / ny)",
+        "acceptedAnswers": ["nytt"],
+        "hint": "Neuter indefinite after 'något'.",
+        "explanation": "något + nytt."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does 'det svåra' mean?",
+        "options": ["the difficult ones", "the difficult thing / the hard part", "difficultly", "a difficult word"],
+        "answerIndex": 1,
+        "explanation": "'Det' + definite adjective expresses an abstract concept."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: '___ unga gillar den här musiken.' (young people)",
+        "acceptedAnswers": ["de"],
+        "hint": "Plural definite article.",
+        "explanation": "'De unga' = young people / the young."
+      }
+    ],
+    "masteryCriteria": [
+      "I omit 'one/thing' when translating phrases like 'den röda' and 'det bästa'.",
+      "I use 'de + -a' for groups of people.",
+      "I use the '-t' form after 'något/inget/allt'."
+    ]
+  },
+  {
+    "id": "adj-position",
+    "categoryId": "cat-adjectives",
+    "order": 6,
+    "title": "Adjective position",
+    "tagline": "Before noun vs after verb",
+    "shortSummary": "Swedish adjectives sit in two main positions: attributive (right before the noun, where definiteness triggers -a) and predicative (after linking verbs like vara, bli, and verka, where they match gender and number directly).",
+    "fullExplanation": [
+      "In attributive position (en kall dag, den kalla dagen), the adjective belongs tightly inside the noun phrase and responds to whether the noun is definite or indefinite. In predicative position (Dagen är kall, Den kalla dagen blir kallare), the adjective describes the subject across a linking verb such as 'vara' (be), 'bli' (become), 'verka' (seem), or 'känna sig' (feel).",
+      "Sometimes an adjective also follows an object (resultative/objective predicative): 'Jag målade huset rött' (I painted the house red). Notice that it still agrees with the noun it describes ('huset' → rött)."
+    ],
+    "rules": [
+      {
+        "heading": "Attributive vs predicative position",
+        "table": {
+          "headers": ["Position", "Location", "Definite noun effect?", "Example"],
+          "rows": [
+            ["Attributive (indef.)", "Before indefinite noun", "No (Ø / -t / -a)", "ett stort hus"],
+            ["Attributive (def.)", "Before definite noun", "Yes (always -a)", "det stora huset"],
+            ["Predicative (subject)", "After vara/bli/verka", "No (Ø / -t / -a)", "Det stora huset är kallt."],
+            ["Predicative (object)", "After verb + object", "No (Ø / -t / -a)", "Vi gjorde rummen fina."]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "En trevlig kväll väntar oss.", "en": "A pleasant evening awaits us.", "highlight": "En trevlig kväll", "note": "Attributive indefinite." },
+      { "sv": "Den trevliga kvällen tog slut snabbt.", "en": "The pleasant evening ended quickly.", "highlight": "Den trevliga kvällen", "note": "Attributive definite takes -a." },
+      { "sv": "Kvällen var mycket trevlig.", "en": "The evening was very pleasant.", "highlight": "trevlig", "note": "Predicative ignores definiteness." },
+      { "sv": "Hon blev glad över presenten.", "en": "She became happy about the gift.", "highlight": "glad", "note": "Predicative after 'bli'." },
+      { "sv": "De målade väggarna vita.", "en": "They painted the walls white.", "highlight": "vita", "note": "Object predicative agrees with 'väggarna' (pl.)." },
+      { "sv": "Det verkar svårt i början.", "en": "It seems hard at first.", "highlight": "svårt", "note": "Neuter -t after dummy 'det' + 'verka'." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Carrying '-a' into predicative position",
+        "wrong": "Den nya bilen var dyra.",
+        "right": "Den nya bilen var dyr.",
+        "explanation": "After 'var/är/bli', check only gender and number of the subject ('bilen' = singular en → dyr)."
+      },
+      {
+        "title": "Matching object predicative to the subject instead of the object",
+        "wrong": "Jag målade huset glad / röda.",
+        "right": "Jag målade huset rött.",
+        "explanation": "Agree with the noun the adjective actually describes ('huset' → ett → rött)."
+      }
+    ],
+    "connections": [
+      { "targetId": "adj-agreement", "type": "builds_on", "reason": "Applies Ø/-t/-a agreement rules in both slots." },
+      { "targetId": "adj-definiteness", "type": "builds_on", "reason": "Shows why definiteness only changes attributive adjectives." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "In 'Den gamla stolen är ___', which form of 'trasig' fits?",
+        "options": ["trasig", "trasiga", "trasigt", "trasigen"],
+        "answerIndex": 0,
+        "explanation": "Predicative position ignores 'Den gamla'—it just matches 'stolen' (en-word sg.)."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Jag målade dörren ___.' (röd / red)",
+        "acceptedAnswers": ["röd"],
+        "hint": "'Dörren' is an en-word.",
+        "explanation": "Object predicative agrees with 'dörren' (en-word sg.): röd."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: 'Vi gjorde köket ___.' (fin / nice)",
+        "acceptedAnswers": ["fint"],
+        "hint": "'Köket' is an ett-word.",
+        "explanation": "Object predicative agrees with 'köket' (ett-word sg.): fint."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sentence has an attributive definite adjective?",
+        "options": ["Huset är gammalt.", "Det är ett gammalt hus.", "Det gamla huset är fint.", "De målade husen vita."],
+        "answerIndex": 2,
+        "explanation": "'gamla' sits before the definite noun 'huset'."
+      }
+    ],
+    "masteryCriteria": [
+      "I can tell attributive from predicative adjective positions.",
+      "I only apply definite '-a' in attributive position.",
+      "I make object predicatives agree with the object they describe."
+    ]
+  }
+]

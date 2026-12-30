@@ -1,0 +1,255 @@
+[
+  {
+    "id": "det-articles",
+    "categoryId": "cat-determiners",
+    "order": 1,
+    "title": "Articles (indefinite & definite)",
+    "tagline": "en, ett, -en/-et, den/det/de",
+    "shortSummary": "Swedish articles introduce whether a noun is new/unspecified (en, ett) or specific/known (-en/-et suffix, plus front article den/det/de when an adjective is present). In several everyday cases—like professions and religions—Swedish drops 'en/ett' completely.",
+    "fullExplanation": [
+      "Think of articles as a quick lens before a noun: indefinite singular uses 'en' (en bok) or 'ett' (ett hus), while indefinite plural uses NO article (böcker, hus). Definite singular adds '-en/-et' directly to the noun (boken, huset), and definite plural adds '-na/-a/-en' (böckerna, husen). Add a front article (den/det/de) only when an adjective stands before a definite noun.",
+      "A super common difference from English: Swedish drops 'en/ett' before unmodified professions, nationalities, and religions after 'är/blir': 'Hon är läkare' (She is a doctor), 'Han är svensk' (He is a Swede). Add the article back only if you add an adjective: 'Hon är en duktig läkare.'"
+    ],
+    "rules": [
+      {
+        "heading": "Complete article matrix",
+        "table": {
+          "headers": ["Form", "en-word", "ett-word", "Plural"],
+          "rows": [
+            ["Indefinite (noun alone)", "en stol", "ett bord", "stolar / bord"],
+            ["Indefinite (+ adjective)", "en ny stol", "ett nytt bord", "nya stolar / bord"],
+            ["Definite (noun alone)", "stolen", "bordet", "stolarna / borden"],
+            ["Definite (+ adjective)", "den nya stolen", "det nya bordet", "de nya stolarna / borden"]
+          ]
+        }
+      },
+      {
+        "heading": "Where Swedish drops 'en/ett'",
+        "bullets": [
+          "Unmodified professions: Jag är lärare. Hon blev ingenjör.",
+          "Nationalities & religions: Han är norrman. Hon är buddhist.",
+          "General transport/media idioms: åka buss, titta på teve, ha bil."
+        ]
+      }
+    ],
+    "examples": [
+      { "sv": "Min syster är arkitekt.", "en": "My sister is an architect.", "highlight": "är arkitekt", "note": "No 'en' before unmodified profession." },
+      { "sv": "Min syster är en kreativ arkitekt.", "en": "My sister is a creative architect.", "highlight": "en kreativ arkitekt", "note": "Adjective brings 'en' back." },
+      { "sv": "Jag köpte en ny stol. Den nya stolen är skön.", "en": "I bought a new chair. The new chair is comfortable.", "highlight": "en ny ... Den nya stolen", "note": "Indefinite → double definite." },
+      { "sv": "Vi åker buss till jobbet.", "en": "We take the bus to work.", "highlight": "åker buss", "note": "General activity drops article." },
+      { "sv": "Det står ett glas på bordet.", "en": "There is a glass on the table.", "highlight": "ett glas ... bordet", "note": "New indefinite vs known definite." },
+      { "sv": "De gamla träden tappar löven.", "en": "The old trees are losing their leaves.", "highlight": "De gamla träden", "note": "Plural double definiteness." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Adding 'en' before a plain profession",
+        "wrong": "Jag är en student. / Hon är en läkare.",
+        "right": "Jag är student. / Hon är läkare.",
+        "explanation": "Swedish omits 'en/ett' after 'vara/bli' with unmodified professions and nationalities."
+      },
+      {
+        "title": "Forgetting to restore 'en/ett' when adding an adjective",
+        "wrong": "Hon är bra lärare.",
+        "right": "Hon är en bra lärare.",
+        "explanation": "As soon as an adjective modifies the profession or nationality, bring the indefinite article back."
+      }
+    ],
+    "connections": [
+      { "targetId": "noun-definite-articles", "type": "related", "reason": "Deep dive into single vs double definiteness." },
+      { "targetId": "noun-gender", "type": "builds_on", "reason": "en vs ett drives every article choice." },
+      { "targetId": "adj-definiteness", "type": "related", "reason": "Front articles pair with definite -a adjectives." }
+    ],
+    "practice": [
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'He is a teacher'?",
+        "options": ["Han är en lärare.", "Han är lärare.", "Han är läraren.", "Han är ett lärare."],
+        "answerIndex": 1,
+        "explanation": "Drop 'en' before an unmodified profession."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'He is a good teacher'?",
+        "options": ["Han är bra lärare.", "Han är en bra lärare.", "Han är den bra lärare.", "Han är ett bra lärare."],
+        "answerIndex": 1,
+        "explanation": "When an adjective modifies the profession, bring 'en' back."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete double definiteness: '___ nya bilen är röd.' (en bil)",
+        "acceptedAnswers": ["den"],
+        "hint": "en-word front article.",
+        "explanation": "den nya bilen."
+      }
+    ],
+    "masteryCriteria": [
+      "I omit 'en/ett' before unmodified professions and nationalities.",
+      "I use the full indefinite and definite article matrix confidently.",
+      "I restore 'en/ett' when modifying a profession with an adjective."
+    ]
+  },
+  {
+    "id": "det-demonstratives",
+    "categoryId": "cat-determiners",
+    "order": 2,
+    "title": "Demonstrative determiners",
+    "tagline": "den här vs denna, sådan",
+    "shortSummary": "Placed before nouns, demonstrative determiners narrow down exactly which item you mean: den här/där (this/that), denna/detta/dessa (formal this/these), and sådan/sådant/sådana (such a / that kind of).",
+    "fullExplanation": [
+      "As a determiner before a noun, everyday 'den här / det här / de här' and 'den där / det där / de där' ALWAYS take a DEFINITE noun (den här boken). Formal 'denna / detta / dessa' ALWAYS takes an INDEFINITE noun (denna bok).",
+      "Also super useful in speech is 'sådan / sådant / sådana' (spoken: sån / sånt / såna), meaning 'such a / that kind of'. Unlike 'den här', 'sådan' takes an indefinite article and an indefinite noun: 'en sådan bil', 'ett sådant hus', 'sådana böcker'."
+    ],
+    "rules": [
+      {
+        "heading": "Demonstrative determiner patterns",
+        "table": {
+          "headers": ["Determiner", "en-word", "ett-word", "Plural", "Noun form"],
+          "rows": [
+            ["this / these (spoken)", "den här boken", "det här huset", "de här böckerna", "Definite"],
+            ["that / those (spoken)", "den där boken", "det där huset", "de där böckerna", "Definite"],
+            ["this / these (formal)", "denna bok", "detta hus", "dessa böcker", "Indefinite"],
+            ["such a / that kind", "en sådan bok", "ett sådant hus", "sådana böcker", "Indefinite"]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Den här stolen är ledig.", "en": "This chair is free.", "highlight": "Den här stolen", "note": "Definite noun." },
+      { "sv": "Jag vill ha en sådan väska!", "en": "I want a bag like that!", "highlight": "en sådan väska", "note": "en + sådan + indefinite noun." },
+      { "sv": "Det var ett sådant fint väder.", "en": "It was such nice weather.", "highlight": "ett sådant", "note": "ett-word takes 'sådant'." },
+      { "sv": "Sådana misstag händer alla.", "en": "Such mistakes happen to everyone.", "highlight": "Sådana misstag", "note": "Plural takes 'sådana'." },
+      { "sv": "Detta beslut fattades i går.", "en": "This decision was made yesterday.", "highlight": "Detta beslut", "note": "Formal 'detta' + indefinite noun." },
+      { "sv": "Känner du de där människorna?", "en": "Do you know those people?", "highlight": "de där människorna", "note": "Plural definite." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Forgetting agreement on 'sådan'",
+        "wrong": "ett sådan hus / en sådant bil",
+        "right": "ett sådant hus / en sådan bil",
+        "explanation": "'Sådan' declines just like an adjective: sådan (en), sådant (ett), sådana (plural)."
+      },
+      {
+        "title": "Mixing up noun definiteness between 'den här' and 'denna'",
+        "wrong": "denna boken / den här bok",
+        "right": "denna bok / den här boken",
+        "explanation": "Formal 'denna/detta/dessa' keeps the noun indefinite; everyday 'den/det/de här/där' requires a definite noun."
+      }
+    ],
+    "connections": [
+      { "targetId": "pron-demonstrative", "type": "builds_on", "reason": "Expands demonstrative pronouns into determiners including 'sådan'." },
+      { "targetId": "adj-definiteness", "type": "related", "reason": "Adjectives take -a after den här/där and denna." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Fill in 'such' for 'ett problem': 'Det är ett ___ problem.'",
+        "acceptedAnswers": ["sådant", "sånt"],
+        "hint": "ett-word form of 'sådan'.",
+        "explanation": "ett sådant problem (spoken: sånt)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which phrase is correct?",
+        "options": ["detta huset", "denna boken", "det här huset", "en sådant bil"],
+        "answerIndex": 2,
+        "explanation": "Everyday 'det här' pairs with definite 'huset'. Formal 'detta/denna' keep the noun indefinite."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How do you say 'those kind of shoes' (plural)?",
+        "options": ["sådan skor", "sådant skor", "sådana skor", "den här skorna"],
+        "answerIndex": 2,
+        "explanation": "Plural form is 'sådana' (spoken: såna)."
+      }
+    ],
+    "masteryCriteria": [
+      "I use den här/där + definite noun and denna/detta/dessa + indefinite noun consistently.",
+      "I decline sådan/sådant/sådana accurately across genders and numbers.",
+      "I recognize spoken contractions sån/sånt/såna."
+    ]
+  },
+  {
+    "id": "det-quantifiers",
+    "categoryId": "cat-determiners",
+    "order": 3,
+    "title": "Quantifiers",
+    "tagline": "många, få, lite, mycket, alla, flera",
+    "shortSummary": "Quantifiers tell you how much or how many before a noun. Swedish splits them cleanly between countable plurals (många, få, flera, några) and uncountable nouns (mycket, lite, något)—plus universal words like alla, varje, and hela.",
+    "fullExplanation": [
+      "Choosing the right quantifier is quick once you check two questions: (1) Is the noun countable or uncountable? (2) Is it singular or plural? After almost all quantifiers, the noun stays in the INDEFINITE form (många bilar, alla hus, varje dag).",
+      "Two subtle favorites: 'hela' (the whole) is followed by a DEFINITE noun ('hela dagen', 'hela veckan'), while 'varje' (every/each) is followed by an INDEFINITE singular noun ('varje dag', 'varje vecka'). And 'flera' means 'several' (countable plural), while 'mer' means 'more' (uncountable) and 'fler' means 'more' (countable plural)!"
+    ],
+    "rules": [
+      {
+        "heading": "Quantifier quick-reference table",
+        "table": {
+          "headers": ["Meaning", "Countable (pl.)", "Uncountable (sg.)", "Noun form"],
+          "rows": [
+            ["many / much", "många", "mycket", "Indefinite"],
+            ["more", "fler", "mer", "Indefinite"],
+            ["most (of)", "de flesta", "det mesta", "Indefinite / av + def."],
+            ["few / a little", "få", "lite (en liten bit)", "Indefinite"],
+            ["some / any", "några", "något / lite", "Indefinite"],
+            ["several", "flera", "—", "Indefinite"],
+            ["all / every", "alla (+ pl.)", "all / allt (+ sg.)", "Indefinite (or def. with hela)"],
+            ["each / every", "varje (+ sg.)", "—", "Indefinite sg."]
+          ]
+        }
+      }
+    ],
+    "examples": [
+      { "sv": "Jag vill ha fler böcker men mindre stress.", "en": "I want more books but less stress.", "highlight": "fler ... mindre", "note": "'fler' for countable; 'mindre' for uncountable." },
+      { "sv": "Kan jag få lite mer kaffe?", "en": "Can I have a little more coffee?", "highlight": "lite mer", "note": "Uncountable 'kaffe' takes 'mer'." },
+      { "sv": "De flesta svenskar pratar engelska.", "en": "Most Swedes speak English.", "highlight": "De flesta", "note": "Countable plural 'most'." },
+      { "sv": "Vi läste hela boken på en dag.", "en": "We read the whole book in one day.", "highlight": "hela boken", "note": "'hela' takes a definite noun." },
+      { "sv": "Han tränar varje morgon.", "en": "He trains every morning.", "highlight": "varje morgon", "note": "'varje' takes an indefinite singular noun." },
+      { "sv": "Jag har flera idéer.", "en": "I have several ideas.", "highlight": "flera idéer", "note": "'flera' = several." }
+    ],
+    "trickyPoints": [
+      {
+        "title": "Confusing 'mer' and 'fler'",
+        "wrong": "Jag har mer vänner än du.",
+        "right": "Jag har fler vänner än du.",
+        "explanation": "Use 'fler' when you can count them (fler vänner, fler äpplen). Use 'mer' for mass/uncountable nouns (mer tid, mer kaffe)."
+      },
+      {
+        "title": "Using definite noun after 'varje'",
+        "wrong": "varje dagen",
+        "right": "varje dag (or: hela dagen)",
+        "explanation": "'Varje' (every) → indefinite singular. 'Hela' (the whole) → definite singular."
+      }
+    ],
+    "connections": [
+      { "targetId": "noun-countability", "type": "builds_on", "reason": "Countable vs uncountable determines which quantifier set to pick." },
+      { "targetId": "pron-indefinite", "type": "related", "reason": "Many quantifiers (någon, alla, varje) double as indefinite pronouns." }
+    ],
+    "practice": [
+      {
+        "type": "fill",
+        "prompt": "Fill in 'more' for countable 'äpplen': 'Vi behöver ___ äpplen.'",
+        "acceptedAnswers": ["fler"],
+        "hint": "Countable = fler; uncountable = mer.",
+        "explanation": "Use 'fler' with countable plural nouns."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which phrase means 'the whole week'?",
+        "options": ["varje vecka", "hela vecka", "hela veckan", "alla veckan"],
+        "answerIndex": 2,
+        "explanation": "'Hela' pairs with the definite noun 'veckan'."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Complete: '___ människor gillar fika.' (Most)",
+        "options": ["Det mesta", "De flesta", "Mycket", "Flera"],
+        "answerIndex": 1,
+        "explanation": "Use 'de flesta' for countable plural 'most'."
+      }
+    ],
+    "masteryCriteria": [
+      "I distinguish fler/mer, många/mycket, få/lite, and de flesta/det mesta.",
+      "I pair 'hela' with definite nouns and 'varje' with indefinite singular nouns.",
+      "I keep nouns indefinite after standard quantifiers like många, få, alla, and flera."
+    ]
+  }
+]
