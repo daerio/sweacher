@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --bg: #f7f6f2;
   --surface: #ffffff;
   --surface-muted: #f0eee8;
@@ -28,6 +29,7 @@
 }
 
 [data-theme="dark"] {
+  color-scheme: dark;
   --bg: #15191d;
   --surface: #1e242a;
   --surface-muted: #262e36;
@@ -49,6 +51,85 @@
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
   --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
   --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="black"] {
+  color-scheme: dark;
+  --bg: #000000;
+  --surface: #0b0b0c;
+  --surface-muted: #141416;
+  --surface-hover: #1d1d21;
+  --ink: #f2f2f3;
+  --ink-soft: #a8abb2;
+  --ink-faint: #787d87;
+  --border: #232429;
+  --border-strong: #373942;
+  --accent: #5fc2b3;
+  --accent-hover: #76d2c4;
+  --accent-soft: #0e2623;
+  --success: #4ec285;
+  --success-soft: #0d2419;
+  --warn: #e5b355;
+  --warn-soft: #261e0d;
+  --danger: #e67e7e;
+  --danger-soft: #281111;
+  --shadow-sm: 0 0 0 1px rgba(255, 255, 255, 0.04);
+  --shadow-md: 0 8px 28px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.07);
+  --shadow-lg: 0 20px 56px rgba(0, 0, 0, 0.92), 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="black"] .map-viewport,
+[data-theme="black"] .login-body {
+  background-image: none;
+}
+
+[data-theme="black"] .map-legend,
+[data-theme="black"] .map-controls {
+  background: rgba(11, 11, 12, 0.94);
+  border-color: var(--border-strong);
+}
+
+[data-theme="black"] .detail-drawer.is-dragging {
+  border-color: var(--accent);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.95), 0 0 0 1px color-mix(in srgb, var(--accent) 50%, transparent);
+}
+
+[data-theme="black"] .glossary-popover {
+  background: #121215;
+  border-color: var(--border-strong);
+}
+
+[data-theme="black"] .modal-backdrop,
+[data-theme="black"] .drawer-backdrop {
+  background: rgba(0, 0, 0, 0.74);
+  backdrop-filter: blur(2px);
+}
+
+[data-theme="black"] .modal-card,
+[data-theme="black"] .search-results,
+[data-theme="black"] .login-card {
+  border-color: var(--border-strong);
+}
+
+[data-theme="black"] .edge-path {
+  stroke: #343740;
+}
+
+[data-theme="black"] .edge-path.is-dimmed {
+  opacity: 0.2;
+}
+
+[data-theme="black"] .switch input:checked + .slider::before {
+  background: #050a09;
+}
+
+[data-theme="black"] .btn-primary,
+[data-theme="black"] .brand-badge,
+[data-theme="black"] .pill-count,
+[data-theme="black"] .status-btn.is-active[data-status="in_progress"],
+[data-theme="black"] .status-btn.is-active[data-status="mastered"],
+[data-theme="black"] .node-status-dot.mastered {
+  color: #050a09;
 }
 
 *,

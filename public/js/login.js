@@ -1,5 +1,15 @@
 const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-document.documentElement.dataset.theme = prefersDark ? 'dark' : 'light';
+let savedTheme = '';
+try {
+  savedTheme = localStorage.getItem('sweacher_last_theme') || '';
+} catch {
+  savedTheme = '';
+}
+document.documentElement.dataset.theme = ['light', 'dark', 'black'].includes(savedTheme)
+  ? savedTheme
+  : prefersDark
+    ? 'dark'
+    : 'light';
 
 const form = document.getElementById('login-form');
 const userInput = document.getElementById('login-username');

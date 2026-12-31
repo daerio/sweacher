@@ -77,11 +77,16 @@ async function init() {
     }
   });
 
+  const themeSelect = document.getElementById('theme-select');
   const applyTheme = () => {
-    const dark = state.data.theme === 'dark';
-    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-    document.getElementById('theme-icon-sun').hidden = dark;
-    document.getElementById('theme-icon-moon').hidden = !dark;
+    const theme = ['light', 'dark', 'black'].includes(state.data.theme) ? state.data.theme : 'light';
+    document.documentElement.dataset.theme = theme;
+    if (themeSelect) themeSelect.value = theme;
+    try {
+      localStorage.setItem('sweacher_last_theme', theme);
+    } catch {
+      // ignore storage errors
+    }
   };
   applyTheme();
 
@@ -192,7 +197,7 @@ async function init() {
 
   // Subscribe to state updates
   state.subscribe(async (reason) => {
-    if (reason === 'theme') applyTheme();
+    if (reason === 'theme' || reason === 'import') applyTheme();
     updateProgressSummary();
     if (reason === 'language' || reason === 'import' || reason === 'reset') {
       await glossary.setLanguage(state.data.helperLanguage);
@@ -215,10 +220,6 @@ async function init() {
   });
 
   document.getElementById('review-btn').addEventListener('click', () => reviewModal.open());
-
-  document.getElementById('theme-btn').addEventListener('click', () => {
-    state.setTheme(state.data.theme === 'dark' ? 'light' : 'dark');
-  });
 
   // Filter pills
   document.querySelectorAll('.filter-pill').forEach((pill) => {
@@ -269,6 +270,13 @@ async function init() {
   const goalTarget = document.getElementById('goal-target-input');
   const feedback = document.getElementById('settings-feedback');
 
+  if (themeSelect) {
+    themeSelect.value = state.data.theme || 'light';
+    themeSelect.addEventListener('change', () => {
+      state.setTheme(themeSelect.value);
+    });
+  }
+
   if (helperLangSelect) {
     for (const lang of glossary.getLanguages()) {
       const opt = document.createElement('option');
@@ -283,6 +291,7 @@ async function init() {
   }
 
   document.getElementById('settings-btn').addEventListener('click', () => {
+    if (themeSelect) themeSelect.value = state.data.theme || 'light';
     if (helperLangSelect) helperLangSelect.value = state.data.helperLanguage || '';
     goalEnabled.checked = state.data.dailyGoal.enabled;
     goalTarget.value = String(state.data.dailyGoal.target);

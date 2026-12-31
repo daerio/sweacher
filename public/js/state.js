@@ -1,4 +1,5 @@
 const STORAGE_PREFIX = 'sweacher_state_v1_';
+const VALID_THEMES = new Set(['light', 'dark', 'black']);
 
 const defaultTopicProgress = () => ({
   status: 'not_started', // 'not_started' | 'in_progress' | 'mastered'
@@ -40,6 +41,7 @@ function normalizeState(parsed) {
   const merged = {
     ...base,
     ...parsed,
+    theme: VALID_THEMES.has(parsed.theme) ? parsed.theme : base.theme,
     helperLanguage: typeof parsed.helperLanguage === 'string' ? parsed.helperLanguage : '',
     dailyGoal: {
       ...base.dailyGoal,
@@ -280,7 +282,7 @@ export class AppState {
   }
 
   setTheme(theme) {
-    this.data.theme = theme;
+    this.data.theme = VALID_THEMES.has(theme) ? theme : 'light';
     this.emit('theme');
   }
 
