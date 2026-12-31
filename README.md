@@ -75,14 +75,6 @@ node scripts/users.mjs list
 node scripts/users.mjs delete <username>
 ```
 
-You can also inspect read-only progress stats (sessions, mastered topics, solved/missed exercises, and module test scores):
-
-```bash
-node scripts/stats.mjs                  # summary for all users
-node scripts/stats.mjs <username>       # detailed breakdown for one user
-node scripts/stats.mjs <username> --json
-```
-
 Passwords are salted and hashed with `scrypt` (`crypto.scryptSync`). Session tokens are random 256-bit values stored only as SHA-256 hashes in SQLite and sent in `HttpOnly; SameSite=Lax` cookies (plus `Secure` when served over HTTPS). Changing a password invalidates all other active sessions for that user.
 
 ## Project Structure
