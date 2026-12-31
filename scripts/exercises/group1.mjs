@@ -7,7 +7,6 @@ const PRONOUN_PERSONAL = [
   { subj: 'du', obj: 'dig', enSubj: 'you (sg.)', enObj: 'you (sg.)', sentObj: 'Jag ser ___ varje dag.', sentPrep: 'Paketet är till ___.' },
   { subj: 'han', obj: 'honom', enSubj: 'he', enObj: 'him', sentObj: 'Hon känner ___ väl.', sentPrep: 'Vi går med ___ till bussen.' },
   { subj: 'hon', obj: 'henne', enSubj: 'she', enObj: 'her', sentObj: 'De hjälpte ___ i går.', sentPrep: 'Jag litar på ___.' },
-  { subj: 'hen', obj: 'hen', enSubj: 'they (sg. neutral)', enObj: 'them (sg. neutral)', sentObj: 'Vi bjöd ___ på fika.', sentPrep: 'Det var snällt av ___.' },
   { subj: 'vi', obj: 'oss', enSubj: 'we', enObj: 'us', sentObj: 'Kan du skjutsa ___ hem?', sentPrep: 'Hon pratade med ___.' },
   { subj: 'ni', obj: 'er', enSubj: 'you (pl.)', enObj: 'you (pl.)', sentObj: 'Jag träffar ___ klockan fem.', sentPrep: 'Boken är skriven för ___.' },
   { subj: 'de', obj: 'dem', enSubj: 'they', enObj: 'them', sentObj: 'Vi såg ___ på stationen.', sentPrep: 'Jag köpte fika till ___.' },
@@ -257,7 +256,7 @@ export function buildGroup1() {
       (x) => ({
         prompt: `Which personal pronoun refers back to "${x.noun}"?`,
         correct: x.pron,
-        distractors: [x.wrong, 'hen', 'honom', 'henne'],
+        distractors: [x.wrong, 'sig', 'honom', 'henne'],
         explanation: `Match en-words to "den", ett-words to "det", and plurals to "de/dem".`,
       }),
     ], 50);

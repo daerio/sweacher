@@ -7,7 +7,7 @@
     "tagline": "Subject and object forms",
     "shortSummary": "Personal pronouns replace nouns that name people or things. Just like English (I/me, they/them), Swedish changes their form depending on whether the pronoun is doing the action (subject) or receiving it (object).",
     "fullExplanation": [
-      "Swedish has two core forms for each personal pronoun: the subject form (used before or right after the verb for whoever performs the action) and the object form (used after verbs and prepositions). Notice that Swedish distinguishes singular 'du' (you, one person) from plural 'ni' (you, several people), and has a gender-neutral third-person singular pronoun 'hen' alongside 'han' (he) and 'hon' (she).",
+      "Swedish has two core forms for each personal pronoun: the subject form (used before or right after the verb for whoever performs the action) and the object form (used after verbs and prepositions). Notice that Swedish distinguishes singular 'du' (you, one person) from plural 'ni' (you, several people), and uses 'han' (he) and 'hon' (she) for people in the third-person singular.",
       "For inanimate things and animals, Swedish chooses 'den' for en-words (common gender) and 'det' for ett-words (neuter gender). The pronoun 'det' also doubles as the dummy subject in weather and existence sentences like 'Det regnar' (It is raining) and 'Det finns kaffe' (There is coffee). In spoken Swedish, 'de' (they) and 'dem' (them) are both pronounced 'dom', though formal writing keeps them separate."
     ],
     "rules": [
@@ -20,7 +20,6 @@
             ["2nd sg.", "du", "dig (pronounced dej)", "you"],
             ["3rd sg. (masc.)", "han", "honom", "he / him"],
             ["3rd sg. (fem.)", "hon", "henne", "she / her"],
-            ["3rd sg. (neutral)", "hen", "hen", "they / them (sg.)"],
             ["3rd sg. (en-word)", "den", "den", "it"],
             ["3rd sg. (ett-word)", "det", "det", "it"],
             ["1st pl.", "vi", "oss", "we / us"],
@@ -44,8 +43,7 @@
       { "sv": "Kan du ge oss boken?", "en": "Can you give us the book?", "highlight": "du ... oss", "note": "Inversion puts 'du' after the modal verb." },
       { "sv": "Var är nyckeln? Den ligger på bordet.", "en": "Where is the key? It is on the table.", "highlight": "Den", "note": "'Nyckel' is an en-word, so use 'den'." },
       { "sv": "Jag gillar det nya huset. Det är ljust.", "en": "I like the new house. It is bright.", "highlight": "Det", "note": "'Hus' is an ett-word, so use 'det'." },
-      { "sv": "Vi såg dem på stationen i går.", "en": "We saw them at the station yesterday.", "highlight": "Vi ... dem", "note": "Written 'dem' as object; spoken 'dom'." },
-      { "sv": "Hen bor i Göteborg numera.", "en": "They (singular) live in Gothenburg nowadays.", "highlight": "Hen", "note": "Gender-neutral third-person pronoun." }
+      { "sv": "Vi såg dem på stationen i går.", "en": "We saw them at the station yesterday.", "highlight": "Vi ... dem", "note": "Written 'dem' as object; spoken 'dom'." }
     ],
     "trickyPoints": [
       {
@@ -131,7 +129,6 @@
             ["3rd person reflexive (own)", "sin", "sitt", "sina"],
             ["han (his)", "hans", "hans", "hans"],
             ["hon (her)", "hennes", "hennes", "hennes"],
-            ["hen (their, sg.)", "hens", "hens", "hens"],
             ["den / det (its)", "dess", "dess", "dess"],
             ["de (their)", "deras", "deras", "deras"]
           ]
@@ -224,7 +221,7 @@
     "shortSummary": "Reflexive pronouns are used when someone performs an action on themselves (I wash myself, she dresses herself). Swedish uses the regular object forms for 1st and 2nd person, and the special pronoun 'sig' for all 3rd-person subjects.",
     "fullExplanation": [
       "Unlike English, where you often leave out 'myself' (I shave, we hurry, they sit down), Swedish requires the reflexive pronoun for many everyday verbs: 'tvätta sig' (wash), 'känna sig' (feel), 'skynda sig' (hurry up), 'sätta sig' (sit down), 'lära sig' (learn), and 'gifta sig' (get married).",
-      "Notice that the 3rd-person reflexive pronoun 'sig' (pronounced 'sej') covers he, she, they (singular), it, and they (plural) all at once. In spoken Swedish, 'mig', 'dig', and 'sig' are pronounced 'mej', 'dej', and 'sej'."
+      "Notice that the 3rd-person reflexive pronoun 'sig' (pronounced 'sej') covers he, she, it, and they all at once. In spoken Swedish, 'mig', 'dig', and 'sig' are pronounced 'mej', 'dej', and 'sej'."
     ],
     "rules": [
       {
@@ -234,7 +231,7 @@
           "rows": [
             ["jag", "mig", "Jag känner mig trött."],
             ["du", "dig", "Skynda dig!"],
-            ["han / hon / hen / den / det", "sig", "Hon sätter sig ner."],
+            ["han / hon / den / det", "sig", "Hon sätter sig ner."],
             ["vi", "oss", "Vi lär oss svenska."],
             ["ni", "er", "Känner ni er hemma?"],
             ["de", "sig", "De gifter sig i juni."]
@@ -284,7 +281,7 @@
         "prompt": "Complete: 'Han lär ___ svenska.' (himself / learns Swedish)",
         "acceptedAnswers": ["sig"],
         "hint": "3rd-person reflexive pronoun.",
-        "explanation": "'Lära sig' takes 'sig' for han, hon, hen, and de."
+        "explanation": "'Lära sig' takes 'sig' for han, hon, den, det, and de."
       },
       {
         "type": "mcq",
