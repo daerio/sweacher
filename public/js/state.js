@@ -22,6 +22,7 @@ const todayIso = () => new Date().toISOString().slice(0, 10);
 const defaultState = () => ({
   version: 1,
   theme: window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light',
+  helperLanguage: '',
   expandedCategories: [], // Calm bird's-eye first: categories collapsed on initial open
   dailyGoal: {
     enabled: false,
@@ -39,6 +40,7 @@ function normalizeState(parsed) {
   const merged = {
     ...base,
     ...parsed,
+    helperLanguage: typeof parsed.helperLanguage === 'string' ? parsed.helperLanguage : '',
     dailyGoal: {
       ...base.dailyGoal,
       ...(parsed.dailyGoal || {}),
@@ -280,6 +282,11 @@ export class AppState {
   setTheme(theme) {
     this.data.theme = theme;
     this.emit('theme');
+  }
+
+  setHelperLanguage(code) {
+    this.data.helperLanguage = typeof code === 'string' ? code.trim() : '';
+    this.emit('language');
   }
 
   setDailyGoal(enabled, target) {

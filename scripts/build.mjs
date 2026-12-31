@@ -160,6 +160,71 @@ if (exResult.errors.length > 0) {
   process.exit(1);
 }
 
+// Validate & bundle modular grammar glossary
+const glossarySrcDir = path.join(dataDir, 'glossary');
+const glossaryOutDir = path.join(rootDir, 'public', 'data', 'glossary');
+const glossaryErrors = [];
+const assertGlossary = (cond, msg) => {
+  if (!cond) glossaryErrors.push(msg);
+};
+
+const glossaryLangConfig = JSON.parse(fs.readFileSync(path.join(glossarySrcDir, 'languages.json'), 'utf8'));
+const glossaryTerms = JSON.parse(fs.readFileSync(path.join(glossarySrcDir, 'terms.json'), 'utf8'));
+assertGlossary(Array.isArray(glossaryLangConfig.languages) && glossaryLangConfig.languages.length >= 1, 'glossary/languages.json must contain a non-empty languages array');
+assertGlossary(Array.isArray(glossaryTerms) && glossaryTerms.length >= 1, 'glossary/terms.json must contain a non-empty array');
+
+const termIds = new Set();
+const seenAliases = new Map();
+for (const term of glossaryTerms || []) {
+  assertGlossary(term.id && !termIds.has(term.id), `Duplicate or missing glossary term id: ${term.id}`);
+  termIds.add(term.id);
+  assertGlossary(typeof term.en === 'string' && term.en.trim().length > 0, `Glossary term ${term.id} missing en`);
+  assertGlossary(typeof term.sv === 'string' && term.sv.trim().length > 0, `Glossary term ${term.id} missing sv`);
+  assertGlossary(Array.isArray(term.aliases) && term.aliases.length >= 1, `Glossary term ${term.id} must have >= 1 alias`);
+  for (const alias of term.aliases || []) {
+    const key = String(alias).trim().toLowerCase();
+    assertGlossary(key.length >= 2, `Glossary term ${term.id} has empty/too-short alias: "${alias}"`);
+    if (seenAliases.has(key)) {
+      glossaryErrors.push(`Duplicate glossary alias "${alias}" in ${term.id} and ${seenAliases.get(key)}`);
+    } else {
+      seenAliases.set(key, term.id);
+    }
+  }
+}
+
+const langCodes = new Set();
+const validatedPacks = [];
+for (const lang of glossaryLangConfig.languages || []) {
+  assertGlossary(lang.code && !langCodes.has(lang.code), `Duplicate or missing glossary language code: ${lang.code}`);
+  langCodes.add(lang.code);
+  assertGlossary(typeof lang.name === 'string' && lang.name.trim().length > 0, `Glossary language ${lang.code} missing name`);
+  assertGlossary(typeof lang.nativeName === 'string' && lang.nativeName.trim().length > 0, `Glossary language ${lang.code} missing nativeName`);
+  assertGlossary(typeof lang.file === 'string' && lang.file.trim().length > 0, `Glossary language ${lang.code} missing file`);
+  const packPath = path.join(glossarySrcDir, lang.file);
+  if (!fs.existsSync(packPath)) {
+    glossaryErrors.push(`Missing glossary language file: ${packPath}`);
+    continue;
+  }
+  const pack = JSON.parse(fs.readFileSync(packPath, 'utf8'));
+  assertGlossary(pack.lang === lang.code, `Glossary file ${lang.file} has lang=${pack.lang}, expected ${lang.code}`);
+  assertGlossary(pack.entries && typeof pack.entries === 'object', `Glossary file ${lang.file} missing entries object`);
+  for (const tid of termIds) {
+    const entry = pack.entries?.[tid];
+    assertGlossary(entry && typeof entry.term === 'string' && entry.term.trim().length > 0, `Glossary ${lang.code} missing term for "${tid}"`);
+    assertGlossary(entry && typeof entry.explanation === 'string' && entry.explanation.trim().length > 0, `Glossary ${lang.code} missing explanation for "${tid}"`);
+  }
+  for (const tid of Object.keys(pack.entries || {})) {
+    assertGlossary(termIds.has(tid), `Glossary ${lang.code} has unknown term id "${tid}"`);
+  }
+  validatedPacks.push({ code: lang.code, pack });
+}
+
+if (glossaryErrors.length > 0) {
+  console.error(`GLOSSARY VALIDATION FAILED (${glossaryErrors.length} errors):`);
+  for (const e of glossaryErrors) console.error(`  - ${e}`);
+  process.exit(1);
+}
+
 const bundle = {
   title: graph.title,
   subtitle: graph.subtitle,
@@ -173,6 +238,8 @@ const bundle = {
     moduleExamQuestions: exResult.stats.totalModuleExamQuestions,
     connections: sortedTopics.reduce((sum, t) => sum + t.connections.length, 0),
     categoryPools: exResult.stats.categories,
+    glossaryTerms: glossaryTerms.length,
+    glossaryLanguages: validatedPacks.length,
   },
   categories: sortedCategories.map(({ topicFile, ...rest }) => rest),
   edges: graph.edges,
@@ -182,6 +249,16 @@ const bundle = {
 fs.mkdirSync(path.dirname(outFile), { recursive: true });
 fs.writeFileSync(outFile, JSON.stringify(bundle, null, 2), 'utf8');
 
+fs.mkdirSync(glossaryOutDir, { recursive: true });
+const glossaryIndex = {
+  languages: glossaryLangConfig.languages.map(({ file, ...meta }) => meta),
+  terms: glossaryTerms,
+};
+fs.writeFileSync(path.join(glossaryOutDir, 'index.json'), JSON.stringify(glossaryIndex, null, 2), 'utf8');
+for (const { code, pack } of validatedPacks) {
+  fs.writeFileSync(path.join(glossaryOutDir, `${code}.json`), JSON.stringify(pack, null, 2), 'utf8');
+}
+
 console.log('BUILD OK');
 console.log(`  Categories:            ${bundle.stats.categories}`);
 console.log(`  Topics:                ${bundle.stats.topics}`);
@@ -189,4 +266,5 @@ console.log(`  Examples:              ${bundle.stats.examples}`);
 console.log(`  Topic MCQ Bank:        ${bundle.stats.exercises} (50 per topic)`);
 console.log(`  Module Exam Questions: ${bundle.stats.moduleExamQuestions} (30 per module)`);
 console.log(`  Connections:           ${bundle.stats.connections}`);
+console.log(`  Glossary Terms:        ${bundle.stats.glossaryTerms} (${bundle.stats.glossaryLanguages} helper language${bundle.stats.glossaryLanguages === 1 ? '' : 's'})`);
 console.log(`  Output:                ${outFile}`);

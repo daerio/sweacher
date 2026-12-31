@@ -5,6 +5,7 @@ import { DetailDrawer } from './detail.js';
 import { GrammarSearch } from './search.js';
 import { ReviewModal } from './review.js';
 import { ModuleExamModal } from './exam.js';
+import { GrammarGlossary } from './glossary.js';
 
 const showError = (msg) => {
   const el = document.getElementById('app-error');
@@ -57,6 +58,10 @@ async function init() {
     if (syncLine) syncLine.textContent = statusText;
   });
   state.hydrateFromServer(serverState);
+
+  const glossary = new GrammarGlossary();
+  await glossary.init();
+  await glossary.setLanguage(state.data.helperLanguage);
 
   const userPill = document.getElementById('user-pill');
   if (userPill) {
@@ -138,6 +143,7 @@ async function init() {
     emptyToast: document.getElementById('map-empty-toast'),
     curriculum,
     state,
+    glossary,
     onSelectTopic: (id) => openTopic(id),
     onStartModuleTest: (catId) => examModal.open(catId),
   });
@@ -148,6 +154,7 @@ async function init() {
     contentEl: document.getElementById('detail-content'),
     curriculum,
     state,
+    glossary,
     onNavigateTopic: (id) => openTopic(id),
     onClose: () => {
       map.setSelectedTopic(null);
@@ -184,15 +191,20 @@ async function init() {
   });
 
   // Subscribe to state updates
-  state.subscribe((reason) => {
+  state.subscribe(async (reason) => {
     if (reason === 'theme') applyTheme();
     updateProgressSummary();
+    if (reason === 'language' || reason === 'import' || reason === 'reset') {
+      await glossary.setLanguage(state.data.helperLanguage);
+      map.render();
+      drawer.refreshIfOpen();
+      if (reason === 'import' || reason === 'reset') {
+        requestAnimationFrame(() => map.fitAll());
+      }
+      return;
+    }
     if (reason !== 'theme' && reason !== 'goal') {
       map.render();
-    }
-    if (reason === 'import' || reason === 'reset') {
-      drawer.refreshIfOpen();
-      requestAnimationFrame(() => map.fitAll());
     }
   });
 
@@ -252,11 +264,26 @@ async function init() {
 
   // Settings modal
   const settingsModal = document.getElementById('settings-modal');
+  const helperLangSelect = document.getElementById('helper-lang-select');
   const goalEnabled = document.getElementById('goal-enabled-input');
   const goalTarget = document.getElementById('goal-target-input');
   const feedback = document.getElementById('settings-feedback');
 
+  if (helperLangSelect) {
+    for (const lang of glossary.getLanguages()) {
+      const opt = document.createElement('option');
+      opt.value = lang.code;
+      opt.textContent = `${lang.name} (${lang.nativeName})`;
+      helperLangSelect.appendChild(opt);
+    }
+    helperLangSelect.value = state.data.helperLanguage || '';
+    helperLangSelect.addEventListener('change', () => {
+      state.setHelperLanguage(helperLangSelect.value);
+    });
+  }
+
   document.getElementById('settings-btn').addEventListener('click', () => {
+    if (helperLangSelect) helperLangSelect.value = state.data.helperLanguage || '';
     goalEnabled.checked = state.data.dailyGoal.enabled;
     goalTarget.value = String(state.data.dailyGoal.target);
     feedback.textContent = '';
@@ -341,7 +368,8 @@ async function init() {
       e.preventDefault();
       document.getElementById('search-input').focus();
     } else if (e.key === 'Escape') {
-      if (!document.getElementById('exam-modal').hidden) examModal.close();
+      if (glossary.isOpen()) glossary.hide();
+      else if (!document.getElementById('exam-modal').hidden) examModal.close();
       else if (!settingsModal.hidden) settingsModal.hidden = true;
       else if (!document.getElementById('review-modal').hidden) reviewModal.close();
       else if (drawer.currentTopicId) drawer.close();

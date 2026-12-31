@@ -1,0 +1,11 @@
+{
+  "languages": [
+    {
+      "code": "bg",
+      "name": "Bulgarian",
+      "nativeName": "Български",
+      "dir": "ltr",
+      "file": "bg.json"
+    }
+  ]
+}

@@ -25,7 +25,7 @@ function esc(str) {
 }
 
 export class GrammarMap {
-  constructor({ viewport, canvas, edgesSvg, nodesEl, outlineEl, zoomReadout, emptyToast, curriculum, state, onSelectTopic, onStartModuleTest }) {
+  constructor({ viewport, canvas, edgesSvg, nodesEl, outlineEl, zoomReadout, emptyToast, curriculum, state, glossary = null, onSelectTopic, onStartModuleTest }) {
     this.viewport = viewport;
     this.canvas = canvas;
     this.edgesSvg = edgesSvg;
@@ -35,6 +35,7 @@ export class GrammarMap {
     this.emptyToast = emptyToast;
     this.curriculum = curriculum;
     this.state = state;
+    this.glossary = glossary;
     this.onSelectTopic = onSelectTopic;
     this.onStartModuleTest = onStartModuleTest;
 
@@ -129,8 +130,7 @@ export class GrammarMap {
     const rect = this.viewport.getBoundingClientRect();
     const targetScale = Math.max(this.scale, 0.9);
     this.scale = Math.min(1.15, targetScale);
-    const visibleWidth = window.innerWidth > 900 ? Math.max(320, rect.width - 280) : rect.width;
-    this.tx = Math.round(visibleWidth / 2 - (box.x + box.w / 2) * this.scale);
+    this.tx = Math.round(rect.width / 2 - (box.x + box.w / 2) * this.scale);
     this.ty = Math.round(rect.height / 2 - (box.y + box.h / 2) * this.scale);
     this.applyTransform();
   }
@@ -294,7 +294,7 @@ export class GrammarMap {
               </svg>
             </div>
             <div class="cat-title-block">
-              <h3 class="cat-title">${esc(cat.title)}</h3>
+              <h3 class="cat-title">${this.glossary ? this.glossary.annotateHtml(cat.title) : esc(cat.title)}</h3>
               <span class="cat-swedish">${esc(cat.swedishTitle)}</span>
             </div>
             <div class="cat-ring-wrap" title="${masteredCount} of ${catTopics.length} mastered">
@@ -305,7 +305,7 @@ export class GrammarMap {
               <span class="ring-text">${masteredCount}/${catTopics.length}</span>
             </div>
           </div>
-          <p class="cat-desc">${esc(cat.shortSummary)}</p>
+          <p class="cat-desc">${this.glossary ? this.glossary.annotateHtml(cat.shortSummary) : esc(cat.shortSummary)}</p>
           <div class="cat-footer">
             <button type="button" class="cat-test-btn${testInfo?.passed ? ' is-passed' : ''}" data-test-cat="${cat.id}" title="Take 10-question module test">${esc(testLabel)}</button>
             <span class="cat-expand-label">${box.isExpanded ? 'Collapse ▴' : 'Expand ▾'}</span>
@@ -330,8 +330,8 @@ export class GrammarMap {
             >
               <span class="node-status-dot ${prog.status}" aria-hidden="true">${statusSymbol}</span>
               <span class="node-text">
-                <span class="node-title">${esc(t.title)}</span>
-                <span class="node-tagline">${esc(t.tagline)}</span>
+                <span class="node-title">${this.glossary ? this.glossary.annotateHtml(t.title) : esc(t.title)}</span>
+                <span class="node-tagline">${this.glossary ? this.glossary.annotateHtml(t.tagline) : esc(t.tagline)}</span>
               </span>
               <span class="node-badges">
                 ${prog.bookmarked ? '<span class="badge-star" title="Bookmarked">★</span>' : ''}

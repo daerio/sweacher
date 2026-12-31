@@ -36,12 +36,13 @@ function speakSwedish(text) {
 }
 
 export class DetailDrawer {
-  constructor({ drawer, backdrop, contentEl, curriculum, state, onNavigateTopic, onClose }) {
+  constructor({ drawer, backdrop, contentEl, curriculum, state, glossary = null, onNavigateTopic, onClose }) {
     this.drawer = drawer;
     this.backdrop = backdrop;
     this.contentEl = contentEl;
     this.curriculum = curriculum;
     this.state = state;
+    this.glossary = glossary;
     this.onNavigateTopic = onNavigateTopic;
     this.onClose = onClose;
     this.currentTopicId = null;
@@ -51,7 +52,100 @@ export class DetailDrawer {
     this.practiceSetTopicId = null;
     this.practiceLoading = false;
 
+    // Floating draggable panel state (desktop)
+    this.position = null; // { x, y }
+    this.dragState = null;
+
     this.backdrop.addEventListener('click', () => this.close());
+    window.addEventListener('resize', () => this.handleResize());
+    window.addEventListener('pointermove', (e) => this.handleDragMove(e));
+    window.addEventListener('pointerup', () => this.endDrag());
+    window.addEventListener('pointercancel', () => this.endDrag());
+  }
+
+  g(text) {
+    return this.glossary ? this.glossary.annotateHtml(text) : esc(text);
+  }
+
+  isMobile() {
+    return window.innerWidth <= 640;
+  }
+
+  clampPosition(x, y) {
+    const rect = this.drawer.getBoundingClientRect();
+    const w = rect.width || Math.min(620, window.innerWidth - 32);
+    const minLeft = 100 - w;
+    const maxLeft = window.innerWidth - 100;
+    const minTop = 8;
+    const maxTop = Math.max(minTop, window.innerHeight - 64);
+    return {
+      x: Math.round(Math.max(minLeft, Math.min(maxLeft, x))),
+      y: Math.round(Math.max(minTop, Math.min(maxTop, y))),
+    };
+  }
+
+  applyPosition() {
+    if (this.isMobile()) {
+      this.drawer.style.left = '';
+      this.drawer.style.top = '';
+      this.backdrop.hidden = !this.currentTopicId;
+      return;
+    }
+    this.backdrop.hidden = true;
+    if (!this.position) {
+      this.centerPanel();
+      return;
+    }
+    this.position = this.clampPosition(this.position.x, this.position.y);
+    this.drawer.style.left = `${this.position.x}px`;
+    this.drawer.style.top = `${this.position.y}px`;
+  }
+
+  centerPanel() {
+    if (this.isMobile()) return;
+    const rect = this.drawer.getBoundingClientRect();
+    const w = rect.width || Math.min(620, window.innerWidth - 32);
+    const h = rect.height || Math.min(window.innerHeight * 0.82, 760);
+    const x = (window.innerWidth - w) / 2;
+    const y = Math.max(16, (window.innerHeight - h) / 2);
+    this.position = this.clampPosition(x, y);
+    this.drawer.style.left = `${this.position.x}px`;
+    this.drawer.style.top = `${this.position.y}px`;
+  }
+
+  handleResize() {
+    if (!this.currentTopicId) return;
+    this.applyPosition();
+  }
+
+  startDrag(e) {
+    if (this.isMobile() || e.button !== 0) return;
+    if (e.target.closest('button, a, input, select, textarea, label, .gterm')) return;
+    const rect = this.drawer.getBoundingClientRect();
+    this.dragState = {
+      startX: e.clientX,
+      startY: e.clientY,
+      originX: rect.left,
+      originY: rect.top,
+    };
+    this.drawer.classList.add('is-dragging');
+    this.glossary?.hide();
+    e.preventDefault();
+  }
+
+  handleDragMove(e) {
+    if (!this.dragState) return;
+    const dx = e.clientX - this.dragState.startX;
+    const dy = e.clientY - this.dragState.startY;
+    this.position = this.clampPosition(this.dragState.originX + dx, this.dragState.originY + dy);
+    this.drawer.style.left = `${this.position.x}px`;
+    this.drawer.style.top = `${this.position.y}px`;
+  }
+
+  endDrag() {
+    if (!this.dragState) return;
+    this.dragState = null;
+    this.drawer.classList.remove('is-dragging');
   }
 
   open(topicId) {
@@ -63,11 +157,13 @@ export class DetailDrawer {
       this.practiceSetTopicId = null;
     }
     this.drawer.hidden = false;
-    this.backdrop.hidden = false;
     this.render();
+    this.applyPosition();
   }
 
   close() {
+    this.endDrag();
+    this.glossary?.hide();
     this.currentTopicId = null;
     this.drawer.hidden = true;
     this.backdrop.hidden = true;
@@ -197,16 +293,16 @@ export class DetailDrawer {
       `;
     };
 
-    const explainHtml = topic.fullExplanation.map((p) => `<p>${esc(p)}</p>`).join('');
+    const explainHtml = topic.fullExplanation.map((p) => `<p>${this.g(p)}</p>`).join('');
 
     const rulesHtml = topic.rules
       .map((r) => {
-        let inner = `<h4>${esc(r.heading)}</h4>`;
+        let inner = `<h4>${this.g(r.heading)}</h4>`;
         if (r.table) {
           inner += `
             <div class="table-scroll">
               <table class="grammar-table">
-                <thead><tr>${r.table.headers.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+                <thead><tr>${r.table.headers.map((h) => `<th>${this.g(h)}</th>`).join('')}</tr></thead>
                 <tbody>
                   ${r.table.rows.map((row) => `<tr>${row.map((cell) => `<td>${esc(cell)}</td>`).join('')}</tr>`).join('')}
                 </tbody>
@@ -215,7 +311,7 @@ export class DetailDrawer {
           `;
         }
         if (r.bullets && r.bullets.length) {
-          inner += `<ul>${r.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>`;
+          inner += `<ul>${r.bullets.map((b) => `<li>${this.g(b)}</li>`).join('')}</ul>`;
         }
         return `<div class="rule-block">${inner}</div>`;
       })
@@ -230,7 +326,7 @@ export class DetailDrawer {
             ${this.speechSupported ? `<button type="button" class="speak-btn" data-speak-idx="${i}" title="Listen in Swedish">Listen</button>` : ''}
           </div>
           <div class="example-en">${esc(ex.en)}</div>
-          ${ex.note ? `<div class="example-note">${esc(ex.note)}</div>` : ''}
+          ${ex.note ? `<div class="example-note">${this.g(ex.note)}</div>` : ''}
         </div>
       `
       )
@@ -240,7 +336,7 @@ export class DetailDrawer {
       .map(
         (tp) => `
         <div class="mistake-card">
-          <h4>${esc(tp.title)}</h4>
+          <h4>${this.g(tp.title)}</h4>
           ${
             tp.wrong || tp.right
               ? `<div class="mistake-pair">
@@ -249,7 +345,7 @@ export class DetailDrawer {
                 </div>`
               : ''
           }
-          <p class="muted-small" style="margin:0;color:var(--ink-soft)">${esc(tp.explanation)}</p>
+          <p class="muted-small" style="margin:0;color:var(--ink-soft)">${this.g(tp.explanation)}</p>
         </div>
       `
       )
@@ -270,7 +366,7 @@ export class DetailDrawer {
               <span>${esc(target.title)}</span>
               <span class="conn-type">${esc(typeLabel)}</span>
             </span>
-            <span class="conn-reason">${esc(conn.reason)}</span>
+            <span class="conn-reason">${this.g(conn.reason)}</span>
           </button>
         `;
       })
@@ -286,7 +382,7 @@ export class DetailDrawer {
           return `
             <label class="criteria-item">
               <input type="checkbox" data-criterion-idx="${i}"${checked ? ' checked' : ''} />
-              <span>${esc(c)}</span>
+              <span>${this.g(c)}</span>
             </label>
           `;
         })
@@ -303,8 +399,11 @@ export class DetailDrawer {
 
     this.contentEl.innerHTML = `
       <div class="detail-header">
+        <div class="detail-drag-bar" title="Drag to move · Double-click to center">
+          <span class="detail-drag-pill" aria-hidden="true"></span>
+        </div>
         <div class="detail-top-row">
-          <span class="cat-pill" style="background:${cat?.color || 'var(--accent)'}">${esc(cat?.title || '')}</span>
+          <span class="cat-pill" style="background:${cat?.color || 'var(--accent)'}">${this.g(cat?.title || '')}</span>
           <div class="detail-actions">
             <button type="button" class="btn btn-icon bookmark-btn${prog.bookmarked ? ' is-active' : ''}" id="detail-bookmark-btn" title="Bookmark for later" aria-label="Bookmark topic">
               ${prog.bookmarked ? '★' : '☆'}
@@ -312,8 +411,8 @@ export class DetailDrawer {
             <button type="button" class="btn btn-icon" id="detail-close-btn" aria-label="Close topic details" title="Close (Esc)">✕</button>
           </div>
         </div>
-        <h2 class="detail-title">${esc(topic.title)}</h2>
-        <p class="detail-tagline">${esc(topic.tagline)}</p>
+        <h2 class="detail-title">${this.g(topic.title)}</h2>
+        <p class="detail-tagline">${this.g(topic.tagline)}</p>
         <div class="status-segment" role="group" aria-label="Topic status">
           <button type="button" class="status-btn${prog.status === 'not_started' ? ' is-active' : ''}" data-status="not_started">Not started</button>
           <button type="button" class="status-btn${prog.status === 'in_progress' ? ' is-active' : ''}" data-status="in_progress">In progress</button>
@@ -324,7 +423,7 @@ export class DetailDrawer {
 
       <div class="detail-scroll">
         <div class="summary-box">
-          <p>${esc(topic.shortSummary)}</p>
+          <p>${this.g(topic.shortSummary)}</p>
         </div>
 
         <div class="section-toolbar">
@@ -347,7 +446,11 @@ export class DetailDrawer {
       </div>
     `;
 
-    // Wire header actions
+    // Wire drag handle & header actions
+    const headerEl = this.contentEl.querySelector('.detail-header');
+    const dragBarEl = this.contentEl.querySelector('.detail-drag-bar');
+    if (headerEl) headerEl.addEventListener('pointerdown', (e) => this.startDrag(e));
+    if (dragBarEl) dragBarEl.addEventListener('dblclick', () => this.centerPanel());
     this.contentEl.querySelector('#detail-close-btn').addEventListener('click', () => this.close());
     this.contentEl.querySelector('#detail-bookmark-btn').addEventListener('click', () => {
       this.state.toggleBookmark(topic.id);

@@ -125,7 +125,7 @@
       <!-- Accessible Outline View -->
       <div id="outline-view" class="outline-view" hidden aria-label="Curriculum outline view"></div>
 
-      <!-- Slide-over Topic Detail Panel -->
+      <!-- Floating Draggable Topic Detail Panel -->
       <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
       <aside id="detail-drawer" class="detail-drawer" aria-label="Topic details" hidden>
         <div id="detail-content" class="detail-content"></div>
@@ -163,6 +163,16 @@
         <button id="settings-close-btn" class="btn btn-icon" type="button" aria-label="Close settings">✕</button>
       </div>
       <div id="settings-body" class="modal-body">
+        <div class="setting-row">
+          <div>
+            <strong>Grammar helper language</strong>
+            <p class="muted-small">Hover or click grammar terms to see translations and explanations in your native language.</p>
+          </div>
+          <select id="helper-lang-select" class="setting-select" aria-label="Grammar helper language">
+            <option value="">Off (English only)</option>
+          </select>
+        </div>
+        <hr class="soft-divider" />
         <div class="setting-row">
           <div>
             <strong>Optional daily goal</strong>
