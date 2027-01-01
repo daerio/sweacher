@@ -160,6 +160,39 @@ if (exResult.errors.length > 0) {
   process.exit(1);
 }
 
+// Validate & attach per-lesson Quick Dictionary
+const qdictPath = path.join(dataDir, 'quick_dictionary.json');
+const qdictErrors = [];
+const assertQdict = (cond, msg) => {
+  if (!cond) qdictErrors.push(msg);
+};
+const quickDict = JSON.parse(fs.readFileSync(qdictPath, 'utf8'));
+assertQdict(quickDict && typeof quickDict === 'object' && !Array.isArray(quickDict), 'quick_dictionary.json must be a JSON object keyed by topic id');
+let quickDictTotal = 0;
+for (const expectedId of EXPECTED_TOPIC_IDS) {
+  const entries = quickDict?.[expectedId];
+  assertQdict(Array.isArray(entries) && entries.length >= 4, `quick_dictionary.json missing or too few entries (<4) for "${expectedId}"`);
+  for (const item of entries || []) {
+    assertQdict(item && typeof item.sv === 'string' && item.sv.trim().length > 0, `quick_dictionary.json "${expectedId}" entry missing sv`);
+    assertQdict(item && typeof item.en === 'string' && item.en.trim().length > 0, `quick_dictionary.json "${expectedId}" entry missing en`);
+    if (item && item.note !== undefined) {
+      assertQdict(typeof item.note === 'string', `quick_dictionary.json "${expectedId}" entry note must be a string`);
+    }
+    quickDictTotal += 1;
+  }
+}
+for (const key of Object.keys(quickDict || {})) {
+  assertQdict(EXPECTED_TOPIC_IDS.includes(key), `quick_dictionary.json has unknown topic id "${key}"`);
+}
+if (qdictErrors.length > 0) {
+  console.error(`QUICK DICTIONARY VALIDATION FAILED (${qdictErrors.length} errors):`);
+  for (const e of qdictErrors) console.error(`  - ${e}`);
+  process.exit(1);
+}
+for (const topic of sortedTopics) {
+  topic.quickDictionary = quickDict[topic.id];
+}
+
 // Validate & bundle modular grammar glossary
 const glossarySrcDir = path.join(dataDir, 'glossary');
 const glossaryOutDir = path.join(rootDir, 'public', 'data', 'glossary');
@@ -240,6 +273,7 @@ const bundle = {
     categoryPools: exResult.stats.categories,
     glossaryTerms: glossaryTerms.length,
     glossaryLanguages: validatedPacks.length,
+    quickDictionaryEntries: quickDictTotal,
   },
   categories: sortedCategories.map(({ topicFile, ...rest }) => rest),
   edges: graph.edges,
@@ -267,4 +301,5 @@ console.log(`  Topic MCQ Bank:        ${bundle.stats.exercises} (50 per topic)`)
 console.log(`  Module Exam Questions: ${bundle.stats.moduleExamQuestions} (30 per module)`);
 console.log(`  Connections:           ${bundle.stats.connections}`);
 console.log(`  Glossary Terms:        ${bundle.stats.glossaryTerms} (${bundle.stats.glossaryLanguages} helper language${bundle.stats.glossaryLanguages === 1 ? '' : 's'})`);
+console.log(`  Quick Dictionary:      ${bundle.stats.quickDictionaryEntries} entries across ${bundle.stats.topics} topics`);
 console.log(`  Output:                ${outFile}`);

@@ -1,0 +1,454 @@
+{
+  "pron-personal": [
+    { "sv": "jag / mig", "en": "I / me", "note": "Spoken object: mej" },
+    { "sv": "du / dig", "en": "you (singular)", "note": "Spoken object: dej" },
+    { "sv": "han / honom", "en": "he / him" },
+    { "sv": "hon / henne", "en": "she / her" },
+    { "sv": "den", "en": "it (en-word)", "note": "Matches common gender nouns" },
+    { "sv": "det", "en": "it (ett-word)", "note": "Also dummy subject: det regnar" },
+    { "sv": "vi / oss", "en": "we / us" },
+    { "sv": "ni / er", "en": "you (plural)" },
+    { "sv": "de / dem", "en": "they / them", "note": "Both spoken as dom" }
+  ],
+  "pron-possessive": [
+    { "sv": "min / mitt / mina", "en": "my", "note": "en-word / ett-word / plural" },
+    { "sv": "din / ditt / dina", "en": "your (sg.)" },
+    { "sv": "vår / vårt / våra", "en": "our" },
+    { "sv": "er / ert / era", "en": "your (pl.)" },
+    { "sv": "sin / sitt / sina", "en": "his/her/their own", "note": "Refers back to clause subject" },
+    { "sv": "hans", "en": "his", "note": "Invariable; never inside subject as sin" },
+    { "sv": "hennes", "en": "her" },
+    { "sv": "dess", "en": "its" },
+    { "sv": "deras", "en": "their" }
+  ],
+  "pron-reflexive": [
+    { "sv": "mig", "en": "myself", "note": "Spoken: mej" },
+    { "sv": "dig", "en": "yourself (sg.)", "note": "Spoken: dej" },
+    { "sv": "sig", "en": "him-/her-/it-/themselves", "note": "3rd person; spoken: sej" },
+    { "sv": "oss", "en": "ourselves" },
+    { "sv": "er", "en": "yourselves (pl.)" },
+    { "sv": "känna sig", "en": "to feel (a state)" },
+    { "sv": "lära sig", "en": "to learn" },
+    { "sv": "skynda sig", "en": "to hurry up" },
+    { "sv": "sätta sig / lägga sig", "en": "to sit down / lie down" },
+    { "sv": "klä på sig", "en": "to get dressed" }
+  ],
+  "pron-relative": [
+    { "sv": "som", "en": "who, which, that", "note": "Default for people and things" },
+    { "sv": "vars", "en": "whose", "note": "Possession; never changes form" },
+    { "sv": "där", "en": "where (at/in)", "note": "Static location" },
+    { "sv": "dit", "en": "where (to)", "note": "Direction / movement toward" },
+    { "sv": "vilken / vilket / vilka", "en": "which", "note": "Formal; vilket comments on whole clause" },
+    { "sv": "vad", "en": "what / that which", "note": "Often after allt, det, mycket" }
+  ],
+  "pron-demonstrative": [
+    { "sv": "den här / det här / de här", "en": "this / these (everyday)", "note": "Takes definite noun: den här boken" },
+    { "sv": "den där / det där / de där", "en": "that / those (everyday)", "note": "Takes definite noun: det där huset" },
+    { "sv": "denna / detta / dessa", "en": "this / these (formal)", "note": "Takes indefinite noun: denna bok" },
+    { "sv": "sådan / sådant / sådana", "en": "such / like that", "note": "Spoken: sån / sånt / såna" },
+    { "sv": "samma", "en": "the same", "note": "Invariable; indefinite noun after" }
+  ],
+  "pron-interrogative": [
+    { "sv": "vem", "en": "who / whom", "note": "Invariable" },
+    { "sv": "vems", "en": "whose", "note": "Possessive question" },
+    { "sv": "vad", "en": "what", "note": "Subject questions add som: vad som hände" },
+    { "sv": "vad … för (en/ett)", "en": "what kind of" },
+    { "sv": "vilken / vilket / vilka", "en": "which (one/ones)", "note": "Agrees with en / ett / plural" },
+    { "sv": "var / vart / varifrån", "en": "where / where to / where from" },
+    { "sv": "när / hur / varför", "en": "when / how / why" }
+  ],
+  "pron-indefinite": [
+    { "sv": "någon / något / några", "en": "some / any / someone", "note": "Spoken: nån / nåt / nåra" },
+    { "sv": "ingen / inget / inga", "en": "no / none / nobody" },
+    { "sv": "all / allt / alla", "en": "all / everything / everyone" },
+    { "sv": "annan / annat / andra", "en": "other / another / others" },
+    { "sv": "man / en", "en": "one / you / people in general", "note": "Object form: en; possessive: ens" },
+    { "sv": "varje / var och en", "en": "every / each one" },
+    { "sv": "ingenting / någonting", "en": "nothing / something" }
+  ],
+  "noun-gender": [
+    { "sv": "en", "en": "indefinite article (common gender)", "note": "utrum — ~75–80% of Swedish nouns" },
+    { "sv": "ett", "en": "indefinite article (neuter gender)", "note": "neutrum — ~20–25% of Swedish nouns" },
+    { "sv": "-ing / -ning / -het / -else", "en": "typical en-word endings", "note": "en tidning, en frihet" },
+    { "sv": "-ment / -um / -eri", "en": "typical ett-word endings", "note": "ett dokument, ett bageri" },
+    { "sv": "en lärare / en måndag", "en": "people & days → en-words" },
+    { "sv": "ett språk / ett Sverige", "en": "languages & countries → ett-words" }
+  ],
+  "noun-four-forms": [
+    { "sv": "en flicka → flickan", "en": "a girl → the girl", "note": "Indefinite & definite singular" },
+    { "sv": "flickor → flickorna", "en": "girls → the girls", "note": "Indefinite & definite plural" },
+    { "sv": "en bil → bilen", "en": "a car → the car" },
+    { "sv": "bilar → bilarna", "en": "cars → the cars" },
+    { "sv": "ett äpple → äpplet", "en": "an apple → the apple" },
+    { "sv": "äpplen → äpplena", "en": "apples → the apples" }
+  ],
+  "noun-plurals": [
+    { "sv": "-or", "en": "Group 1 plural", "note": "en-words ending in -a: blomma → blommor" },
+    { "sv": "-ar", "en": "Group 2 plural", "note": "Many 1-syllable en-words, -e, -ing: bil → bilar" },
+    { "sv": "-er", "en": "Group 3 plural", "note": "Loanwords, -het, -tion: station → stationer" },
+    { "sv": "-n", "en": "Group 4 plural", "note": "ett-words ending in vowel: äpple → äpplen" },
+    { "sv": "Ø (no ending)", "en": "Group 5 plural", "note": "Most ett-words & -are: hus → hus, lärare → lärare" }
+  ],
+  "noun-definite-articles": [
+    { "sv": "-en / -n", "en": "the (en-word suffix)", "note": "bilen, flickan" },
+    { "sv": "-et / -t", "en": "the (ett-word suffix)", "note": "huset, äpplet" },
+    { "sv": "-na / -en / -a", "en": "the (plural suffix)", "note": "bilarna, husen, äpplena" },
+    { "sv": "den … -en", "en": "the … (en-word + adjective)", "note": "Double definiteness: den nya bilen" },
+    { "sv": "det … -et", "en": "the … (ett-word + adjective)", "note": "Double definiteness: det nya huset" },
+    { "sv": "de … -na/-en", "en": "the … (plural + adjective)", "note": "de nya bilarna" }
+  ],
+  "noun-compounds": [
+    { "sv": "kaffekopp", "en": "coffee cup", "note": "Direct join: kaffe + kopp" },
+    { "sv": "dagstidning", "en": "daily newspaper", "note": "Linking -s-: dag + s + tidning" },
+    { "sv": "fotbollslag", "en": "football team", "note": "Linking -s- after compound" },
+    { "sv": "flickskola", "en": "girls' school", "note": "Final -a drops before joining" },
+    { "sv": "sommarhus", "en": "summer house", "note": "Last word sets gender (ett hus → ett)" }
+  ],
+  "noun-irregular": [
+    { "sv": "man → män", "en": "man → men", "note": "Definite pl.: männen" },
+    { "sv": "bok → böcker", "en": "book → books", "note": "Vowel change o → ö" },
+    { "sv": "hand → händer", "en": "hand → hands" },
+    { "sv": "fot → fötter", "en": "foot → feet" },
+    { "sv": "stad → städer", "en": "city → cities" },
+    { "sv": "land → länder", "en": "country → countries", "note": "ett-word" },
+    { "sv": "öga → ögon / öra → öron", "en": "eye → eyes / ear → ears" },
+    { "sv": "barn → barn", "en": "child → children", "note": "Definite pl.: barnen" }
+  ],
+  "noun-countability": [
+    { "sv": "många", "en": "many", "note": "Countable plural: många böcker" },
+    { "sv": "mycket", "en": "much / a lot of", "note": "Uncountable: mycket kaffe" },
+    { "sv": "få", "en": "few", "note": "Countable plural: få frågor" },
+    { "sv": "lite", "en": "a little / not much", "note": "Uncountable: lite tid" },
+    { "sv": "inte många / inte mycket", "en": "not many / not much" }
+  ],
+  "det-articles": [
+    { "sv": "en", "en": "a / an (en-word)" },
+    { "sv": "ett", "en": "a / an (ett-word)" },
+    { "sv": "-en / -n", "en": "the (en-word suffix)" },
+    { "sv": "-et / -t", "en": "the (ett-word suffix)" },
+    { "sv": "den / det / de", "en": "the (front article with adjective)", "note": "Used with definite -a adjective" }
+  ],
+  "det-demonstratives": [
+    { "sv": "den här / det här / de här", "en": "this / these (spoken)", "note": "Definite noun after" },
+    { "sv": "den där / det där / de där", "en": "that / those (spoken)", "note": "Definite noun after" },
+    { "sv": "denna / detta / dessa", "en": "this / these (formal)", "note": "Indefinite noun after" },
+    { "sv": "sådan / sådant / sådana", "en": "such / like that", "note": "Indefinite noun after" },
+    { "sv": "likadan", "en": "the same kind of" }
+  ],
+  "det-quantifiers": [
+    { "sv": "många / mycket", "en": "many / much" },
+    { "sv": "fler / mer", "en": "more (countable / uncountable)" },
+    { "sv": "flest / mest", "en": "most" },
+    { "sv": "få / lite", "en": "few / a little" },
+    { "sv": "flera", "en": "several" },
+    { "sv": "all / allt / alla", "en": "all / whole / everyone" },
+    { "sv": "båda / bägge", "en": "both" }
+  ],
+  "adj-agreement": [
+    { "sv": "stor (Ø)", "en": "big (en-word singular)", "note": "en stor bil" },
+    { "sv": "stort (-t)", "en": "big (ett-word singular)", "note": "ett stort hus" },
+    { "sv": "stora (-a)", "en": "big (plural, any gender)", "note": "stora bilar / stora hus" },
+    { "sv": "röd / rött / röda", "en": "red (en / ett / pl.)", "note": "-d often becomes -tt" },
+    { "sv": "ny / nytt / nya", "en": "new (en / ett / pl.)", "note": "Vowel-final takes -tt" }
+  ],
+  "adj-definiteness": [
+    { "sv": "den stora bilen", "en": "the big car", "note": "Definite article → adjective takes -a" },
+    { "sv": "det stora huset", "en": "the big house", "note": "Double definiteness + -a" },
+    { "sv": "de stora bilarna", "en": "the big cars" },
+    { "sv": "min stora bil", "en": "my big car", "note": "Possessive → -a, no suffix on noun" },
+    { "sv": "Annas nya jacka", "en": "Anna's new jacket", "note": "Genitive → -a" }
+  ],
+  "adj-comparison": [
+    { "sv": "-are / -ast", "en": "more / most (regular)", "note": "snabb → snabbare → snabbast" },
+    { "sv": "den snabbaste", "en": "the fastest (definite superlative)", "note": "Adds -e after -ast" },
+    { "sv": "mer / mest", "en": "more / most (long adjectives)", "note": "mer intressant, mest intressant" },
+    { "sv": "än", "en": "than", "note": "större än = bigger than" },
+    { "sv": "lika … som", "en": "as … as", "note": "lika snabb som" }
+  ],
+  "adj-irregular": [
+    { "sv": "bra → bättre → bäst", "en": "good → better → best" },
+    { "sv": "dålig → sämre → sämst", "en": "bad → worse → worst" },
+    { "sv": "liten → mindre → minst", "en": "small → smaller → smallest", "note": "Definite sg.: lilla; plural: små" },
+    { "sv": "stor → större → störst", "en": "big → bigger → biggest" },
+    { "sv": "gammal → äldre → äldst", "en": "old → older → oldest" },
+    { "sv": "ung → yngre → yngst", "en": "young → younger → youngest" },
+    { "sv": "lång → längre → längst", "en": "long/tall → longer → longest" },
+    { "sv": "många → fler → flest", "en": "many → more → most" }
+  ],
+  "adj-as-nouns": [
+    { "sv": "de unga", "en": "young people / the young" },
+    { "sv": "de äldre", "en": "the elderly / older people" },
+    { "sv": "den nya", "en": "the new one (en-word)" },
+    { "sv": "det bästa", "en": "the best thing" },
+    { "sv": "en svensk / en äldre", "en": "a Swede / an older person" }
+  ],
+  "adj-position": [
+    { "sv": "ett stort hus", "en": "a big house", "note": "Attributive (before noun)" },
+    { "sv": "det stora huset", "en": "the big house", "note": "Definite attributive takes -a" },
+    { "sv": "Huset är stort.", "en": "The house is big.", "note": "Predicative (after vara/bli/verka)" },
+    { "sv": "vara / bli / verka", "en": "to be / become / seem", "note": "Verbs followed by predicative adjective" }
+  ],
+  "verb-present": [
+    { "sv": "-ar (Group 1)", "en": "present tense ending", "note": "tala → talar, jobba → jobbar" },
+    { "sv": "-er (Group 2)", "en": "present tense ending", "note": "stänga → stänger, köpa → köper" },
+    { "sv": "-r (Group 3)", "en": "present tense ending", "note": "bo → bor, tro → tror" },
+    { "sv": "är / har / gör", "en": "am/is/are · have · do", "note": "Common irregular present forms" },
+    { "sv": "kör / hör / lär", "en": "drive · hear · teach/learn", "note": "-r stem verbs take no extra -er" }
+  ],
+  "verb-past": [
+    { "sv": "-ade (Group 1)", "en": "past tense (preteritum)", "note": "tala → talade, jobba → jobbade" },
+    { "sv": "-de (Group 2a)", "en": "past tense", "note": "Voiced stem: stänga → stängde" },
+    { "sv": "-te (Group 2b)", "en": "past tense", "note": "Unvoiced k/p/s/t/x: köpa → köpte" },
+    { "sv": "-dde (Group 3)", "en": "past tense", "note": "Short vowel stem: bo → bodde" },
+    { "sv": "i går / i fjol / då", "en": "yesterday / last year / then", "note": "Finished-time markers trigger preteritum" }
+  ],
+  "verb-perfect": [
+    { "sv": "har + supine", "en": "present perfect (have done)", "note": "Jag har läst boken." },
+    { "sv": "hade + supine", "en": "pluperfect (had done)", "note": "Hon hade redan ätit." },
+    { "sv": "-at / -t / -tt / -it", "en": "supine endings", "note": "talat, köpt, bott, skrivit" },
+    { "sv": "redan / aldrig / någonsin", "en": "already / never / ever", "note": "Common with har + supine" },
+    { "sv": "i år / den här veckan", "en": "this year / this week", "note": "Unfinished time → perfekt" }
+  ],
+  "verb-future": [
+    { "sv": "ska + infinitive", "en": "am going to / will (plan)", "note": "Decision, intention, promise" },
+    { "sv": "kommer att + infinitive", "en": "will (prediction)", "note": "Outside your control" },
+    { "sv": "tänker + infinitive", "en": "intend / plan to" },
+    { "sv": "i morgon / snart", "en": "tomorrow / soon", "note": "Allows present tense for future" }
+  ],
+  "verb-infinitive-supine": [
+    { "sv": "att + infinitive", "en": "to + verb (dictionary form)", "note": "att simma, att tala" },
+    { "sv": "bare infinitive", "en": "infinitive without att", "note": "After kan, vill, ska, måste, bör, får" },
+    { "sv": "supine (-at/-t/-tt/-it)", "en": "form after har / hade", "note": "Never used without har/hade" },
+    { "sv": "gillar att / försöker att", "en": "like to / try to" }
+  ],
+  "verb-imperative": [
+    { "sv": "Tala! / Lyssna!", "en": "Speak! / Listen!", "note": "Group 1 keeps -a" },
+    { "sv": "Stäng! / Ring!", "en": "Close! / Call!", "note": "Group 2a drops -a" },
+    { "sv": "Köp! / Läs!", "en": "Buy! / Read!", "note": "Group 2b drops -a" },
+    { "sv": "Kom! / Ät! / Drick!", "en": "Come! / Eat! / Drink!", "note": "Irregular/strong imperatives" },
+    { "sv": "Gör inte det!", "en": "Don't do that!", "note": "inte goes right after imperative" }
+  ],
+  "verb-modals": [
+    { "sv": "kan / kunde", "en": "can / could (be able to)" },
+    { "sv": "vill / ville", "en": "want to / wanted to", "note": "Never plain future 'will'" },
+    { "sv": "ska / skulle", "en": "will / shall / would / supposed to" },
+    { "sv": "måste", "en": "must / have to", "note": "Same in present and past" },
+    { "sv": "bör / borde", "en": "ought to / should (advice)" },
+    { "sv": "får / fick", "en": "may / be allowed to / have to" },
+    { "sv": "brukar / brukade", "en": "usually do / used to" }
+  ],
+  "verb-irregular": [
+    { "sv": "vara – är – var – varit", "en": "be" },
+    { "sv": "ha – har – hade – haft", "en": "have" },
+    { "sv": "göra – gör – gjorde – gjort", "en": "do / make" },
+    { "sv": "gå – går – gick – gått", "en": "go / walk" },
+    { "sv": "komma – kommer – kom – kommit", "en": "come" },
+    { "sv": "se – ser – såg – sett", "en": "see" },
+    { "sv": "ta – tar – tog – tagit", "en": "take" },
+    { "sv": "skriva – skrev – skrivit", "en": "write" },
+    { "sv": "dricka – drack – druckit", "en": "drink" },
+    { "sv": "äta – åt – ätit", "en": "eat" }
+  ],
+  "verb-particles": [
+    { "sv": "tycka om", "en": "to like", "note": "Stress on om" },
+    { "sv": "hälsa på", "en": "to visit (a person)", "note": "Stress on på" },
+    { "sv": "stänga av", "en": "to turn off" },
+    { "sv": "sätta på", "en": "to turn on" },
+    { "sv": "hålla med", "en": "to agree" },
+    { "sv": "slå upp", "en": "to look up (a word)" },
+    { "sv": "ge upp", "en": "to give up" }
+  ],
+  "verb-passive": [
+    { "sv": "-s (s-passive)", "en": "is / was done", "note": "Boken läses. = The book is read." },
+    { "sv": "bli + participle", "en": "get / become done", "note": "Result/change: Huset blev målat." },
+    { "sv": "av", "en": "by (the agent)", "note": "skriven av = written by" },
+    { "sv": "finnas / hoppas / minnas", "en": "exist / hope / remember", "note": "Deponent verbs: look passive, act active" }
+  ],
+  "verb-subjunctive": [
+    { "sv": "vore", "en": "were / would be", "note": "Unreal condition: om jag vore du" },
+    { "sv": "leve", "en": "long live!", "note": "Wish/toast: Leve friheten!" },
+    { "sv": "vare sig … eller", "en": "whether … or" },
+    { "sv": "skulle", "en": "would (modern replacement)", "note": "Used instead of old subjunctive" }
+  ],
+  "num-cardinal-ordinal": [
+    { "sv": "en / ett → första (1:a)", "en": "one → first" },
+    { "sv": "två → andra (2:a)", "en": "two → second" },
+    { "sv": "tre → tredje (3:e)", "en": "three → third" },
+    { "sv": "fyra → fjärde (4:e)", "en": "four → fourth" },
+    { "sv": "tjugo / trettio / fyrtio", "en": "20 / 30 / 40" },
+    { "sv": "hundra / tusen", "en": "100 / 1,000" }
+  ],
+  "num-dates-times-ages": [
+    { "sv": "klockan två", "en": "two o'clock (14:00)" },
+    { "sv": "tio över / i två", "en": "ten past / ten to two" },
+    { "sv": "kvart över / i två", "en": "quarter past / quarter to two" },
+    { "sv": "halv tre", "en": "half past two (2:30)", "note": "Means halfway TO three!" },
+    { "sv": "den första maj", "en": "May 1st", "note": "den + ordinal + month" },
+    { "sv": "i morgon / i övermorgon", "en": "tomorrow / day after tomorrow" }
+  ],
+  "adv-types": [
+    { "sv": "här / hit / härifrån", "en": "here / to here / from here" },
+    { "sv": "där / dit / därifrån", "en": "there / to there / from there" },
+    { "sv": "hemma / hem / hemifrån", "en": "at home / home / from home" },
+    { "sv": "ute / ut / utifrån", "en": "outside / out / from outside" },
+    { "sv": "mycket / väldigt / ganska", "en": "very / really / quite" }
+  ],
+  "adv-vs-adj": [
+    { "sv": "snabb → snabbt", "en": "fast (adj.) → quickly (adv.)", "note": "Adverb takes -t form" },
+    { "sv": "vacker → vackert", "en": "beautiful → beautifully" },
+    { "sv": "tydlig → tydligt", "en": "clear → clearly" },
+    { "sv": "bra → bra", "en": "good → well", "note": "Unchanged as adverb" },
+    { "sv": "hög → högt", "en": "high/loud → loudly" }
+  ],
+  "adv-common": [
+    { "sv": "alltid / aldrig", "en": "always / never" },
+    { "sv": "ofta / sällan / ibland", "en": "often / rarely / sometimes" },
+    { "sv": "redan / än (ännu)", "en": "already / yet (still)" },
+    { "sv": "gärna", "en": "gladly / would like to" },
+    { "sv": "ju", "en": "as we both know", "note": "Shared knowledge nuance" },
+    { "sv": "nog", "en": "probably / I suppose" },
+    { "sv": "väl", "en": "I assume / right?" }
+  ],
+  "adv-sentence": [
+    { "sv": "inte", "en": "not" },
+    { "sv": "alltid / aldrig", "en": "always / never" },
+    { "sv": "ofta / sällan", "en": "often / rarely" },
+    { "sv": "kanske", "en": "maybe / perhaps", "note": "Special slot-1 quirk" },
+    { "sv": "också / redan", "en": "also / already" },
+    { "sv": "tyvärr / faktiskt", "en": "unfortunately / actually" }
+  ],
+  "prep-time": [
+    { "sv": "på", "en": "on / in (weekdays, habits)", "note": "på måndag, på kvällen" },
+    { "sv": "i", "en": "for (duration) / in (months)", "note": "i två timmar, i maj" },
+    { "sv": "om", "en": "in (future from now)", "note": "om fem minuter" },
+    { "sv": "under", "en": "during" },
+    { "sv": "för … sedan", "en": "… ago", "note": "för tre år sedan" },
+    { "sv": "sedan", "en": "since" }
+  ],
+  "prep-place": [
+    { "sv": "i", "en": "in / inside", "note": "Enclosed, cities, countries" },
+    { "sv": "på", "en": "on / at", "note": "Surfaces, islands, venues, work" },
+    { "sv": "vid", "en": "next to / by / at the edge of" },
+    { "sv": "till / från", "en": "to / from" },
+    { "sv": "hos", "en": "at (someone's place)" },
+    { "sv": "bredvid / bakom / framför", "en": "beside / behind / in front of" }
+  ],
+  "prep-common": [
+    { "sv": "med", "en": "with / by (transport)" },
+    { "sv": "utan", "en": "without" },
+    { "sv": "för", "en": "for / too (degree)" },
+    { "sv": "av", "en": "of / by / made of" },
+    { "sv": "om", "en": "about / around" },
+    { "sv": "genom / över / under", "en": "through / over / under" }
+  ],
+  "prep-fixed": [
+    { "sv": "lyssna på", "en": "listen to" },
+    { "sv": "titta på", "en": "watch / look at" },
+    { "sv": "tänka på", "en": "think of / about" },
+    { "sv": "vänta på", "en": "wait for" },
+    { "sv": "leta efter", "en": "look for / search for" },
+    { "sv": "lita på", "en": "trust / rely on" },
+    { "sv": "prata med / om", "en": "talk with / about" }
+  ],
+  "part-common": [
+    { "sv": "ta bort / ta fram", "en": "remove / bring out" },
+    { "sv": "sätta på / stänga av", "en": "turn on / turn off" },
+    { "sv": "klä på sig / klä av sig", "en": "get dressed / undress" },
+    { "sv": "komma ihåg", "en": "remember" },
+    { "sv": "glömma bort", "en": "forget about" },
+    { "sv": "känna igen", "en": "recognize" },
+    { "sv": "börja om", "en": "start over" }
+  ],
+  "part-word-order": [
+    { "sv": "stängde av den", "en": "turned it off", "note": "Pronoun NEVER splits verb + particle" },
+    { "sv": "inte av", "en": "not off (main clause)", "note": "inte sits between verb and particle" },
+    { "sv": "att jag inte stängde av", "en": "that I didn't turn off", "note": "BIFF keeps particle after verb" },
+    { "sv": "avstängd / påslagen", "en": "turned off / turned on", "note": "Participle glues particle in front" }
+  ],
+  "conj-coordinating": [
+    { "sv": "och", "en": "and", "note": "No word-order change" },
+    { "sv": "men", "en": "but" },
+    { "sv": "eller", "en": "or" },
+    { "sv": "för", "en": "for / because", "note": "Keeps huvudsats order" },
+    { "sv": "så", "en": "so / therefore" },
+    { "sv": "både … och / varken … eller", "en": "both … and / neither … nor" }
+  ],
+  "conj-subordinating": [
+    { "sv": "att", "en": "that (statement)" },
+    { "sv": "eftersom / därför att", "en": "since / because" },
+    { "sv": "när / medan / innan / tills", "en": "when / while / before / until" },
+    { "sv": "om / ifall", "en": "if / whether / in case" },
+    { "sv": "fast / trots att", "en": "although / even though" },
+    { "sv": "så att", "en": "so that" }
+  ],
+  "conj-bisats-huvudsats": [
+    { "sv": "huvudsats", "en": "main clause", "note": "Stands alone; V2 rule applies" },
+    { "sv": "bisats", "en": "subordinate clause", "note": "Starts with subjunction; BIFF applies" },
+    { "sv": "inte (after V)", "en": "huvudsats negation", "note": "Hon kommer inte." },
+    { "sv": "inte (before V)", "en": "bisats negation (BIFF)", "note": "…eftersom hon inte kommer." }
+  ],
+  "wo-v2": [
+    { "sv": "Position 1 (Fundament)", "en": "first phrase (1 unit)", "note": "Subject, time, place, or object" },
+    { "sv": "Position 2 (V2)", "en": "finite verb", "note": "Always slot 2 in main clause" },
+    { "sv": "i morgon reser vi", "en": "tomorrow we travel", "note": "Non-subject first → inversion" },
+    { "sv": "inte", "en": "not (slot 4)", "note": "After finite verb and subject" }
+  ],
+  "wo-subordinate": [
+    { "sv": "BIFF", "en": "Bisats: Inte Före Finita verbet", "note": "Subordinate clause negation rule" },
+    { "sv": "att / eftersom / när / om", "en": "subjunctions (trigger BIFF)" },
+    { "sv": "som", "en": "relative marker (triggers BIFF)" },
+    { "sv": "…att han inte kan komma", "en": "…that he cannot come", "note": "S + inte + V order" }
+  ],
+  "wo-inte": [
+    { "sv": "S + V + inte", "en": "straight main clause", "note": "Jag äter inte fisk." },
+    { "sv": "X + V + S + inte", "en": "inverted main clause", "note": "I kväll äter jag inte fisk." },
+    { "sv": "V + S + inte?", "en": "yes/no question", "note": "Äter du inte fisk?" },
+    { "sv": "Verb! + inte", "en": "negative command", "note": "Prata inte!" },
+    { "sv": "att + S + inte + V", "en": "subordinate clause (BIFF)" }
+  ],
+  "wo-adverbs": [
+    { "sv": "inte / alltid / aldrig / ofta", "en": "middle-slot sentence adverbs", "note": "Slot 4 in main clause" },
+    { "sv": "snabbt / bra / lugnt", "en": "manner adverbs (end slot 6a)" },
+    { "sv": "hemma / i parken", "en": "place adverbs (end slot 6b)", "note": "Before time (P before T)" },
+    { "sv": "i dag / i går / på kvällen", "en": "time adverbs (end slot 6c)" }
+  ],
+  "wo-inversion": [
+    { "sv": "I morgon reser vi.", "en": "Tomorrow we travel.", "note": "Time/place in slot 1 → V before S" },
+    { "sv": "Gillar du kaffe?", "en": "Do you like coffee?", "note": "Yes/no question → V before S" },
+    { "sv": "Var bor du?", "en": "Where do you live?", "note": "Question word + V + S" },
+    { "sv": "Kommer han, så…", "en": "If he comes, then…", "note": "Dropped om triggers inversion" }
+  ],
+  "adv-indirect-speech": [
+    { "sv": "att", "en": "that (reported statement)", "note": "Uses BIFF + past tense shift" },
+    { "sv": "om", "en": "if / whether (reported yes/no)", "note": "No inversion!" },
+    { "sv": "vad som", "en": "what (reported subject wh-)", "note": "Hon undrade vad som hände." },
+    { "sv": "sa / frågade / undrade", "en": "said / asked / wondered" }
+  ],
+  "adv-relative-clauses": [
+    { "sv": "(som) … på", "en": "that … on (everyday)", "note": "Preposition stays at end" },
+    { "sv": "på vilken / vilket / vilka", "en": "on which (formal writing)" },
+    { "sv": ", vilket", "en": ", which (whole-clause comment)", "note": "Always neutral vilket" },
+    { "sv": "som (dropped)", "en": "omit som when it is the object", "note": "Boken jag läser…" }
+  ],
+  "adv-emphasis-focus": [
+    { "sv": "Det är/var … som …", "en": "it is/was … that …", "note": "Cleft sentence for spotlight" },
+    { "sv": "Vem/Vad är det som…?", "en": "Who/What is it that…?", "note": "Natural cleft question" },
+    { "sv": "Den boken läste jag.", "en": "That book I read.", "note": "Topicalization + V2 inversion" },
+    { "sv": "ju / väl", "en": "modal emphasis particles", "note": "Det var ju DU!" }
+  ],
+  "adv-fixed-expressions": [
+    { "sv": "det spelar ingen roll", "en": "it doesn't matter" },
+    { "sv": "i alla fall", "en": "anyway / at least" },
+    { "sv": "på grund av", "en": "because of (+ noun)" },
+    { "sv": "tack vare", "en": "thanks to (+ noun)" },
+    { "sv": "förresten", "en": "by the way" },
+    { "sv": "antagligen / faktiskt", "en": "probably / actually" }
+  ],
+  "adv-style": [
+    { "sv": "de / dem → dom", "en": "they / them (spoken)" },
+    { "sv": "mig / dig / sig → mej / dej / sej", "en": "me / you / self (spoken)" },
+    { "sv": "någon / något / några → nån / nåt / nåra", "en": "some / any (spoken)" },
+    { "sv": "sådan / sådant → sån / sånt", "en": "such / like that (spoken)" },
+    { "sv": "sade / lade → sa / la", "en": "said / put (everyday spelling)" }
+  ]
+}

@@ -40,6 +40,8 @@ export class DetailDrawer {
     this.drawer = drawer;
     this.backdrop = backdrop;
     this.contentEl = contentEl;
+    this.qdictWrap = drawer.querySelector('#qdict-wrap');
+    this.qdictOpen = false;
     this.curriculum = curriculum;
     this.state = state;
     this.glossary = glossary;
@@ -150,6 +152,101 @@ export class DetailDrawer {
     this.position = this.clampPosition(this.position.x, this.position.y);
     this.drawer.style.left = `${this.position.x}px`;
     this.drawer.style.top = `${this.position.y}px`;
+    this.updateQuickDictPlacement();
+  }
+
+  updateQuickDictPlacement() {
+    if (!this.qdictWrap || this.qdictWrap.hidden || this.isMobile()) return;
+    const rect = this.drawer.getBoundingClientRect();
+    let side = 'left';
+    if (rect.left >= 285) {
+      side = 'left';
+    } else if (window.innerWidth - rect.right >= 285) {
+      side = 'right';
+    } else {
+      side = 'inside';
+    }
+    this.qdictWrap.dataset.side = side;
+    this.qdictWrap.classList.toggle('is-open', this.qdictOpen);
+    this.qdictWrap.classList.toggle('is-tab-inside', !this.qdictOpen && rect.left < 44);
+  }
+
+  renderQuickDict(topic) {
+    if (!this.qdictWrap) return;
+    const entries = Array.isArray(topic?.quickDictionary) ? topic.quickDictionary : [];
+    if (!entries.length) {
+      this.qdictWrap.hidden = true;
+      this.qdictWrap.innerHTML = '';
+      return;
+    }
+    this.qdictWrap.hidden = false;
+    const bookSvg =
+      '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 3.5h5a2 2 0 012 2v11a1.5 1.5 0 00-1.5-1.5H4a1 1 0 01-1-1v-9.5a1 1 0 011-1z"/><path d="M16 3.5h-5a2 2 0 00-2 2v11a1.5 1.5 0 011.5-1.5H16a1 1 0 001-1v-9.5a1 1 0 00-1-1z"/></svg>';
+    const speakSvg =
+      '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 8h3l4-3.5v11L7 12H4z" stroke-linejoin="round"/><path d="M14 7.5a3.5 3.5 0 010 5M16 5.5a6.5 6.5 0 010 9" stroke-linecap="round"/></svg>';
+
+    this.qdictWrap.innerHTML = `
+      <button type="button" class="qdict-tab" aria-expanded="${this.qdictOpen ? 'true' : 'false'}" title="Quick dictionary for this lesson"${this.qdictOpen ? ' hidden' : ''}>
+        ${bookSvg}
+        <span>Quick dictionary</span>
+        <span class="qdict-count">${entries.length}</span>
+      </button>
+      <div class="qdict-panel"${this.qdictOpen ? '' : ' hidden'} role="region" aria-label="Quick dictionary for ${esc(topic.title)}">
+        <div class="qdict-head">
+          <div class="qdict-head-text">
+            <strong>Quick dictionary</strong>
+            <span class="qdict-sub">${esc(topic.title)}</span>
+          </div>
+          <button type="button" class="btn btn-icon qdict-close-btn" id="qdict-close-btn" aria-label="Collapse quick dictionary" title="Collapse">✕</button>
+        </div>
+        <div class="qdict-list">
+          ${entries
+            .map(
+              (item, idx) => `
+              <div class="qdict-item">
+                <div class="qdict-item-top">
+                  <span class="qdict-sv">${esc(item.sv)}</span>
+                  ${
+                    this.speechSupported
+                      ? `<button type="button" class="qdict-speak-btn" data-qdict-speak="${idx}" title="Listen in Swedish" aria-label="Listen to ${esc(item.sv)}">${speakSvg}</button>`
+                      : ''
+                  }
+                </div>
+                <div class="qdict-en">${esc(item.en)}</div>
+                ${item.note ? `<div class="qdict-note">${this.g(item.note)}</div>` : ''}
+              </div>
+            `
+            )
+            .join('')}
+        </div>
+      </div>
+    `;
+
+    const tabBtn = this.qdictWrap.querySelector('.qdict-tab');
+    if (tabBtn) {
+      tabBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        this.qdictOpen = true;
+        this.renderQuickDict(topic);
+      });
+    }
+    const closeBtn = this.qdictWrap.querySelector('#qdict-close-btn');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        this.qdictOpen = false;
+        this.renderQuickDict(topic);
+      });
+    }
+    this.qdictWrap.querySelectorAll('[data-qdict-speak]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const entry = entries[Number(btn.dataset.qdictSpeak)];
+        if (entry) speakSwedish(entry.sv.split('→')[0].replace(/\(.*?\)/g, '').trim());
+      });
+    });
+
+    this.updateQuickDictPlacement();
   }
 
   centerPanel(resetSize = false) {
@@ -242,6 +339,7 @@ export class DetailDrawer {
     this.drawer.style.left = `${left}px`;
     this.drawer.style.top = `${top}px`;
     this.updateFontScale();
+    this.updateQuickDictPlacement();
   }
 
   endResize() {
@@ -272,6 +370,7 @@ export class DetailDrawer {
     this.position = this.clampPosition(this.dragState.originX + dx, this.dragState.originY + dy);
     this.drawer.style.left = `${this.position.x}px`;
     this.drawer.style.top = `${this.position.y}px`;
+    this.updateQuickDictPlacement();
   }
 
   endDrag() {
@@ -298,6 +397,7 @@ export class DetailDrawer {
     this.endDrag();
     this.glossary?.hide();
     this.currentTopicId = null;
+    if (this.qdictWrap) this.qdictWrap.hidden = true;
     this.drawer.hidden = true;
     this.backdrop.hidden = true;
     this.onClose();
@@ -555,6 +655,34 @@ export class DetailDrawer {
       </div>
 
       <div class="detail-scroll">
+        ${
+          Array.isArray(topic.quickDictionary) && topic.quickDictionary.length
+            ? `<div class="acc-section qdict-mobile${this.qdictOpen ? ' is-open' : ''}" data-section="qdict-mobile">
+                 <button type="button" class="acc-trigger qdict-mobile-trigger" aria-expanded="${this.qdictOpen ? 'true' : 'false'}">
+                   <span class="acc-trigger-left">
+                     <span class="acc-chevron" aria-hidden="true">▸</span>
+                     <span>Quick dictionary</span>
+                   </span>
+                   <span class="acc-count">${topic.quickDictionary.length} terms</span>
+                 </button>
+                 <div class="acc-body"${this.qdictOpen ? '' : ' hidden'}>
+                   <div class="qdict-mobile-list">
+                     ${topic.quickDictionary
+                       .map(
+                         (item) => `
+                         <div class="qdict-item">
+                           <div class="qdict-sv">${esc(item.sv)}</div>
+                           <div class="qdict-en">${esc(item.en)}</div>
+                           ${item.note ? `<div class="qdict-note">${this.g(item.note)}</div>` : ''}
+                         </div>
+                       `
+                       )
+                       .join('')}
+                   </div>
+                 </div>
+               </div>`
+            : ''
+        }
         <div class="summary-box">
           <p>${this.g(topic.shortSummary)}</p>
         </div>
@@ -606,8 +734,23 @@ export class DetailDrawer {
       this.render();
     });
 
+    // Wire mobile quick dictionary toggle & desktop left-side quick dictionary
+    const mobileQdict = this.contentEl.querySelector('.qdict-mobile-trigger');
+    if (mobileQdict) {
+      mobileQdict.addEventListener('click', () => {
+        this.qdictOpen = !this.qdictOpen;
+        const secEl = mobileQdict.closest('.qdict-mobile');
+        const bodyEl = secEl?.querySelector('.acc-body');
+        secEl?.classList.toggle('is-open', this.qdictOpen);
+        mobileQdict.setAttribute('aria-expanded', String(this.qdictOpen));
+        if (bodyEl) bodyEl.hidden = !this.qdictOpen;
+        this.renderQuickDict(topic);
+      });
+    }
+    this.renderQuickDict(topic);
+
     // Individual accordion triggers
-    this.contentEl.querySelectorAll('.acc-section').forEach((sectionEl) => {
+    this.contentEl.querySelectorAll('.acc-section:not(.qdict-mobile)').forEach((sectionEl) => {
       const key = sectionEl.dataset.section;
       const trigger = sectionEl.querySelector('.acc-trigger');
       const body = sectionEl.querySelector('.acc-body');
