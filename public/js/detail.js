@@ -52,15 +52,29 @@ export class DetailDrawer {
     this.practiceSetTopicId = null;
     this.practiceLoading = false;
 
-    // Floating draggable panel state (desktop)
+    // Floating draggable & resizable panel state (desktop)
     this.position = null; // { x, y }
+    this.size = null; // { w, h }
     this.dragState = null;
+    this.resizeState = null;
 
     this.backdrop.addEventListener('click', () => this.close());
+    this.drawer.querySelectorAll('.resize-handle').forEach((handle) => {
+      handle.addEventListener('pointerdown', (e) => this.startResize(e, handle.dataset.resize));
+    });
     window.addEventListener('resize', () => this.handleResize());
-    window.addEventListener('pointermove', (e) => this.handleDragMove(e));
-    window.addEventListener('pointerup', () => this.endDrag());
-    window.addEventListener('pointercancel', () => this.endDrag());
+    window.addEventListener('pointermove', (e) => {
+      if (this.resizeState) this.handleResizeMove(e);
+      else if (this.dragState) this.handleDragMove(e);
+    });
+    window.addEventListener('pointerup', () => {
+      this.endResize();
+      this.endDrag();
+    });
+    window.addEventListener('pointercancel', () => {
+      this.endResize();
+      this.endDrag();
+    });
   }
 
   g(text) {
@@ -69,6 +83,26 @@ export class DetailDrawer {
 
   isMobile() {
     return window.innerWidth <= 640;
+  }
+
+  getDefaultHeight() {
+    return Math.round(Math.min(window.innerHeight * 0.82, 760));
+  }
+
+  updateFontScale() {
+    if (this.isMobile()) {
+      this.drawer.style.setProperty('--dfs', '1');
+      return;
+    }
+    const baseW = 620;
+    const baseH = Math.max(420, this.getDefaultHeight());
+    const w = this.size?.w || Math.min(baseW, window.innerWidth - 32);
+    const h = this.size?.h || baseH;
+    const wRatio = w / baseW;
+    const hRatio = h / baseH;
+    const rawScale = 1 + (wRatio - 1) * 0.72 + (hRatio - 1) * 0.28;
+    const dfs = Math.max(0.88, Math.min(1.75, Math.round(rawScale * 100) / 100));
+    this.drawer.style.setProperty('--dfs', String(dfs));
   }
 
   clampPosition(x, y) {
@@ -88,12 +122,29 @@ export class DetailDrawer {
     if (this.isMobile()) {
       this.drawer.style.left = '';
       this.drawer.style.top = '';
+      this.drawer.style.width = '';
+      this.drawer.style.height = '';
+      this.drawer.style.setProperty('--dfs', '1');
       this.backdrop.hidden = !this.currentTopicId;
       return;
     }
     this.backdrop.hidden = true;
+    if (this.size) {
+      const maxW = Math.max(420, window.innerWidth - 24);
+      const maxH = Math.max(360, window.innerHeight - 24);
+      this.size = {
+        w: Math.round(Math.max(420, Math.min(maxW, this.size.w))),
+        h: Math.round(Math.max(360, Math.min(maxH, this.size.h))),
+      };
+      this.drawer.style.width = `${this.size.w}px`;
+      this.drawer.style.height = `${this.size.h}px`;
+    } else {
+      this.drawer.style.width = '';
+      this.drawer.style.height = '';
+    }
+    this.updateFontScale();
     if (!this.position) {
-      this.centerPanel();
+      this.centerPanel(false);
       return;
     }
     this.position = this.clampPosition(this.position.x, this.position.y);
@@ -101,16 +152,23 @@ export class DetailDrawer {
     this.drawer.style.top = `${this.position.y}px`;
   }
 
-  centerPanel() {
+  centerPanel(resetSize = false) {
     if (this.isMobile()) return;
+    if (resetSize) {
+      this.size = null;
+      this.drawer.style.width = '';
+      this.drawer.style.height = '';
+      this.drawer.style.setProperty('--dfs', '1');
+    }
     const rect = this.drawer.getBoundingClientRect();
     const w = rect.width || Math.min(620, window.innerWidth - 32);
-    const h = rect.height || Math.min(window.innerHeight * 0.82, 760);
+    const h = rect.height || this.getDefaultHeight();
     const x = (window.innerWidth - w) / 2;
     const y = Math.max(16, (window.innerHeight - h) / 2);
     this.position = this.clampPosition(x, y);
     this.drawer.style.left = `${this.position.x}px`;
     this.drawer.style.top = `${this.position.y}px`;
+    this.updateFontScale();
   }
 
   handleResize() {
@@ -118,9 +176,83 @@ export class DetailDrawer {
     this.applyPosition();
   }
 
+  startResize(e, dir) {
+    if (this.isMobile() || e.button !== 0 || !dir) return;
+    const rect = this.drawer.getBoundingClientRect();
+    this.resizeState = {
+      dir,
+      startX: e.clientX,
+      startY: e.clientY,
+      left: Math.round(rect.left),
+      top: Math.round(rect.top),
+      width: Math.round(rect.width),
+      height: Math.round(rect.height),
+    };
+    this.drawer.classList.add('is-resizing');
+    this.glossary?.hide();
+    e.preventDefault();
+    e.stopPropagation();
+  }
+
+  handleResizeMove(e) {
+    if (!this.resizeState) return;
+    const s = this.resizeState;
+    const dx = e.clientX - s.startX;
+    const dy = e.clientY - s.startY;
+    const minW = 420;
+    const minH = 360;
+    const maxW = Math.max(minW, window.innerWidth - 16);
+    const maxH = Math.max(minH, window.innerHeight - 16);
+
+    let left = s.left;
+    let top = s.top;
+    let width = s.width;
+    let height = s.height;
+
+    if (s.dir.includes('e')) {
+      width = Math.max(minW, Math.min(maxW, s.width + dx));
+      width = Math.min(width, window.innerWidth - 8 - left);
+    }
+    if (s.dir.includes('w')) {
+      const rightEdge = s.left + s.width;
+      const nextW = Math.max(minW, Math.min(maxW, s.width - dx));
+      left = Math.max(8, rightEdge - nextW);
+      width = rightEdge - left;
+    }
+    if (s.dir.includes('s')) {
+      height = Math.max(minH, Math.min(maxH, s.height + dy));
+      height = Math.min(height, window.innerHeight - 8 - top);
+    }
+    if (s.dir.includes('n')) {
+      const bottomEdge = s.top + s.height;
+      const nextH = Math.max(minH, Math.min(maxH, s.height - dy));
+      top = Math.max(8, bottomEdge - nextH);
+      height = bottomEdge - top;
+    }
+
+    width = Math.round(width);
+    height = Math.round(height);
+    left = Math.round(left);
+    top = Math.round(top);
+
+    this.size = { w: width, h: height };
+    this.position = { x: left, y: top };
+    this.drawer.style.width = `${width}px`;
+    this.drawer.style.height = `${height}px`;
+    this.drawer.style.left = `${left}px`;
+    this.drawer.style.top = `${top}px`;
+    this.updateFontScale();
+  }
+
+  endResize() {
+    if (!this.resizeState) return;
+    this.resizeState = null;
+    this.drawer.classList.remove('is-resizing');
+  }
+
   startDrag(e) {
     if (this.isMobile() || e.button !== 0) return;
-    if (e.target.closest('button, a, input, select, textarea, label, .gterm')) return;
+    if (e.target.closest('button, a, input, select, textarea, label, .gterm, .resize-handle')) return;
     const rect = this.drawer.getBoundingClientRect();
     this.dragState = {
       startX: e.clientX,
@@ -162,6 +294,7 @@ export class DetailDrawer {
   }
 
   close() {
+    this.endResize();
     this.endDrag();
     this.glossary?.hide();
     this.currentTopicId = null;
@@ -399,7 +532,7 @@ export class DetailDrawer {
 
     this.contentEl.innerHTML = `
       <div class="detail-header">
-        <div class="detail-drag-bar" title="Drag to move · Double-click to center">
+        <div class="detail-drag-bar" title="Drag to move · Double-click to reset position &amp; size">
           <span class="detail-drag-pill" aria-hidden="true"></span>
         </div>
         <div class="detail-top-row">
@@ -450,7 +583,7 @@ export class DetailDrawer {
     const headerEl = this.contentEl.querySelector('.detail-header');
     const dragBarEl = this.contentEl.querySelector('.detail-drag-bar');
     if (headerEl) headerEl.addEventListener('pointerdown', (e) => this.startDrag(e));
-    if (dragBarEl) dragBarEl.addEventListener('dblclick', () => this.centerPanel());
+    if (dragBarEl) dragBarEl.addEventListener('dblclick', () => this.centerPanel(true));
     this.contentEl.querySelector('#detail-close-btn').addEventListener('click', () => this.close());
     this.contentEl.querySelector('#detail-bookmark-btn').addEventListener('click', () => {
       this.state.toggleBookmark(topic.id);

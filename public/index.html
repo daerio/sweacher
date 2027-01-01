@@ -116,10 +116,34 @@
       <!-- Accessible Outline View -->
       <div id="outline-view" class="outline-view" hidden aria-label="Curriculum outline view"></div>
 
-      <!-- Floating Draggable Topic Detail Panel -->
+      <!-- Floating Draggable & Resizable Topic Detail Panel -->
       <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
       <aside id="detail-drawer" class="detail-drawer" aria-label="Topic details" hidden>
         <div id="detail-content" class="detail-content"></div>
+        <div class="resize-handle resize-n" data-resize="n" title="Drag edge to resize panel and text size" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1.5v9M3.5 4L6 1.5 8.5 4M3.5 8L6 10.5 8.5 8"/></svg>
+        </div>
+        <div class="resize-handle resize-s" data-resize="s" title="Drag edge to resize panel and text size" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1.5v9M3.5 4L6 1.5 8.5 4M3.5 8L6 10.5 8.5 8"/></svg>
+        </div>
+        <div class="resize-handle resize-e" data-resize="e" title="Drag edge to resize panel and text size" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 6h9M4 3.5L1.5 6 4 8.5M8 3.5L10.5 6 8 8.5"/></svg>
+        </div>
+        <div class="resize-handle resize-w" data-resize="w" title="Drag edge to resize panel and text size" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 6h9M4 3.5L1.5 6 4 8.5M8 3.5L10.5 6 8 8.5"/></svg>
+        </div>
+        <div class="resize-handle resize-nw" data-resize="nw" title="Drag corner to resize panel and text size" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l8 8M2 6V2h4M10 6v4H6"/></svg>
+        </div>
+        <div class="resize-handle resize-ne" data-resize="ne" title="Drag corner to resize panel and text size" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2l-8 8M6 2h4v4M6 10H2V6"/></svg>
+        </div>
+        <div class="resize-handle resize-sw" data-resize="sw" title="Drag corner to resize panel and text size" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2l-8 8M6 2h4v4M6 10H2V6"/></svg>
+        </div>
+        <div class="resize-handle resize-se" data-resize="se" title="Drag corner to resize panel and text size" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l8 8M2 6V2h4M10 6v4H6"/></svg>
+        </div>
       </aside>
     </main>
   </div>

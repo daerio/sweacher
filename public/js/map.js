@@ -86,8 +86,11 @@ export class GrammarMap {
   }
 
   applyTransform() {
-    this.canvas.style.transform = `translate(${this.tx}px, ${this.ty}px) scale(${this.scale})`;
-    this.zoomReadout.textContent = `${Math.round(this.scale * 100)}%`;
+    const rx = Math.round(this.tx);
+    const ry = Math.round(this.ty);
+    const s = Math.abs(this.scale - 1) < 0.015 ? 1 : Number(this.scale.toFixed(4));
+    this.canvas.style.transform = `translate(${rx}px, ${ry}px) scale(${s})`;
+    this.zoomReadout.textContent = `${Math.round(s * 100)}%`;
   }
 
   zoomAt(factor, clientX, clientY) {
@@ -114,7 +117,9 @@ export class GrammarMap {
     const pad = 28;
     const scaleX = (rect.width - pad * 2) / this.layout.width;
     const scaleY = (rect.height - pad * 2) / this.layout.height;
-    this.scale = Math.min(1.05, Math.max(0.32, Math.min(scaleX, scaleY)));
+    const rawScale = Math.min(1.05, Math.max(0.32, Math.min(scaleX, scaleY)));
+    const snapped = rawScale >= 0.97 && rawScale <= 1.03 ? 1 : Math.round(rawScale * 100) / 100;
+    this.scale = snapped;
     this.tx = Math.round((rect.width - this.layout.width * this.scale) / 2);
     this.ty = Math.max(12, Math.round((rect.height - this.layout.height * this.scale) / 2));
     this.applyTransform();
