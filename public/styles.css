@@ -1943,6 +1943,118 @@ select {
   width: min(560px, 100%);
 }
 
+.modal-resizable {
+  --dfs: 1;
+  position: relative;
+  overflow: visible;
+}
+
+.modal-resizable.is-positioned {
+  position: fixed;
+  max-height: calc(100vh - 16px);
+}
+
+.modal-resizable.is-dragging,
+.modal-resizable.is-resizing {
+  user-select: none;
+  transition: none;
+}
+
+.modal-resizable .modal-header {
+  cursor: grab;
+  touch-action: none;
+}
+
+.modal-resizable.is-dragging .modal-header {
+  cursor: grabbing;
+}
+
+.modal-inner {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  border-radius: inherit;
+  overflow: hidden;
+}
+
+.modal-resizable:hover .resize-handle svg {
+  opacity: 0.72;
+}
+
+.modal-resizable.is-resizing .resize-handle:active svg {
+  opacity: 1;
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.modal-resizable .modal-header h2 {
+  font-size: calc(17px * var(--dfs, 1));
+}
+
+.modal-resizable .cat-pill {
+  font-size: calc(12px * var(--dfs, 1));
+}
+
+.modal-resizable .exercise-prompt,
+.modal-resizable .exam-prompt {
+  font-size: calc(15px * var(--dfs, 1));
+}
+
+.modal-resizable .mcq-opt {
+  font-size: calc(13px * var(--dfs, 1));
+}
+
+.modal-resizable .exercise-feedback {
+  font-size: calc(12.5px * var(--dfs, 1));
+}
+
+.modal-resizable .exam-score {
+  font-size: calc(26px * var(--dfs, 1));
+}
+
+.modal-resizable .exam-result-banner {
+  font-size: calc(14px * var(--dfs, 1));
+}
+
+.modal-resizable .exam-review-list h4 {
+  font-size: calc(14px * var(--dfs, 1));
+}
+
+.modal-resizable .mistake-pair {
+  font-size: calc(13px * var(--dfs, 1));
+}
+
+.exam-missed-prompt {
+  margin: 0 0 6px;
+  font-weight: 600;
+  font-size: calc(13px * var(--dfs, 1));
+}
+
+.exam-perfect-msg {
+  margin: 14px 0;
+  font-size: calc(14px * var(--dfs, 1));
+}
+
+.modal-resizable .muted-small {
+  font-size: calc(12.5px * var(--dfs, 1));
+}
+
+.modal-resizable .btn {
+  font-size: calc(13.5px * var(--dfs, 1));
+}
+
+.modal-resizable .text-link-btn {
+  font-size: calc(12.5px * var(--dfs, 1));
+}
+
+[data-theme="black"] .modal-resizable.is-dragging,
+[data-theme="black"] .modal-resizable.is-resizing {
+  border-color: var(--accent);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.95), 0 0 0 1px color-mix(in srgb, var(--accent) 50%, transparent);
+}
+
 .modal-header {
   display: flex;
   align-items: center;
@@ -2138,6 +2250,20 @@ select {
 
   .resize-handle {
     display: none;
+  }
+
+  .modal-resizable.is-positioned {
+    position: relative;
+    left: auto !important;
+    top: auto !important;
+    width: min(560px, 100%) !important;
+    height: auto !important;
+    max-height: 90vh;
+  }
+
+  .modal-resizable .modal-header {
+    cursor: default;
+    touch-action: auto;
   }
 
   .detail-drag-bar {
